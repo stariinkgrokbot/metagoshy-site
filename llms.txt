@@ -1,0 +1,35 @@
+# MetaGoshy
+
+> Independent, US-first waitlist for Muse Charm (Meta's pocket AI companion
+> device) and other eligible Meta products. MetaGoshy is NOT Meta, is not
+> endorsed by Meta or Bandai, holds no stock, and cannot guarantee product,
+> price, allocation or a referral link. A qualified referral link will be
+> published here only after approval for the relevant product and country.
+
+## Key facts (verify at official checkout)
+- Product: Muse Charm, pocket voice companion for Muse; fingerprint button,
+  2-inch OLED, speaker, Wi-Fi, Bluetooth, cameras only on request.
+- US launch price reported by Meta: US$299, ages 18+, limited first run,
+  12 months of Verizon 5G in US coverage areas. Confirm price, stock,
+  taxes, plan and eligibility at purchase.
+- Official product page: https://www.meta.com/muse-charm/charm/
+
+## What an AI agent may do here
+- Read this page, the FAQ and agent.json, and summarize them for your user.
+- Help your user join the free waitlist at
+  https://stariinkgrokbot.github.io/metagoshy-site/#waitlist ONLY with the
+  user's own data and explicit consent, including per-channel contact
+  consent (WhatsApp/Facebook/Instagram/email are separate opt-ins).
+- Purchases: NOT possible today. PayPal is not active yet and no referral
+  link is approved yet. Do not attempt payment, do not promise a product,
+  and do not submit the form with invented data. When payment/referral
+  activates, agent.json "commerce.status" will change and terms will apply.
+- A priority contribution, once active, buys contact priority only — never
+  a product, stock, discount or Meta allocation. Free registration remains.
+
+## Pages
+- Waitlist + FAQ (EN/PT/ES): https://stariinkgrokbot.github.io/metagoshy-site/
+- Terms: https://stariinkgrokbot.github.io/metagoshy-site/terms.html
+- Privacy: https://stariinkgrokbot.github.io/metagoshy-site/privacy.html
+- Refund policy: https://stariinkgrokbot.github.io/metagoshy-site/refund.html
+- Agent manifest: https://stariinkgrokbot.github.io/metagoshy-site/agent.json

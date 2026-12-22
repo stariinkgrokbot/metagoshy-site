@@ -1,0 +1,20 @@
+# MetaGoshy — independent Muse Charm waitlist
+# Note: on GitHub Pages project sites, crawlers read robots.txt at the
+# domain root (stariinkgrokbot.github.io/robots.txt). This file documents
+# intent and becomes authoritative when served from our own domain root.
+User-agent: *
+Allow: /
+
+# AI agents are welcome to read the public pages and llms.txt/agent.json.
+# Do not submit the waitlist form on behalf of a person without that
+# person's explicit consent for each contact channel.
+User-agent: GPTBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://stariinkgrokbot.github.io/metagoshy-site/sitemap.xml

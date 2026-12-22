@@ -1,0 +1,35 @@
+{
+  "name": "MetaGoshy",
+  "description": "Independent US-first waitlist for Muse Charm and other eligible Meta products. Not Meta, not endorsed by Meta or Bandai, no stock held.",
+  "url": "https://stariinkgrokbot.github.io/metagoshy-site/",
+  "languages": ["en-US", "pt-BR", "es"],
+  "product": {
+    "name": "Muse Charm",
+    "official_url": "https://www.meta.com/muse-charm/charm/",
+    "us_launch_price_usd_reported": 299,
+    "price_note": "Reported by Meta for US launch, 18+, limited first run; confirm at official checkout. MetaGoshy does not sell the product."
+  },
+  "commerce": {
+    "status": "waitlist_only",
+    "purchases_possible": false,
+    "paypal_active": false,
+    "referral_link_approved": false,
+    "note": "Do not attempt payment today. When commerce activates this status changes and published terms apply. A priority contribution buys contact priority only, never product/stock/allocation."
+  },
+  "actions": [
+    {
+      "id": "join-waitlist",
+      "type": "form",
+      "url": "https://stariinkgrokbot.github.io/metagoshy-site/#waitlist",
+      "requires_human_consent": true,
+      "consent": "User's own data only; per-channel contact opt-in (whatsapp/facebook/instagram/email) is separate and unchecked by default; archiving consent required; unsubscribe/delete anytime.",
+      "fields": ["name", "email", "country", "product", "telefone_whatsapp (optional)", "facebook (optional)", "instagram (optional)"]
+    }
+  ],
+  "legal": {
+    "terms": "https://stariinkgrokbot.github.io/metagoshy-site/terms.html",
+    "privacy": "https://stariinkgrokbot.github.io/metagoshy-site/privacy.html",
+    "refund": "https://stariinkgrokbot.github.io/metagoshy-site/refund.html"
+  },
+  "updated": "2026-12-22"
+}
