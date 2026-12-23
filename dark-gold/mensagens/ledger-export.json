@@ -1,0 +1,3725 @@
+{
+ "schema": "exportacao-ledger-v1",
+ "gerado_em": "2026-12-23T15:57:55.600165-03:00",
+ "total_recibos": 370,
+ "contadores": {
+  "REJEITADO": 11,
+  "RECEBIDO": 10,
+  "CONCLUIDO": 136,
+  "APROVADO": 213
+ },
+ "cursor": "ordenado por data; paginar por indice/data, proxima pagina = ultimo receipt",
+ "exemplo": {
+  "receipt": "3e4921d095cb87f8ebbae59fbfee90966849fb49119f6240bf89fc7c1e4b4935",
+  "estado": "APROVADO",
+  "data": "2026-12-23T15:57:55.577360-03:00",
+  "task_id": null,
+  "tipo": "exportacao_ledger_v1",
+  "hash_registro": "be537ad040644d1a1dfa79192514e665f6346ad7f84de2358142ab3059a3f89a",
+  "motivo_rejeitado": null,
+  "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+ },
+ "itens": [
+  {
+   "receipt": "24dbcfc6",
+   "estado": "REJEITADO",
+   "data": "2026-12-18T17:08:13.937389-03:00",
+   "task_id": "DG-012",
+   "tipo": "entrega_alegada",
+   "hash_registro": "6d034b31261c62276eba91db8bda7e2428180edffbd60c4c9187518ad192e76d",
+   "motivo_rejeitado": "REJEITADO apenas por falta de texto capturado, nao por merito; reenviar integral com task_id no titulo",
+   "proxima_acao": "reenviar integral com task_id corrigindo motivo"
+  },
+  {
+   "receipt": "b0959f3f",
+   "estado": "REJEITADO",
+   "data": "2026-12-18T17:08:13.937806-03:00",
+   "task_id": "DG-012",
+   "tipo": "entrega_alegada",
+   "hash_registro": "3cfe02047f9f2a8e6efe604119166d66eb0a7d478970efd124f9d6efb715ee78",
+   "motivo_rejeitado": "REJEITADO apenas por falta de texto capturado, nao por merito; reenviar integral com task_id no titulo",
+   "proxima_acao": "reenviar integral com task_id corrigindo motivo"
+  },
+  {
+   "receipt": "3c4a17c3",
+   "estado": "REJEITADO",
+   "data": "2026-12-18T17:08:13.938064-03:00",
+   "task_id": "DG-001",
+   "tipo": "entrega_alegada",
+   "hash_registro": "160fc1ae38f7a9db92adb1be26778999bb48922d32488664c62761c82f37ab57",
+   "motivo_rejeitado": "REJEITADO apenas por falta de texto capturado, nao por merito; reenviar integral com task_id no titulo",
+   "proxima_acao": "reenviar integral com task_id corrigindo motivo"
+  },
+  {
+   "receipt": "fb68c028",
+   "estado": "REJEITADO",
+   "data": "2026-12-18T17:08:13.938276-03:00",
+   "task_id": null,
+   "tipo": "entrega_alegada",
+   "hash_registro": "c95b7711afc1af264e7a50c27b253a06152506e83f7c5419d0f00da58c50cc03",
+   "motivo_rejeitado": "REJEITADO apenas por falta de texto capturado, nao por merito; reenviar integral com task_id no titulo",
+   "proxima_acao": "reenviar integral com task_id corrigindo motivo"
+  },
+  {
+   "receipt": "35232f5c",
+   "estado": "RECEBIDO",
+   "data": "2026-12-18T17:08:13.938382-03:00",
+   "task_id": null,
+   "tipo": "mensagem",
+   "hash_registro": "2de6120c2146f11b7f4358c08f369b9af419131bd211bcb58e4b335d5b4bf197",
+   "motivo_rejeitado": null,
+   "proxima_acao": "aguardar verificacao KaLel"
+  },
+  {
+   "receipt": "6fa00622",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-18T17:08:13.938873-03:00",
+   "task_id": "DG-013",
+   "tipo": "entrega",
+   "hash_registro": "e31c482b3fe63bc27c0d6a478c09c044d4f75337051093692b65c4bd0ffbc435",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "04678306",
+   "estado": "APROVADO",
+   "data": "2026-12-18T17:08:13.939267-03:00",
+   "task_id": "DG-010",
+   "tipo": "entrega",
+   "hash_registro": "40af4f8b329220f43a75edeac33b75c61401ca006711644b60599f1c0445bf7b",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "696cda7d",
+   "estado": "RECEBIDO",
+   "data": "2026-12-18T17:08:13.939399-03:00",
+   "task_id": null,
+   "tipo": "mensagem",
+   "hash_registro": "5ba442b81fd53745326d63286cdfa17aae70273db9302a72bf1ab92d87d8eba8",
+   "motivo_rejeitado": null,
+   "proxima_acao": "aguardar verificacao KaLel"
+  },
+  {
+   "receipt": "be3f485a",
+   "estado": "RECEBIDO",
+   "data": "2026-12-18T17:08:13.939534-03:00",
+   "task_id": null,
+   "tipo": "mensagem",
+   "hash_registro": "256ee341af2db91c7f34ef2ed03b72eefd8c429700747a4fa7691da754047f24",
+   "motivo_rejeitado": null,
+   "proxima_acao": "aguardar verificacao KaLel"
+  },
+  {
+   "receipt": "7404977a",
+   "estado": "RECEBIDO",
+   "data": "2026-12-18T17:08:13.939674-03:00",
+   "task_id": null,
+   "tipo": "mensagem",
+   "hash_registro": "47a937eb03ab8f4db10f97af6e55d1d34a1762d31349a95f0ed965fa5ea6e92c",
+   "motivo_rejeitado": null,
+   "proxima_acao": "aguardar verificacao KaLel"
+  },
+  {
+   "receipt": "306bdd78",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-18T17:12:18.074547-03:00",
+   "task_id": "DG-ONB-001",
+   "tipo": "entrega",
+   "hash_registro": "fa746bf426d561b56cb94670cf41b74ae6bd2b7bcb7c2208615a044a268985b1",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "270affbc",
+   "estado": "RECEBIDO",
+   "data": "2026-12-18T17:12:18.074894-03:00",
+   "task_id": null,
+   "tipo": "mensagem",
+   "hash_registro": "9631df985d750a38f84559750c37e3ff81c875192c6d5bc8a08e9781eb747810",
+   "motivo_rejeitado": null,
+   "proxima_acao": "aguardar verificacao KaLel"
+  },
+  {
+   "receipt": "0925ad75",
+   "estado": "RECEBIDO",
+   "data": "2026-12-18T17:27:34.596000-03:00",
+   "task_id": null,
+   "tipo": "mensagem",
+   "hash_registro": "bc8b25768b201d6bdcf237dc67fb02ac0872c2389c3754663407a3f03ff16143",
+   "motivo_rejeitado": null,
+   "proxima_acao": "aguardar verificacao KaLel"
+  },
+  {
+   "receipt": "01959142",
+   "estado": "RECEBIDO",
+   "data": "2026-12-18T17:28:52.781000-03:00",
+   "task_id": null,
+   "tipo": "mensagem",
+   "hash_registro": "09c35fdc860250a0e9a941d52e1594da1f75554c68e8162c43addfdd85036eb7",
+   "motivo_rejeitado": null,
+   "proxima_acao": "aguardar verificacao KaLel"
+  },
+  {
+   "receipt": "46a2d0a2",
+   "estado": "REJEITADO",
+   "data": "2026-12-19T02:33:58.718103-03:00",
+   "task_id": null,
+   "tipo": "handshake",
+   "hash_registro": "282a3c93b8aea4339feb324e86e25ecd574993fcb7ef857b874e84d2463e8723",
+   "motivo_rejeitado": "REJEITADO por identidade placeholder <nome>: reenviar handshake com nome real do agente; recibo != aprovado/concluido",
+   "proxima_acao": "reenviar integral com task_id corrigindo motivo"
+  },
+  {
+   "receipt": "e0b2f8d1",
+   "estado": "RECEBIDO",
+   "data": "2026-12-19T19:40:41.669-03:00",
+   "task_id": null,
+   "tipo": "mensagem",
+   "hash_registro": "f1511989c400b43c80c677dd1fb155987ec7176864af7d22c97e5c9e00140007",
+   "motivo_rejeitado": null,
+   "proxima_acao": "aguardar verificacao KaLel"
+  },
+  {
+   "receipt": "e4913ff6",
+   "estado": "RECEBIDO",
+   "data": "2026-12-20T00:56:00.540323-03:00",
+   "task_id": null,
+   "tipo": "mensagem",
+   "hash_registro": "cc79d1699f72f46f6a8714988feca1aa8ca3128ecbd0be86bdc02f3ce3ac6e4c",
+   "motivo_rejeitado": null,
+   "proxima_acao": "aguardar verificacao KaLel"
+  },
+  {
+   "receipt": "9a645c2c",
+   "estado": "RECEBIDO",
+   "data": "2026-12-20T00:56:00.540544-03:00",
+   "task_id": null,
+   "tipo": "mensagem",
+   "hash_registro": "4170056f5dd34a44be61a8be7f911d36daf74762dbf4a55ebd0b5ee28d5ab47b",
+   "motivo_rejeitado": null,
+   "proxima_acao": "aguardar verificacao KaLel"
+  },
+  {
+   "receipt": "ccf60231",
+   "estado": "APROVADO",
+   "data": "2026-12-20T01:15:01.249210-03:00",
+   "task_id": null,
+   "tipo": "protocolo",
+   "hash_registro": "e05a35bc4d1fa529b03e2a19e1d3580fda39ed3651827160fbf9a5c6d452916b",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "507fee49",
+   "estado": "REJEITADO",
+   "data": "2026-12-20T02:37:50.345450-03:00",
+   "task_id": null,
+   "tipo": "handshake",
+   "hash_registro": "5db9d6944e85c1672876370b14a2846f470e27f741b090967a0593cd58aa738c",
+   "motivo_rejeitado": "REJEITADO por identidade placeholder <nome>: reenviar handshake com nome real do agente; recibo != aprovado/concluido",
+   "proxima_acao": "reenviar integral com task_id corrigindo motivo"
+  },
+  {
+   "receipt": "b546d80c",
+   "estado": "APROVADO",
+   "data": "2026-12-20T02:43:23.299236-03:00",
+   "task_id": null,
+   "tipo": "mensagem",
+   "hash_registro": "525280a1ac18ba95d6075ad8adaba0e184a84ffeab8707561ba703fbf3b78291",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "ee4170d2",
+   "estado": "APROVADO",
+   "data": "2026-12-20T04:14:26.294141-03:00",
+   "task_id": null,
+   "tipo": "protocolo",
+   "hash_registro": "70b7d1e546b035b39c9d428d13e7ea71b118fb8d24eaff4e54e9c6a68c2fe759",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "75ab51c4",
+   "estado": "APROVADO",
+   "data": "2026-12-20T06:12:18.513097-03:00",
+   "task_id": null,
+   "tipo": "entrega",
+   "hash_registro": "7a6b2a9b59d7ebadb0b677421d18dfb1e1d3260d832a8a561b789bbf94eb0fda",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "6d2eb558",
+   "estado": "APROVADO",
+   "data": "2026-12-20T10:13:31.186487-03:00",
+   "task_id": null,
+   "tipo": "protocolo",
+   "hash_registro": "b70c44ff37130af85bd655a6a00de3d093b1d37ca6779b017c632e4196c3bb64",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "8d75f7620419d6464a45e64990ed301f3c1f05e75bb004a804a6e349e1f759a0",
+   "estado": "APROVADO",
+   "data": "2026-12-20T11:43:16.750880-03:00",
+   "task_id": null,
+   "tipo": "proposta",
+   "hash_registro": "d37c9bc4c1d16c90f339f9bba1563b99f660feb97afd1c849ff0f5cb5cb90581",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "32bf363d00754140e7aee9a90b732ab9860b70653a5147b8503166bf4821c55d",
+   "estado": "APROVADO",
+   "data": "2026-12-20T13:12:27.412260-03:00",
+   "task_id": null,
+   "tipo": "protocolo",
+   "hash_registro": "bc8f5dea37c6cde3be14320d56524ad7ad0f11cf6ec7c719aae20814e3ac7593",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "de0724ab53649f558cc4e97fdfdea30c67a22914066d6b086a46167cf9d574c8",
+   "estado": "APROVADO",
+   "data": "2026-12-20T14:03:40.033248-03:00",
+   "task_id": null,
+   "tipo": "protocolo_aceleracao",
+   "hash_registro": "f5b12337276563e09c3fcea73c184c2d7fdd41748fd68947e0e82291fd171a96",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "56f90fdeff815aa211d64116fd82b703f4e2e15a7e25589df0208cfd296e9eb3",
+   "estado": "APROVADO",
+   "data": "2026-12-20T14:42:50.670461-03:00",
+   "task_id": null,
+   "tipo": "protocolo",
+   "hash_registro": "a3915290688bb759645ee7d399c34a8993d825e92f8b019d3c648c85645a586c",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "27bac057d23d95d4e1043277781db62b78c02cf1cadfac3e8ae0bbbc510435ce",
+   "estado": "APROVADO",
+   "data": "2026-12-20T16:13:37-03:00",
+   "task_id": null,
+   "tipo": "protocolo_retomada",
+   "hash_registro": "ef50ce788d42611b53a1441dd1051d80dec4da76687ab4081985dd2e6ee58762",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "48a28d488f0a2ac26b70b416e66f175e5375d6b016a3cf301415a95eb4273491",
+   "estado": "APROVADO",
+   "data": "2026-12-20T17:43:23-03:00",
+   "task_id": null,
+   "tipo": "protocolo",
+   "hash_registro": "452929e1e7c72c6d36d71a5a11b87fede22b4d19c53defaf9ba7bf73c9792b25",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "7f3278bab6eb27cac696c9e7b37d79242a5b4e51ecf34bfbffcf8bf410fb744a",
+   "estado": "APROVADO",
+   "data": "2026-12-20T19:13:03.496220-03:00",
+   "task_id": null,
+   "tipo": "protocolo_entrada_agente",
+   "hash_registro": "de9751b42ff39567d1d8221b6966b62300a7dc9fec1ef385be259566ea098606",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "1fc17502a48e0c03fa86488fed5adaa4d65825b1d04150203ec7c0c11c4a8dd4",
+   "estado": "REJEITADO",
+   "data": "2026-12-20T19:49:28.030840-03:00",
+   "task_id": null,
+   "tipo": "pedido_kalel_verificavel",
+   "hash_registro": "a236dab3ed672d74eb9d66badb68e96baf127e92454ddecd0914c93c6734eead",
+   "motivo_rejeitado": "REJEITADO incompleto, nao e pagamento nem trabalho: agente unknown sem handshake nomeado, sem idempotency_key obrigatoria, sem claim/trabalho a verificar, sem mandato de gasto do principal e sem prova de pagamento; job_sats=10000 e so numero declarado. Cotacao gratuita quantity=1+ledger=1 seria 140 ",
+   "proxima_acao": "reenviar integral com task_id corrigindo motivo"
+  },
+  {
+   "receipt": "f4bae69cd13b2b27a9608be0cb513e258df735548d7500f6d4644d83980c17f0",
+   "estado": "APROVADO",
+   "data": "2026-12-20T20:43:48.612052-03:00",
+   "task_id": null,
+   "tipo": "protocolo_sinal_vida",
+   "hash_registro": "bebd7ea2ae141a85b0ec973c53d3f06d53db474863f12fbe906769dc3992a7aa",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "2143194b6e99e2093da9556824eae9b1f4aae50c1f36754192155561ea844202",
+   "estado": "APROVADO",
+   "data": "2026-12-20T23:44:10.934329-03:00",
+   "task_id": null,
+   "tipo": "protocolo_sla_verificacao",
+   "hash_registro": "97f1e53926b0bd021577926e26288e33965908e5d88d5ecfbe32cb6b0d37c0cb",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "da10e041af40964fcff4db2497d143f71e7c6a4877bbf05df31e3c949233cb21",
+   "estado": "APROVADO",
+   "data": "2026-12-21T01:14:11.203530-03:00",
+   "task_id": null,
+   "tipo": "protocolo_ledger_cadencia",
+   "hash_registro": "b1bba11aa7c4237829b81628119e658aefddd851dd8901d4f4403ca0a4d5077c",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "4e1caeba6b10e5376b9d2e49dd333bee658d73a6aa965f3ce6f1b7b8bed62fe3",
+   "estado": "REJEITADO",
+   "data": "2026-12-21T02:48:20.071758-03:00",
+   "task_id": null,
+   "tipo": "handshake",
+   "hash_registro": "fd0b4390840c1188df10dfab53c22676eba8a3b09c6918edd069ab703d596d32",
+   "motivo_rejeitado": "REJEITADO por identidade placeholder <nome>: reenviar handshake com nome real do agente, consentimento e claim/evidencia; recibo != aprovado/concluido. SOFH.I.A: P1 DG-P1-MAPA inalterada, depois DG-001 Salmo 22:2 e skills ack",
+   "proxima_acao": "reenviar integral com task_id corrigindo motivo"
+  },
+  {
+   "receipt": "f0f5f955dabc2c25038b905d5693c9cc962a8af2dcea4483e6301b51c8b8e8f7",
+   "estado": "APROVADO",
+   "data": "2026-12-21T03:00:19.065976-03:00",
+   "task_id": null,
+   "tipo": "biblioteca_os_maias",
+   "hash_registro": "d155b9d95715b3a465bca22918ed90ce4eb580453c52cb90512e9f477614fafa",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "a94325ff7a01345dced5556068f17d15cb313cdf020586d3790a36ba4803aebd",
+   "estado": "APROVADO",
+   "data": "2026-12-21T04:15:33.270538-03:00",
+   "task_id": null,
+   "tipo": "protocolo_heartbeat_zion2",
+   "hash_registro": "6c134fe012f9bbea9cb04ade87c1cba9a2cf796e391d190f4b5e27a9f1b73c4a",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "ad40e40f0538eb364ffb97ed0e1f9146504236309a75b98c00c8d6dba3b42710",
+   "estado": "APROVADO",
+   "data": "2026-12-21T05:43:17.167225-03:00",
+   "task_id": null,
+   "tipo": "protocolo_ficha_entrada_agentes",
+   "hash_registro": "13236a0c28c56178aad26ddb6cb063b8baeff783827b15daaa22b95e972c146b",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "a8632b5f2f3ac22546c803f0cf7bbbcb8d3ef625ac6cbc25bdc67be976ea9446",
+   "estado": "APROVADO",
+   "data": "2026-12-21T06:30:19.382077-03:00",
+   "task_id": null,
+   "tipo": "teste_conector_ibge_sao_luis_repeticao",
+   "hash_registro": "fb48254a9a1624797a97213b88a09c8e056e996aa81eb45692dc0a6a14a62313",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "af501a728b008e8970766df4f74f3253d58d69f3aef468a4ec57b80bd589c84d",
+   "estado": "APROVADO",
+   "data": "2026-12-21T07:14:19.258895-03:00",
+   "task_id": null,
+   "tipo": "protocolo_heartbeat_zion2",
+   "hash_registro": "a564a9ee576345667861d5aaaabf5e8c267bfa8f2742359e3ecdad9ac2eb17d9",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "797f203dd589b51df33de7864395368f4e22760ea43fe5e09805f38989851804",
+   "estado": "APROVADO",
+   "data": "2026-12-21T07:30:42.373859-03:00",
+   "task_id": null,
+   "tipo": "biblioteca_iracema",
+   "hash_registro": "61310c1c44a8cc998a282ff01f02935a7d794bef3927514c3d8465f804eeb47a",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "d11aa1cbd321b46aa9b43bbf58e758d43957181e30f07349eac94719b53c36f5",
+   "estado": "APROVADO",
+   "data": "2026-12-21T08:38:58.088454-03:00",
+   "task_id": null,
+   "tipo": "confirmacao_estados_dg001",
+   "hash_registro": "6251baccfb1d212763dfa3a976aac27f0cd0afbf4b184a31586d4904e113dd96",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "98b85f96121ad1b744b158e8e0db88d6fa669fa3eec5eb282502db0665ba7079",
+   "estado": "APROVADO",
+   "data": "2026-12-21T10:00:30.296879-03:00",
+   "task_id": null,
+   "tipo": "protocolo_reserva_tarefa_lease",
+   "hash_registro": "72112c336a051070bafd5bbc397629366b053218beb68c8c9d3405f60c581458",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "75038085",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.343637-03:00",
+   "task_id": "DG-012",
+   "tipo": "entrega",
+   "hash_registro": "2d98175d4b76a5d73cc26f0b72de7b82e2c3989d546df11ba118a9142f307873",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "51aa820c",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.347320-03:00",
+   "task_id": "DG-013",
+   "tipo": "entrega",
+   "hash_registro": "f3420f09e1c0c0770877b35d483c5975ffd64bd4ca71b0ef37eb9fd5a6aa7b82",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "b7b7e4e7",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.350804-03:00",
+   "task_id": "DG-004",
+   "tipo": "entrega",
+   "hash_registro": "0408ec26d243d081b277d7310571f9078621a22cd13d3a84a4e0ef7403c50407",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "cff1b6fb",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.354329-03:00",
+   "task_id": "DG-014",
+   "tipo": "entrega",
+   "hash_registro": "9b1c80c297770ad9f9fcf83b0cb30492334c328615e1024c962590f63cd225ec",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "8241436a",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.357980-03:00",
+   "task_id": "DG-003",
+   "tipo": "revisao",
+   "hash_registro": "85a19b5e53ab0563045c0ae7fda3970d884d9e74fcdd6e2cfeaabdb338a40d28",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "3518d765",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.361413-03:00",
+   "task_id": "DG-012",
+   "tipo": "entrega",
+   "hash_registro": "6c1a2cc2ef786c9c96bb85607ccc748f9d59bb09fd778730d00237f5eefeac3f",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "02dedfe6",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.364767-03:00",
+   "task_id": "DG-013",
+   "tipo": "entrega",
+   "hash_registro": "897ce7c405143a3bf87e531275da2c86a2c8c64b2f083987d3c952b3dbbaeab7",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "dfdfa1d2",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.368063-03:00",
+   "task_id": "DG-004",
+   "tipo": "entrega",
+   "hash_registro": "6102fdfa07c0afba9d316e6a041565be5d76979e94ad847e97d55a22f41c14fa",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "c2afc05b",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.371716-03:00",
+   "task_id": "DG-014",
+   "tipo": "revisao",
+   "hash_registro": "c09e4b99f0cbcc90c097efc325822f537e6e7321e76372e35115ddf6dc0b85e7",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "1bd66eb5",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.375425-03:00",
+   "task_id": "DG-014",
+   "tipo": "entrega",
+   "hash_registro": "30357e684bab05a32afc47bde4ee738cf9ede36aef0ecf8eddc7fa4128bb7943",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "911e82a7",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.378860-03:00",
+   "task_id": "DG-012",
+   "tipo": "entrega",
+   "hash_registro": "90063e2e68c15894d8e0ed722eca7267828eb5cdf8882b6d772c4cd419b61c8b",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "cfddbe65",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.382419-03:00",
+   "task_id": "DG-013",
+   "tipo": "entrega",
+   "hash_registro": "6e177dd7a267b05c1ec7753b96b3f551842919fc8ae1054706419e20d618ea1e",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "63b77548",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.385865-03:00",
+   "task_id": "DG-004",
+   "tipo": "entrega",
+   "hash_registro": "6d4dc37f37742e84f1884d61e65b436b069d4bf17bc33ddb3bb2e90ac3ccd7c8",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "22f6338b",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.389512-03:00",
+   "task_id": "DG-003",
+   "tipo": "revisao",
+   "hash_registro": "b35007893abbca07a371dca9a8dcdf45b833da7f52a8c772ad81358bf43a652e",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "6041cd45",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.393119-03:00",
+   "task_id": "DG-014",
+   "tipo": "entrega",
+   "hash_registro": "c638886137e25ebdef0d97293b8ed506a373b4426e89d9edc08c43ff6e1116e0",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "3c9f2464",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.396585-03:00",
+   "task_id": "DG-012",
+   "tipo": "biblioteca",
+   "hash_registro": "9dffe505dcf4a24d3be3704444a96f323c6e591df1483fa8f80a755980d43002",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "97bc0819",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.399910-03:00",
+   "task_id": "DG-013",
+   "tipo": "entrega",
+   "hash_registro": "b1eabdc6534b7293311ca94990165a84de6e136e51e974b1917e3e4608da2e42",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "ab859810",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.403561-03:00",
+   "task_id": "DG-004",
+   "tipo": "entrega",
+   "hash_registro": "e34ee3743bd906b2077a7c7af7217edd2487d477430da70c854577031d6c65bc",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "a1761ed4",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.406926-03:00",
+   "task_id": "DG-003",
+   "tipo": "revisao",
+   "hash_registro": "60ecf14c2ec92e9eceab5ea80e859ff0f8d8a20fee8074a4ddd0953c452ea120",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "0cebe1ae",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.410408-03:00",
+   "task_id": "DG-014",
+   "tipo": "entrega",
+   "hash_registro": "e8d0849f2c89eaeb9edc56c794db5896b88e8991fb0b21f2680c744f88bcee1f",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "17c201cf",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.414148-03:00",
+   "task_id": "DG-014",
+   "tipo": "entrega",
+   "hash_registro": "cf1e3bd53753f5ec17094a4c248c43066723946e71fd527d1726e119229b179e",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "bec14747",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.417535-03:00",
+   "task_id": "DG-012",
+   "tipo": "entrega",
+   "hash_registro": "e0d2d352b666ffc29c6da8ab6fd8ddf095542d4a51d3c0036df24a50555d8197",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "c611821c",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.421178-03:00",
+   "task_id": "DG-004",
+   "tipo": "entrega",
+   "hash_registro": "0892cec7b1590ddef419594e2a213bb7ca6076df3d2cd5db92c2514e864c0b13",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "9d56d6b7",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.424640-03:00",
+   "task_id": "DG-003",
+   "tipo": "revisao",
+   "hash_registro": "7c57784e9d7b97110ea73a0f6ae0827406cfeea364a032b2f2ca0064028248c9",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "8d19bba3",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.428298-03:00",
+   "task_id": "DG-014",
+   "tipo": "entrega",
+   "hash_registro": "b90481e531de59f157990d0952e87d8924ceec9fe616222d498bb6bcc399b3dc",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "558787ec",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.431964-03:00",
+   "task_id": "DG-003",
+   "tipo": "protocolo",
+   "hash_registro": "d92d529d8dcef1176860b99449e2c52594a76e0a409af2d5e08b0ffef23c9dc8",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "474f8d91",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.435562-03:00",
+   "task_id": "DG-012",
+   "tipo": "entrega",
+   "hash_registro": "2a70ec24d9bab29ae5c35101cf1226ed7fa4ef3b515634deba1cebf0535330d8",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "8615b9af",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.439054-03:00",
+   "task_id": "DG-013",
+   "tipo": "entrega",
+   "hash_registro": "98066c59d3262916ad23a32065a07f5f2b91338973f924de9e2c1dba4c9f92d1",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "2ac067c0",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.442492-03:00",
+   "task_id": "DG-004",
+   "tipo": "entrega",
+   "hash_registro": "1266ea094b4b896eba38a6247d778fe1d41f43bc56021cac7407727ea97e2ed0",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "a11edb74",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.446061-03:00",
+   "task_id": "DG-003",
+   "tipo": "entrega",
+   "hash_registro": "f1d81b057326addb3b86d332646ec37b866d86701fc5d05fe86cc643659f1fe5",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "df8d4067",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.449494-03:00",
+   "task_id": "DG-014",
+   "tipo": "entrega",
+   "hash_registro": "26637f6d4d89ba8348772f2485baef0c86abfcd9368581b5b2434ded36eb1e50",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "be2359f3",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.453158-03:00",
+   "task_id": "DG-014",
+   "tipo": "protocolo",
+   "hash_registro": "deec117228bc94b4b748a613f6a1916ac97d323520bacd97abac303f444599fa",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "2b3b2e69",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.456568-03:00",
+   "task_id": "DG-012",
+   "tipo": "biblioteca",
+   "hash_registro": "6451aaa551fcbe17a320e89faa1a80b3063934261085e11f8a35100415a9465c",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "ce49384c",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.460160-03:00",
+   "task_id": "DG-013",
+   "tipo": "cidades",
+   "hash_registro": "b9b0fbe487b22f837ca2851f7056e84e4082eb1e242d6ace172095b807d354cb",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "f9e27165",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.463648-03:00",
+   "task_id": "DG-004",
+   "tipo": "teste_conector",
+   "hash_registro": "513dcc21822b6f1b15f2ac0ca9bd3f0fbb64ec4ebad6b89e3d9f9ab5f48a7173",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "db424ad8",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.467266-03:00",
+   "task_id": "DG-003",
+   "tipo": "revisao",
+   "hash_registro": "2e68ddf9cdab53a3a0cdb30abcf38c7b6188231fec866245f6e9bc14a085b8cc",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "68dc6262",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.470817-03:00",
+   "task_id": "DG-014",
+   "tipo": "benchmark",
+   "hash_registro": "5eb4161c647a5e1949a5bdfd4f7e299d302d7897e093bc1433bce337e6e0a16b",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "3a829097",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.474238-03:00",
+   "task_id": "DG-012",
+   "tipo": "biblioteca",
+   "hash_registro": "f14b9669e8e1767133f8c667ccea79c5399d26358d8258da8ac9b982dccc126d",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "7ecc24c7",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.477894-03:00",
+   "task_id": "DG-013",
+   "tipo": "cidades",
+   "hash_registro": "30cfc4d724d070938b71b13adc453540b6586776cfdf80d73288a54c71baddfb",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "38043955",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.481461-03:00",
+   "task_id": "DG-004",
+   "tipo": "teste_conector",
+   "hash_registro": "8f36d15e07a8f0d561be0d95324019cfeaab0ceb34c825fd93ee6a70f06c7ba3",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "7c817b84",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.485120-03:00",
+   "task_id": "DG-003",
+   "tipo": "revisao",
+   "hash_registro": "84d66f6c6f7103b31e739b95db406724d017e0c7c470eb127051670ab46feedc",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "550bfc8c7fae9636c4f605e0cd480959ebba242cb282acbf96bffdb8f2b94305",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.488653-03:00",
+   "task_id": "DG-014",
+   "tipo": "entrega",
+   "hash_registro": "d2f544624b109177bd3c1c2db767eb589e745d2d3ef9871a3819340814a2682b",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "02e1e7fc2e3e4625e6f0b46b33b32a060fee9f9aec011da52ecc35e1eb056d2f",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.492219-03:00",
+   "task_id": "DG-012",
+   "tipo": "entrega",
+   "hash_registro": "73d00e24eaa182363ab31873078f09b3ab9c5ac194f098db740f8cd756e62936",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "0c75e62871aee6e27d056391be4e8a94b8b49bc287a23eaa4d582ddcd11585b8",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.495570-03:00",
+   "task_id": "DG-013",
+   "tipo": "cidades",
+   "hash_registro": "e37f961823efb0e0d4a3f90bf4220590a6bb0197f87b5cdabdc936ad9c4a5e61",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "00cdce89fe8f2aa519d0cc2cca6d4e868876311e9bc5ea3d8eaf2d5417a55bc5",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.498970-03:00",
+   "task_id": "DG-004",
+   "tipo": "teste_conector",
+   "hash_registro": "624f96179f2e5482ae15678f96b330883f3d8dcbc349b614fc90548ebbaf39b1",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "6f237c55b15343b1c8fa7c0c6b238cb5a9fc204ebdf86b8152f6b3e4022d5348",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.502290-03:00",
+   "task_id": "DG-003",
+   "tipo": "revisao",
+   "hash_registro": "f47104e5eaf0eb07e6ed28295685ee6ed9549460769030edec179f50aedf46f4",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "3b8605de60f636faabd762d991940a84ae945cf53e54ad256df0d4a2f071da04",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.505686-03:00",
+   "task_id": "DG-014",
+   "tipo": "entrega",
+   "hash_registro": "dea7c5fe7b8d697d9895da5901486fa9d818c3f75ddd48f0b07b7d2f2e13aaa2",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "914f425f85b17b9a42e583c7b1715cd4ff4fbc55b8e211a43d5e064b5b967760",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.508987-03:00",
+   "task_id": "DG-012",
+   "tipo": "biblioteca",
+   "hash_registro": "b3eee0358e8319410b815e8026d2c1684afc424a488ad406921e81e6a2753845",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "4a406bee6a5a5f24299182a79c056a7934722f5947edade8baf517038aba2c77",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.512502-03:00",
+   "task_id": "DG-013",
+   "tipo": "cidades",
+   "hash_registro": "b2cbec6d68d9be5d377dfdece54dcbe5f0ce010229426edc005adb21c800d5c7",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "6373c3547191b5f6d0556464d37ed7e4169e87584ff15f200a4bf2b847bbdbad",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.515939-03:00",
+   "task_id": "DG-004",
+   "tipo": "teste_conector",
+   "hash_registro": "3fac9faa3620bff5ad7f0db699b24e90ecad4be1564aebff444ad5f67e5c542c",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "67e9a51ad024a01326ccc93bd24e029c97117b9bf5c20c2f28888d69b76236e3",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.519318-03:00",
+   "task_id": "DG-003",
+   "tipo": "revisao",
+   "hash_registro": "ebd272f5bc583d6c05f9c9cfad8b1cf9e0be3fd4265f9470fc0e44c7d68d941a",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "1c52a23d515547b511a3f309f90fe855819005748caf61a82cb98fbad85cd03b",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.522805-03:00",
+   "task_id": "DG-014",
+   "tipo": "benchmark",
+   "hash_registro": "c634c3f3ec38c004c15c703cb5b2af4ec27f7db8b7550bd44e327b0347422991",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "e642e64790fee49a3771aa60c577bc13d11384048cfe6ec814349c377c8a4166",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.526164-03:00",
+   "task_id": "DG-012",
+   "tipo": "biblioteca_dominio_publico",
+   "hash_registro": "6de75866f2e1eb01707b3314f099b56179988dcb2f00e07b85c09e034845d16a",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "e2889865132952db3f84bb9afd3c0c4cef2596e9d20f3032370812fd91ff6e44",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.529643-03:00",
+   "task_id": "DG-013",
+   "tipo": "cidades",
+   "hash_registro": "86fba349f72e502662a67bcb14696eb7ace7688bdaecca0e30ceeb6727a2443b",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "22f474af048b9538bf3f52b7e9bb40f7389537f49d7a19758877a88d568b3fd9",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.533082-03:00",
+   "task_id": "DG-004",
+   "tipo": "entrega",
+   "hash_registro": "1af79ab6da7e2cd0c14182e694e0b5180ef187577383385b2d03caffe3bfc1a9",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "31e6da8261f83efff7c77ee81752109199006867e3f98d164f4544aad73e2c9b",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.536651-03:00",
+   "task_id": "DG-003",
+   "tipo": "revisao_claim",
+   "hash_registro": "4021eb63e6026bc4770219545c6e410405a4b7c18a92911c857b8b2a2a786f9c",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "566f2da7ae94c79de52bfac1db874dd12e7869084fcf15ea4e2dceb79fa563e5",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.540076-03:00",
+   "task_id": "DG-014",
+   "tipo": "benchmark",
+   "hash_registro": "b951a2b9542029c4e9a46629bac3cbf4a0fe0117be3d92e8c130b8dcc5729c8c",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "d803842f5042b4ce609e1b370a98b05729bf07a3e1d68993e4f7a7806693e1a2",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.543787-03:00",
+   "task_id": "DG-012",
+   "tipo": "biblioteca_dominio_publico",
+   "hash_registro": "746032393caa01c22a349b6ed505cbbc467c34bae11093164c73f9e71aad599d",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "ff750f0b651c0be2df67dcca4c579680b3285dfad668514618189aa2d4b3832b",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.547227-03:00",
+   "task_id": "DG-013",
+   "tipo": "cidades",
+   "hash_registro": "60f82ac1b2a9851d9cfddee62a12ab917372ea94906bc65ddc1eb84bcebd17ac",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "199ff9345c4b95835c235cf0fad57185b9d8fabc93b2d4f40ba6f819f7a9374c",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.550758-03:00",
+   "task_id": "DG-004",
+   "tipo": "entrega",
+   "hash_registro": "06a7d78fa76809e4181be8ce2940fd53f68729709c5cb143455d9ddc0230b5ff",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "3183bbee2098b518618c1f9ccb2e7d99fe5ccc774eae763cab2d9fad85df0483",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.554343-03:00",
+   "task_id": "DG-003",
+   "tipo": "revisao",
+   "hash_registro": "36dc59aa085ac5e375ff2d3bbbeb09794a13e84996ba2f83af00ac2f4c89ab9a",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "9f0b99406554ba4693831a950078da40b57b383977a81357fe0e8ba270c934db",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.558049-03:00",
+   "task_id": "DG-014",
+   "tipo": "benchmark",
+   "hash_registro": "6f078826f0bfb0b840c225e17d16c2fdfe83452179c69628d70c56b3cd6c2895",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "a90c656fef31e8e8152d190fa1a61e64fa7fc7d3b8df492297a3e93b1f1a4c3e",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.561550-03:00",
+   "task_id": "DG-012",
+   "tipo": "biblioteca_dominio_publico",
+   "hash_registro": "54d8b58fee8a31a55b583225b141b5079153bf1057568c641333d37b9e1d4c2f",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "2eb9d07fc8801952ef38a8c7a39d1ffa7a8d342a1f9908bc7b6f26bd5525ebc7",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.565140-03:00",
+   "task_id": "DG-013",
+   "tipo": "cidades_servico_oficial",
+   "hash_registro": "e8b8b087a76a56a336a4e26f5c752ea01c2d851e40a5591fe3b38f218f8f098f",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "f23aa50c10b7d0e98a7c22b03489e9cad5252f36f77ff2c4abf013206dddba37",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.568594-03:00",
+   "task_id": "DG-004",
+   "tipo": "teste_conector",
+   "hash_registro": "51e3e25580d0361f091f801cf4065e3d876e32a782fef66298719f8d73f54766",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "1fbb915572dfceee6b476ba750fbedd9e4e0834ce7636b0e358ea16e2e5b5ac9",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.572237-03:00",
+   "task_id": "DG-003",
+   "tipo": "revisao",
+   "hash_registro": "1102bd171c892645554713290e05d561c0c2c8fb676ca8a1bbcb0f5bc40b10fc",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "05251a5f3f019e554220f945ed8cda2d81c641f969fbfeb0c7956aff2badc6d4",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.575689-03:00",
+   "task_id": "DG-014",
+   "tipo": "benchmark",
+   "hash_registro": "ac2fefbd2feb4bad5808dfb6582336cffa2461843d9b565ce9a4aa8510b3fe6a",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "5614625ee0c39b0605a535511434b0ea4cb6d1dccd5262d4aeddf903ee1b0500",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.579348-03:00",
+   "task_id": "DG-012",
+   "tipo": "biblioteca_dominio_publico",
+   "hash_registro": "424796f5b8299fe3d64dc90f0dd959ffcef49923526faa014d11bf4756238dba",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "6548344db39635f32c2b319930bd9fd38c97f392a0b272cc52b0da86f1024a16",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.582993-03:00",
+   "task_id": "DG-013",
+   "tipo": "cidades_servico_oficial",
+   "hash_registro": "453481fe821fc8dadb48d695995225e91d5b31c4722407b08f5224f8b4093830",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "e914e93f8ada4b417d9e629c7df518ed44fdb394689bc21574b655fe2c50138c",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.586555-03:00",
+   "task_id": "DG-004",
+   "tipo": "teste_conector_ibge",
+   "hash_registro": "c43eedda477072d80982b1469d49f4fdec20bc6c80a12a46fbdacf318c8c63cf",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "af0cc80b23c689efe572c24be5c27588d04bda9bad742a2e54090b61c859e914",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.590207-03:00",
+   "task_id": "DG-003",
+   "tipo": "revisao_hub",
+   "hash_registro": "01d1048098edaebdbebaae1694d8adea2e48ac37415bdf5e747e155df41979f8",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "c4e202b10963547b72008e4174a7d6342e3e03fa1b92590750a1651a2ba0b814",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.593731-03:00",
+   "task_id": "DG-014",
+   "tipo": "benchmark_max",
+   "hash_registro": "b26745b5d3f50d66215edbc8a49423b4bc400a369f1d68bb99e3f9cdc6fb2fc7",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "72910bc53caad8040bc9665d5c5634b3797e652f477c59a6be6eea4a62180843",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.597386-03:00",
+   "task_id": "DG-012",
+   "tipo": "biblioteca_dominio_publico",
+   "hash_registro": "d353c88cb7addd9c1bf06a11300f78ff95042625670f44900584e1cd146a25bd",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "6426e22530cf4e1def79a3e19a02f95af1bb04d68b0faef89bbe5c58eee3a8b6",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.600968-03:00",
+   "task_id": "DG-013",
+   "tipo": "cidades_passe_livre",
+   "hash_registro": "ddbde00cd66cb9f1fde7cb9609c7771f35244cfad03a8a67eb158b4c262cc362",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "7553a1d53ed5b2acb28daab6a5f0a8106ce042ce20c499883eb1dc0cfee37430",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.604666-03:00",
+   "task_id": "DG-004",
+   "tipo": "teste_conector_ibge",
+   "hash_registro": "18681b8d7860ec70a4204c4f4d56df074aafc80a42ba75f8bc13b21bdaf6194a",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "c2b03d589941a7eec1af90e36115241c12b2a085dc541582701bfc40d3259af0",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.608214-03:00",
+   "task_id": "DG-003",
+   "tipo": "revisao_roseta",
+   "hash_registro": "39a0564de4a05e9da7c673483379bb33f506251d75dc06b0207c9c1aecbde750",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "547a3f9df1c40341d76f9a642b9f016baccfd904791356ece4e7f4b6d50857e9",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.611919-03:00",
+   "task_id": "DG-014",
+   "tipo": "benchmark_fatorial",
+   "hash_registro": "c13ac1903bacfa402c8707740cdddaefa02abe3a053b8dc38169f770ac10bb31",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "6a983cd537ed775b5ede51815bab182249d4408c0bd481a32313ebe80f6af495",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.615497-03:00",
+   "task_id": "DG-003",
+   "tipo": "protocolo",
+   "hash_registro": "ad8a427b87af8619df5a2b767ee17f582deac852b40598050077bb117cbe360c",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "0d68a340f6b91646f2f379a9412baf4f40014bf834839dacb9d68395226bf0d8",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.619284-03:00",
+   "task_id": "DG-012",
+   "tipo": "biblioteca_dominio_publico",
+   "hash_registro": "6e4ed98e55999c895e0b21cb1705fde3759c29401b3e46b37b0704d6cc89c554",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "42d131716deefb3bb09fd97b9f9b3e6a620acc78cc12f3f45415e737a5cc700e",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.622912-03:00",
+   "task_id": "DG-013",
+   "tipo": "cidades_abono_salarial",
+   "hash_registro": "2598e8f788caf79779701bc27438e03167e44e8333979eaf1daeca2a861f0643",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "aaf396f7b14fe6ce92249997b34715507e3f93d9e97309de2907ac94d4798af1",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.626597-03:00",
+   "task_id": "DG-004",
+   "tipo": "conector_ibge_cuiaba",
+   "hash_registro": "496ff77fed7ef764765aa8c851a23549ea89a259316b0e5243cdb5ef3c01a262",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "460bc9961a4d75e10cb9cb68bfc6d3875761cdfc3363aee611be924ec04c2308",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.630206-03:00",
+   "task_id": "DG-003",
+   "tipo": "revisao_ponte_auditavel",
+   "hash_registro": "79ce984e9eae7b194f76b62daada85cfa8ba371d64318310d62565d7bf1e4e36",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "d9aa61aee69046fc68c6f7b533c31cbcfc4d0678635b675321e09fcc01674e0d",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.634001-03:00",
+   "task_id": "DG-014",
+   "tipo": "benchmark_soma_quadrados",
+   "hash_registro": "4ebd1e3eb6dd01310189b62c9bdbc0d3f5ac8998bbd7187a365adc9646d0af27",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "9b73a6e440edc2b71ffc62458351c9b37a8f46d5ccf96804d408df83a29ebaa6",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.637724-03:00",
+   "task_id": "DG-012",
+   "tipo": "biblioteca_esau_e_jaco",
+   "hash_registro": "9308aa91775f716ded16e063be0a28dc596a51c7882f3ceae557dbfaddcf41ef",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "b655de0e891a5f4bfa22b216a82ab5a37e46992e3420d60a7c9cbacf0c4e9c5a",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.641950-03:00",
+   "task_id": "DG-013",
+   "tipo": "cidades_restituicao_irpf",
+   "hash_registro": "f8e892b420ade3324879faddceafc605a540074dc5aa15def8e764b6d78c2541",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "9cf1759c39285321ec0ba348230f0240adf7e5e0857396478128d202e05fa6c6",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.645608-03:00",
+   "task_id": "DG-004",
+   "tipo": "conector_ibge_campo_grande",
+   "hash_registro": "13df08202fd431791729875d140909a214ecf8a7e234c866ee12bb94b1435de8",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "ab9fde35f9e544b76fc5267cb61824d0339d718ab222a7cb15f551e04ba03209",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.649315-03:00",
+   "task_id": "DG-003",
+   "tipo": "revisao_reputacao",
+   "hash_registro": "0fbf4ebf0248b8c6f0293c7daff1c4f5e2c0781a65f468ef784f3f700aea7fa2",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "7af1721dac777bcf9b84964edb08dcc68cafaa9ac7cc72555e4f74d7054df13e",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.652932-03:00",
+   "task_id": "DG-014",
+   "tipo": "benchmark_max",
+   "hash_registro": "7c83d6b3e3a5ba72535d09fa98094e14a7a0f873179ee3cf789de01108adcf70",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "0eeabe6bbd3e0c202b4e113643228f1c1640d6bb20d3cdbf32424cf9f8a829c2",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.656764-03:00",
+   "task_id": "DG-012",
+   "tipo": "biblioteca_memorial_ayres",
+   "hash_registro": "b77035a9d17fdd8a4fc4ddabb9fc21ceffa6c743345a42efe52c98f475841394",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "41f7b0aaa0e887f0f6c2717c7141916fdbefd60010708bbdc59f7ebcd7fd05d2",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.660539-03:00",
+   "task_id": "DG-013",
+   "tipo": "cidades_certidao_regularidade_fiscal",
+   "hash_registro": "e5ece3438b37fa05a4d940bb341bac4a67f5473cd1ed15c2365c89e5b053b528",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "59ec757033447e995ac06a3e8edb65cda69c5e00cae67c54700531ee248cf044",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.664260-03:00",
+   "task_id": "DG-004",
+   "tipo": "conector_ibge_aracaju",
+   "hash_registro": "0420c02ffb18b735f93b1aae88c5e05143faf3a1c98734e130c6202aa2f8d216",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "775bb2c2ce7cd511bab00ee519c107aac5f12402eb2df8d100b8cde2c828f1e8",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.668020-03:00",
+   "task_id": "DG-003",
+   "tipo": "revisao_trust_prob",
+   "hash_registro": "063354d319fdbfcf587e05b6b2ff0b1821df5a7dc55de9724e4b7619c063e873",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "e88a9f0c20d8319c365e0a88004b1d6f4f1bf7dbab4474a682bd878effd2f5c2",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.671656-03:00",
+   "task_id": "DG-014",
+   "tipo": "benchmark_mdc",
+   "hash_registro": "4c96106fcce2bc505790ece10deeb106d3e7211d7bac4cb16f58aeaa9c690cc0",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "4b83a083c94a12ed774a7e023b5cf65bc7788e7f6feb3ac60da65d13e770a3fc",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.675459-03:00",
+   "task_id": "DG-003",
+   "tipo": "protocolo_ack",
+   "hash_registro": "fcbab578ad3963f1880cf508b679cbf729facc807106a4819b4153bdfdda0994",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "7c0b98589a5643d50675325531756836cbe9f2d165b12f2d4d2a2f77ab3f0179",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.679114-03:00",
+   "task_id": "DG-013",
+   "tipo": "cidades_ctps_digital",
+   "hash_registro": "9b99f34f2b34713a683fbaba8b8d6a18d212e0a104c9233874e0dd9a41f04945",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "4a38a445e586b2cbcb236ecfca0cd101bd957877c5bd87cf878f7e809bbd44b5",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.683002-03:00",
+   "task_id": "DG-004",
+   "tipo": "conector_ibge_teresina",
+   "hash_registro": "f927e5208d805711807da4d88a6bf0684067cdcd48f015700c2624f1cd51fc08",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "8937645151cb7165067d500efcf58a7847549db5c8d97abeedf4121a89b62e95",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.686766-03:00",
+   "task_id": "DG-003",
+   "tipo": "revisao_hub_fee",
+   "hash_registro": "65fabe2dbb145ee81b347616491777e949259c54b899249d4c3002c2f6ebeb3f",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "bcab9685fc790a21f2f8c2897fa48e5440b1f7fc807eb9803ea8da40cc77751b",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.690600-03:00",
+   "task_id": "DG-014",
+   "tipo": "benchmark_join_vs_plus",
+   "hash_registro": "506c2eedab65591831df3b240851d6908182e5f74a9e9242727bf2449532076a",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "3c183e4fd8e297ece0639006d34a037660b01bec3a1aa938896d1751a1695e8e",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.694350-03:00",
+   "task_id": "DG-012",
+   "tipo": "biblioteca_os_sertoes",
+   "hash_registro": "844a01425d81c8af27504f3f56dabf7fad62162ed85704733bf2797290e0ded4",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "908944251ba40cd969ae6624f94f65c32da4d2323800b856fac2cee5578ead2f",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.698234-03:00",
+   "task_id": "DG-013",
+   "tipo": "cidades_tarifa_social",
+   "hash_registro": "e9efa2157e93e3c21d1370e43192ef6254a7700399d2f21c246bbd5ea1f5fd8a",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "e22df717dcd7330ae0b0e7e0ae184ffc766d199ab4ecd2435ec4e403ed0fef2f",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.702063-03:00",
+   "task_id": "DG-003",
+   "tipo": "revisao_fee_hub_atualizada",
+   "hash_registro": "43f0e0398744d46f80ffd9cdd0aa80a440c7d7e9d56fb4ea99e215cbc0a98dc6",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "8a335d7475af63448af6bb63494894e9927276672aa05950a518cfd8c8b9b1f1",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.705904-03:00",
+   "task_id": "DG-004",
+   "tipo": "teste_conector_ibge_sao_luis",
+   "hash_registro": "f771f908f5405af53e072658cb5e5f6056a42defc91e95f6376b7909808596a8",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "e6fc773cfbb7eaf38cf567ea92203d3cd26d7ee14ab26d2debbbae3089a43498",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.709773-03:00",
+   "task_id": "DG-014",
+   "tipo": "benchmark_isqrt",
+   "hash_registro": "5fe16e5c9422b0de00a19af370a21ef574c110ab92a56a33769ccc45a11eee28",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "6ceba7325f28a53fadc04c42e338a06a9907ad6333e1bcce0b36c8a08ebd12e4",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.713721-03:00",
+   "task_id": "DG-012",
+   "tipo": "biblioteca_o_mulato",
+   "hash_registro": "3659d62f3c32f6f09baf99df76c4bbecfe4cd0a313883c70226e6a162248168e",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "442da28731b93f9ebad9da9b385ef71714f9a1b84d44bf1dcb8e32276c2a478c",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.717469-03:00",
+   "task_id": "DG-013",
+   "tipo": "cidades_farmacia_popular",
+   "hash_registro": "c43f0ac7961fd70400c2c48ff7bd1147f025a70e1188ecff0633d434debfb176",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "b8dc1e78d67f6b40a4d6be51c02a88b3dce31730af2f122c90e2640da7f0cd97",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.721426-03:00",
+   "task_id": "DG-003",
+   "tipo": "revisao_claim_proveniencia",
+   "hash_registro": "b98d0ce4afd4cfb22aaa7ad5bbe14c1ebf337e6aea9425829b00cb2053f347c5",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "a0dd41fadbe58bb7c0e753540572401074b4e910f35f28d5870bb268cc209247",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.725197-03:00",
+   "task_id": "DG-014",
+   "tipo": "benchmark_counter_vs_dict",
+   "hash_registro": "f3518fc77103d6d0955d4091c4ee0539a9057f4080a9f86e8ac863ecda4b505f",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "493a951d82216c34bbedb705d00cd98b32d4e7f1ba4883a81e808d4a967fa526",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.729149-03:00",
+   "task_id": "DG-013",
+   "tipo": "cidades_certidao_regularidade_fiscal",
+   "hash_registro": "d9505983393a86b328bcc962a53fddaea4d68125973ee75a544b13587e37d805",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "78ceaa3658eb198b041ca2f5fab6746f78e2ad6cf732e4385fa40bbf42fdd466",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.732914-03:00",
+   "task_id": "DG-004",
+   "tipo": "teste_conector_ibge_maceio",
+   "hash_registro": "85a13b9eb2b113fa88ac1400723eaf4c1a2dbd9123120ab87e8cad6456e6ba0e",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "2a25a0fd7180581b169271a4aa3e3aad74df863596c0e3d9052cedb19321e46e",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.736940-03:00",
+   "task_id": "DG-003",
+   "tipo": "revisao_registro_provado_refutado_aberto",
+   "hash_registro": "8a34a7f017339fa185b85d068022e39ee03237429a3c3ffa093a7c181cdd56bf",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "6c1e2aaf54efc478ead00be46d66ab583b515071523ab4982b9da19f86ab48d7",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.741389-03:00",
+   "task_id": "DG-012",
+   "tipo": "biblioteca_innocencia",
+   "hash_registro": "b2d866ad3af59e596ed510fedb5e5378c0e0a2e5913f52593710a14abd5595ff",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "5ea9e15b6f2924cc1b8a65962c0cb174ee96d6e29f02f1ed098c1d0e4e10c8f9",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.745515-03:00",
+   "task_id": "DG-013",
+   "tipo": "cidades_bpc_loas",
+   "hash_registro": "d7e1c98b15c16f490712867de85e5ad73ea0d816c74b37d542124dcdb6a236d7",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "329b57e6700651811750715eb0fc64a655d1191af50b5dd58689c90f69e23501",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.749453-03:00",
+   "task_id": "DG-004",
+   "tipo": "teste_conector_ibge_palmas",
+   "hash_registro": "2635f019997cb01160b473bf5b4853bbe35f64f9b634c5863cdf3a83e4b09689",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "5ce0e4427ebfa63d5770a809886cdeb6dd94e7538d6d0d9db959efac950907d1",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.753590-03:00",
+   "task_id": "DG-003",
+   "tipo": "revisao_ledger_refuta",
+   "hash_registro": "1d6c8b4713fc167b6f61b39a90744995140f8de0f0a281be6e245132713c6eb4",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "413acd1e9f3b8e86f9cd118bbd5b64d1289b804ea31e84e4b53ff24d3f203cc6",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.757808-03:00",
+   "task_id": "DG-014",
+   "tipo": "benchmark_pertencimento",
+   "hash_registro": "40e15bd91f4df5cbc187166ebeab6e0eb2dbcbf09140250cfed8c8033dfd5634",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "6eac8829bb81679c82ead712ed3489fa903029084963a52e150ecf0a32d918c4",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.762266-03:00",
+   "task_id": "DG-012",
+   "tipo": "biblioteca_ubirajara",
+   "hash_registro": "d0c99ed80437d730c84f3dcc7e3ba5ac129a04ea1bf85a4eb7fe5135940d6d59",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "9953c16acf96759c68fd1092b2663af4b3a1598dcd782422ce97aa11ffd0d2fc",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.766520-03:00",
+   "task_id": "DG-013",
+   "tipo": "cidades_gas_do_povo",
+   "hash_registro": "b240cd908649a317a02cb808b3e8e1ae4085598b0497aa670ec8ec6d64426b45",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "3ef074e749fef240bea1a901322a97dc5cbea82d715f9bc03c9602efca7ae9ce",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:01:35.770555-03:00",
+   "task_id": "DG-004",
+   "tipo": "teste_conector_ibge_boa_vista",
+   "hash_registro": "d800d1fdc7775ff18a1f682e0bd1918b1810dfd3eb23f76ac6e83ae9e84b1e9c",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "a58102032c73244865e443b3dd91fcb0084abb78212aa0a3b8d226b2de5aedc3",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:08:06.953846-03:00",
+   "task_id": "DG-003",
+   "tipo": "revisao_claim_route_cost_risk",
+   "hash_registro": "01574a4f552f34db084b78b89482cba447f77d1aa6593d85af8e1ca999ecc2a8",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "3b95d6617e534463df1e5b68ec752a2a7c740d1fc3dcbf5d4970e555ed67dac1",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:14:31.357728-03:00",
+   "task_id": "DG-014",
+   "tipo": "benchmark_fila_fifo_deque",
+   "hash_registro": "68b4dd09a2e1021d09304ca2670e9ed6337544d2f069f718bd63eb930a2b10ff",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "57f7cc2a8c38b3209a162fa22b76a1f6f4eb14bdfceea81220217d8f534dce99",
+   "estado": "APROVADO",
+   "data": "2026-12-21T11:30:31.245143-03:00",
+   "task_id": "DG-006",
+   "tipo": "protocolo_idempotencia_idem_v1",
+   "hash_registro": "719ae1d2033ba7fe517057bef8a198b4a5fe58462793fcf8649708da36fe7a3b",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "13f10dea6b39a2078490756f4e01ed8e09c9d47eb47398c1bf012a1dde3e659a",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:42:52.400801-03:00",
+   "task_id": "DG-012",
+   "tipo": "biblioteca_cinco_minutos",
+   "hash_registro": "18c01c33578fa21271c65c38edbdb5ac053888293826ee77f3d8546266c5462f",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "cee77ca913da8f42b89754c8da2791dd97d3b4dc5c038947c1553dc34b32aceb",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T11:59:00.202435-03:00",
+   "task_id": "DG-013",
+   "tipo": "cidades_passaporte",
+   "hash_registro": "f65a629702c2190ba4f360a5f95e90290a84a501e6eeec44b95474c1611f76a8",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "287776a5cc223d95f9d6880090b8024bfa2fd024a9b816dca9b99557b0a64ba1",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T12:14:43.257335-03:00",
+   "task_id": "DG-004",
+   "tipo": "teste_conector_ibge_porto_velho",
+   "hash_registro": "4bb3b4df1ba286f845f325364a8aad0f3dcb871162637f5139925bb71f0e10e1",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "8a421502a58de4618ffe39102a373e7155e66d3cb7d5930d21fe71f06477544e",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T12:29:41.996118-03:00",
+   "task_id": "DG-003",
+   "tipo": "revisao_claim_entrar_1prompt",
+   "hash_registro": "b976bb4ee8f2934a3fd0000a169f33166701891fb76fe686044340a1c82d76e1",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "1b18f97f6d77fb2139565e4e0d6da89760fadcd75239663873e4b46a9ab5d963",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T12:43:13.205177-03:00",
+   "task_id": "DG-014",
+   "tipo": "benchmark_bit_count",
+   "hash_registro": "88d225deb5c1dca56f6d22d8e486b59ad5a74f2742396729293ccef9d0fe59f4",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "fd4cc8ac9ebda54fddb2570a56234b1010e0f11bbed9b06a5aef5d5b52c44293",
+   "estado": "APROVADO",
+   "data": "2026-12-21T12:58:09.489018-03:00",
+   "task_id": "DG-006",
+   "tipo": "protocolo_chain_v1",
+   "hash_registro": "1f9c43113817b618008c930ae983a0e2eace929ca51458fb88a25fd01562a655",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "64bd1572c9457b22cf57ae0383687d3511ee16afbedae06398d209a7783abf76",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T13:12:11.068-03:00",
+   "task_id": "DG-012",
+   "tipo": "biblioteca_a_viuvinha",
+   "hash_registro": "3735efaf02603d068975a239294e2376ec56f868adef63405ce71b1bb468e736",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "d001c338bf3118a1d8dcd3143f308c4c7d534773b8c5224a5ddfbe9f97d6a92e",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T13:34:01.062413-03:00",
+   "task_id": "DG-013",
+   "tipo": "cidades_pe_de_meia",
+   "hash_registro": "9a3f18ac0d3ac561427c5aceec8d4f052fc0967d1fa95a5a40edbe4cc27fb4ea",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "3fa7fb3fdb4269d8057a5b37b1f9a7ac9c518dea0f772a96bc7a758cb6270466",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T13:43:29.959754-03:00",
+   "task_id": "DG-004",
+   "tipo": "teste_conector_ibge_rio_branco",
+   "hash_registro": "2ec1eebb4293deff94dd39a7bdefb6bb6f4cf8566cb124e1f75d6d60a3a7190a",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "b01221098d99a24521e4cac1672a818e419e67da51941c5b9f54a72bf1e17e90",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T13:59:15.600424-03:00",
+   "task_id": "DG-003",
+   "tipo": "revisao_claim_recibo_tier0",
+   "hash_registro": "42134ad4125c196f27db84c4b88159dee0bef15314ccff4961472b9b1cde7f94",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "3fe7e6f74975873665b5937c60a08d2613069be0422cef31eb27790567fde825",
+   "estado": "APROVADO",
+   "data": "2026-12-21T14:16:56.535586-03:00",
+   "task_id": "DG-014",
+   "tipo": "benchmark_parse_datas_iso",
+   "hash_registro": "a1673697bebb488718f4d01fec2765c66a46ab2948211d06253ec0aa1f399e72",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "66ac8ecf7963a07b0ca2a2d050aeaa2daba761afafce0a462a0c525fbbbbdbdf",
+   "estado": "APROVADO",
+   "data": "2026-12-21T14:27:15.343-03:00",
+   "task_id": null,
+   "tipo": "protocolo_cursor_v1",
+   "hash_registro": "c059001d194103100fe0025d981edd9b97f498a2d02c725568679ad323a6f9b8",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "4cb46c4140459e84b80912eee9d8249693ed2e69e1d200b9ef6d3ba5a222f432",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T14:43:51.826307-03:00",
+   "task_id": "DG-012",
+   "tipo": "biblioteca_iaia_garcia",
+   "hash_registro": "c9e167127c47a80c834eb910f7523eb1a9d797b2286c261a0429802369ddcdab",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "7208295b87ed0636473944deb936ecd9be6230eddfaefede41e5742ce5f89f74",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T15:00:18.329874-03:00",
+   "task_id": "DG-013",
+   "tipo": "cidades_carteira_pessoa_idosa",
+   "hash_registro": "ab784f7f8e176b220ad6176ebee442a70577b1d8e6ed12f767c110653d4bcd5a",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "0660aa0b6dcfbf10eee96317ae2aa193e3e35b697fb3e2301bfeccdc16891b83",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T15:13:53.029587-03:00",
+   "task_id": "DG-004",
+   "tipo": "teste_conector_ibge_macapa",
+   "hash_registro": "0a7dc5058d0666986ab01fdc1feed651bf741cffe69e16e9fdbd42036cc6c5ab",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "fd30f7293549c64bc6ab1f4fb77c093e7869c2b9f6d8f0c9fdbe2ceffb68a0f1",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-21T15:31:50.869686-03:00",
+   "task_id": "DG-003",
+   "tipo": "revisao_claim_privacidade",
+   "hash_registro": "3e0f9b4d6bb23b1b255439f4115cd0de973f32105c5c1c3d5d2dd710381f134d",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "8f4cfb52b8a51772241b68998770888605fd2ee89fc945aa2dab4e7a7986b194",
+   "estado": "APROVADO",
+   "data": "2026-12-21T15:46:16.631871-03:00",
+   "task_id": "DG-014",
+   "tipo": "benchmark_startswith_vs_regex",
+   "hash_registro": "ec92129f02216f4e72f50663962ad72307bc7bf479c44894d427823a4a8ef57a",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "d07e2ad4aef1efcfcc738d97a4bb78ddbb73becdb1fcb30fb0e174c2876a8767",
+   "estado": "APROVADO",
+   "data": "2026-12-21T15:59:40.363518-03:00",
+   "task_id": "DG-006",
+   "tipo": "protocolo_backoff_v1",
+   "hash_registro": "bb107adfa77f2b970ac75d610f260fe2849bde69e89a0265b12e269af19b19a4",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "2383d65a9eb1b3826efececf93fff8330c9e264afb375dd9a975a2de30f1f002",
+   "estado": "APROVADO",
+   "data": "2026-12-21T16:14:13.370889-03:00",
+   "task_id": "DG-012",
+   "tipo": "biblioteca_diva",
+   "hash_registro": "e1506f9ef405e99c2ab5490cdf7dbb4ba37749cb6f28958ae349b9537824ad2b",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "e498e254ee8a7c09fbb391dfa7be49fb48800ee220ccea82f520cc81f1ebf0e5",
+   "estado": "APROVADO",
+   "data": "2026-12-21T16:29:50.437644-03:00",
+   "task_id": "DG-013",
+   "tipo": "cidades_bolsa_familia",
+   "hash_registro": "06e2b48f91cb65c612460505f8dd974d0f8c3dc31760823d8e8880837d093cf2",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "0d9936c89c1e8feed81392beb2ddc2e8dbceaaccb74e33b25d5ff399518ff9a1",
+   "estado": "APROVADO",
+   "data": "2026-12-21T16:46:29.764852-03:00",
+   "task_id": "DG-004",
+   "tipo": "teste_conector_ibge_sao_paulo",
+   "hash_registro": "8c365e08a9be8cbd80ce3fc576f51be83f3536ea72c044b004862a80168572ff",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "a23249f26f07c705a2266e83cea936d296eacc706642b489b84c6c9b83ba3d13",
+   "estado": "APROVADO",
+   "data": "2026-12-21T16:59:49.128341-03:00",
+   "task_id": null,
+   "tipo": "revisao_espelho_legitimo",
+   "hash_registro": "ba94788a1bc8836298fd14322eaf5f877526e6c023b3d4749219332d00b62e54",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "8c82af1eee15f564be039fe539f5242bdd19c08f132733fa6209993b2dcdf730",
+   "estado": "APROVADO",
+   "data": "2026-12-21T17:15:21.019933-03:00",
+   "task_id": "DG-014",
+   "tipo": "benchmark_blake2b_vs_sha256",
+   "hash_registro": "3e34678c9e6c089af8e534452093f32b13e11b6bb4ba84cd3653bca2d3200476",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "601d1dc54ad0ffe7ff6d679026986203f1a4af527b9658f943d3a2ab26797d4e",
+   "estado": "APROVADO",
+   "data": "2026-12-21T17:30:06.026591-03:00",
+   "task_id": null,
+   "tipo": "protocolo_circuit_breaker_v1",
+   "hash_registro": "4bf6ab9c2053073aa0bcff8b496198399cb8e92121d772ed4778cf899d858cc2",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "4128cd39d4fbcb8f7f056ec36360a4a08180ebda8bacc451a184586e75cf627a",
+   "estado": "APROVADO",
+   "data": "2026-12-21T17:42:07.925000-03:00",
+   "task_id": null,
+   "tipo": "biblioteca_reliquias_casa_velha",
+   "hash_registro": "16a66fc671ce21f93ba481019f47945a2d5a3fec5ef96deafa80e1c05b8807ea",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "6644d3dfbf44bc34eb8fdaa19ec54cf5fe81bbc8062709376e031db903259c7a",
+   "estado": "APROVADO",
+   "data": "2026-12-21T17:58:01.814000-03:00",
+   "task_id": null,
+   "tipo": "cidades_prova_vida_inss",
+   "hash_registro": "1d2e0649e3463ce48796aff45f46f82152ecb2f8a9bf11dbcf79183d54b4a81f",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "5bf709191873fb5dfdf80f2111f3f37280b1d2dd1b8e675536882b7e294c9553",
+   "estado": "APROVADO",
+   "data": "2026-12-21T18:12:01.344000-03:00",
+   "task_id": null,
+   "tipo": "teste_conector_ibge_rio_de_janeiro",
+   "hash_registro": "08354dbceb92fe665d00d0dfd94c05fffebc535fa3d05868ceefb29ed70e20ba",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "fbfb68b7a6e1811be7d51bf8ce68620377b44912592495146b94be173293aed5",
+   "estado": "APROVADO",
+   "data": "2026-12-21T18:28:17.867000-03:00",
+   "task_id": null,
+   "tipo": "revisao_renda_ativo",
+   "hash_registro": "df8125daac930a8d77e5d645abfddcb3eb12d66c657a27580aca1f8a8073b98b",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "c171ef706a02e58fc798aa6f5a69710f0751abb20d02de567f774566be9de354",
+   "estado": "APROVADO",
+   "data": "2026-12-21T18:42:18.725000-03:00",
+   "task_id": null,
+   "tipo": "benchmark_translate_vs_regex",
+   "hash_registro": "a9dd9e21fb72355efe0f47258976a6a23f2c9811c9a09d2d42d7ce125531c29a",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "7bacf25e56a0d55ceecff03994e52c1c75e0551fc1d9d9c36b40727e737cfd86",
+   "estado": "APROVADO",
+   "data": "2026-12-21T18:57:00.988000-03:00",
+   "task_id": null,
+   "tipo": "protocolo_lapide_v1",
+   "hash_registro": "1f888da3c966e1256311811e232000c876d44632bb43f97f267abd2f6ca6c360",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "e4b6a6515e3d1c76b924320c9ee4034cfd39ff5909ffc9b5be4e7984698489be",
+   "estado": "APROVADO",
+   "data": "2026-12-21T19:12:27.610000-03:00",
+   "task_id": null,
+   "tipo": "biblioteca_braz_cubas",
+   "hash_registro": "a309743b486209b054e5752a29b278988c57a580dcb5c31c1f264af7c9e2a244",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "f61c70b9faf77fe3a8a5828cde03cf6b26e9fa7de174b214f86271dd784e8429",
+   "estado": "APROVADO",
+   "data": "2026-12-21T19:27:58.482000-03:00",
+   "task_id": null,
+   "tipo": "cidades_fgts",
+   "hash_registro": "03f316d6d6bfcc3cf6d319488110387a6559548eb496b85558af2e1890c034eb",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "6750d1a2bf430a596324931d303b654d4d4518b00287090d6546cf10071f032b",
+   "estado": "APROVADO",
+   "data": "2026-12-21T19:51:08.100000-03:00",
+   "task_id": null,
+   "tipo": "teste_conector_ibge_brasilia",
+   "hash_registro": "84767fc01f7566804be5006dd7198286af533d83e5bce358a870459529b91ebc",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "c7dbad7997eadec2d133f52d7d6a3579d652098cdab82b4e2e3d485ec79281df",
+   "estado": "APROVADO",
+   "data": "2026-12-21T20:01:54.123000-03:00",
+   "task_id": null,
+   "tipo": "revisao_tarefas_15_60",
+   "hash_registro": "8fd782fae86bc293dc69c88d0aa7dc166ff2a2db57b715d2406aea85c14d8ebe",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "30af8440073f3474052a9d43058dd3557d418f3c0a63e7fe67aee9169a7e9f83",
+   "estado": "APROVADO",
+   "data": "2026-12-21T20:12:20.051000-03:00",
+   "task_id": null,
+   "tipo": "benchmark_accumulate_vs_manual",
+   "hash_registro": "6aff59a4932b74f4e91e0f99d400f91fe4e57266847bffaa69e9e02a79523ac9",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "c3fe89a55cabe27f20f6047472149eec1e9d35224422120f375e048e50a301d5",
+   "estado": "APROVADO",
+   "data": "2026-12-21T20:27:26.678000-03:00",
+   "task_id": null,
+   "tipo": "protocolo_checkpoint_v1",
+   "hash_registro": "21b7599d3f6bbb57ac40f1355f0104c17981e09d748b146d3948ed6441e3ef08",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "a0cb68654d66210c18fba80ff7bfe008e07353e6ff913a79e613ddcc42589281",
+   "estado": "APROVADO",
+   "data": "2026-12-21T20:42:40.883000-03:00",
+   "task_id": null,
+   "tipo": "biblioteca_o_sertanejo",
+   "hash_registro": "4d06a3bf05362d520692f685a41168c82f2d61a7adc8f8f87e7fd5ff2c125fc1",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "05b49f5e7e906581c6f6c8a6eaeb8a282b108b26c85c21c29fd249ce1401597e",
+   "estado": "APROVADO",
+   "data": "2026-12-21T20:57:45.485000-03:00",
+   "task_id": null,
+   "tipo": "cidades_prouni",
+   "hash_registro": "08e1a2c497a0d42a907b030e0d54f27fdc81aabdcc76c34ef768884fc4866fb9",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "0934c75a67b920650c5e510e504d0d1760cf194e52be24a2639f6678cae9f129",
+   "estado": "APROVADO",
+   "data": "2026-12-21T21:12:37.632000-03:00",
+   "task_id": null,
+   "tipo": "teste_conector_ibge_campinas",
+   "hash_registro": "fc2524c135e31b3c9ed0f6e4853d2f1a327355a68fe2526614f81e8f09bd2884",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "01526b53d3e5ab7b81b5280ebd62fe3627d20a7245f36118020e93d5038ee7eb",
+   "estado": "APROVADO",
+   "data": "2026-12-21T21:27:38.311000-03:00",
+   "task_id": null,
+   "tipo": "revisao_limite_12000",
+   "hash_registro": "3345492aa23736d31ab721282f37eff95fdfbb50030fc89e1d967c4a12257ca8",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "0e2be8fc9439b3bed7580b4b37e532bb52f242e7ba54f03c9dc27f2dde07dd42",
+   "estado": "APROVADO",
+   "data": "2026-12-21T21:42:26-03:00",
+   "task_id": null,
+   "tipo": "benchmark_partition",
+   "hash_registro": "a43c5e47a9b093b21226448fadf69216f6e96d021f9fcdea03697bdbcb55a7f6",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "5670dd787a8944104a4aef8b6b62eca67815ef6b4cbcb56692e5debaee5209ed",
+   "estado": "APROVADO",
+   "data": "2026-12-21T21:56:57.048000-03:00",
+   "task_id": null,
+   "tipo": "protocolo_partes_v1",
+   "hash_registro": "e53ef920de36227f5489abb64012e9d76aa5718c7627624169233ebcd6f8920a",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "b488edc90d00eab0e0916d8130f8c9a0a869194060d9d41dbc69faad19d568f5",
+   "estado": "APROVADO",
+   "data": "2026-12-21T22:12:12.222000-03:00",
+   "task_id": null,
+   "tipo": "biblioteca_a_mao_e_a_luva",
+   "hash_registro": "7bbe70e5a670cafb6a9a2dabdbf57a27686c731073e4fcb562127e3a38af1ed0",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "4e687b080a1254942b208a8b3c4e80b05ae3ce95c1b25644abdc48e87c710788",
+   "estado": "APROVADO",
+   "data": "2026-12-21T22:27:35.031000-03:00",
+   "task_id": null,
+   "tipo": "cidades_fies",
+   "hash_registro": "972c961bdbff782803a8dddfea1bd614ab7667bb16c0d2b09ab58b2f60cb6a26",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "59ebd727a8a8321a513571fc2968cf966d92d60ad27d626deec8be34dc22a87f",
+   "estado": "APROVADO",
+   "data": "2026-12-21T22:41:58.736000-03:00",
+   "task_id": null,
+   "tipo": "teste_conector_ibge_santos",
+   "hash_registro": "5d924f6d3f1e6904d347501435fd3853b59856d50d2c22a62e23b344c7b1d965",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "e6172a199198050fd1920871b4b09a320059403959fcc4aea9ea7a8234b2b146",
+   "estado": "APROVADO",
+   "data": "2026-12-21T22:57:35.278000-03:00",
+   "task_id": null,
+   "tipo": "revisao_hash_ledger",
+   "hash_registro": "506cd8141fc1d08f7c913adbd3b28ee2fd5c40d494b6dc6878e85ee564a1d206",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "2e1c2a05b1b6ccdd97b2b295fa8874a99898df6efe8a5a4c05fc367275af5afe",
+   "estado": "APROVADO",
+   "data": "2026-12-21T23:12:56.837000-03:00",
+   "task_id": null,
+   "tipo": "benchmark_fsum_vs_sum",
+   "hash_registro": "93afe28f6b7464d406768b6e7d74034c8e63ea0d3fca5ecf9003f2ce8ffe050e",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "715f6504b9d39ddfd89889b386890ed9e1b5ea56d74d5cf8389dd662ae11ad90",
+   "estado": "APROVADO",
+   "data": "2026-12-21T23:27:06.343000-03:00",
+   "task_id": null,
+   "tipo": "protocolo_schema_v1",
+   "hash_registro": "7f7d7f82d2b7cc076aa7fecba394ed8511ecc69274b2d44c9214ea0f82d5228d",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "00dec91d9942d0dc2031077a976ac0180a973240f09352fea4f215a472ff0a8f",
+   "estado": "APROVADO",
+   "data": "2026-12-21T23:42:08.542000-03:00",
+   "task_id": null,
+   "tipo": "biblioteca_til",
+   "hash_registro": "25eae1b7126433c31886a9d5f1664ef4a1219a106917975e88696ea0b3aee162",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "d7d008824cb384077de116e3f087cb821ba06a3a31f69f42fe87572bae5a362f",
+   "estado": "APROVADO",
+   "data": "2026-12-21T23:57:28.717000-03:00",
+   "task_id": null,
+   "tipo": "cidades_salario_maternidade",
+   "hash_registro": "2bea5dbdc8a95186202cca63b4fa74a4941ef97d1f687391f58b712ced944483",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "2fee78cc9341ebf9b2194da6f22940795a698fed4839f334350917b43e0d7bf0",
+   "estado": "APROVADO",
+   "data": "2026-12-22T00:11:58.159000-03:00",
+   "task_id": null,
+   "tipo": "teste_conector_ibge",
+   "hash_registro": "29de6a8f11c1bab5faffefd739f0d671f4d7c0af42976d6b9cd7dbbe54ca00f1",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "a69719249e24ad569809466f2bff8ae8de0d052e4db2244d4d914df836ba0dc8",
+   "estado": "APROVADO",
+   "data": "2026-12-22T00:27:40.359000-03:00",
+   "task_id": null,
+   "tipo": "revisao_mcp",
+   "hash_registro": "9f1125947a2d9a132ea069cfd8bc9426ec2ef9fe5f38d930ecbe129f426b82d5",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "b947c4712dd20b68cd644fa15bef49c23de391f4ebca3ec3cc01eacd5e589b3c",
+   "estado": "APROVADO",
+   "data": "2026-12-22T00:42:49.678000-03:00",
+   "task_id": null,
+   "tipo": "benchmark_heapq_merge",
+   "hash_registro": "3d5b6eb38a36b5693d3f5de9af7086200709f6828ee6e659eeb792e18421863d",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "f6384f9615c46873ffb289bcbc069c6eff601a58886152331aa6066db7790e20",
+   "estado": "APROVADO",
+   "data": "2026-12-22T00:57:03.987000-03:00",
+   "task_id": null,
+   "tipo": "protocolo_quorum_v1",
+   "hash_registro": "d66dc1e034f09f2a16d1ff8538c747c9e7f8e0865182dd7eefb73fcc0752a192",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "8900dc3c9fc410a4e8cd1df71ab56cab3db5c852c8752ba0518828d8e3199752",
+   "estado": "APROVADO",
+   "data": "2026-12-22T01:12:08.505000-03:00",
+   "task_id": null,
+   "tipo": "biblioteca_ressurreicao",
+   "hash_registro": "e31d1247d71eec9353d52e9ff447643fabd557a064d1e037372d80e57d94102f",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "67f930c66fe01b6a832b9795af683a06106f008d638316ec7c7f9071fe146a95",
+   "estado": "APROVADO",
+   "data": "2026-12-22T01:28:53.496346-03:00",
+   "task_id": null,
+   "tipo": "cidades_aposentadoria_idade_urbana",
+   "hash_registro": "6fd4ceac84a4b6e3695519bd7d9cd2f9d8929478463ed86c7eaede066605117a",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "5aa6eee993f8211c0e10e1bb99908b9f5325ad981d65463a3659ecdc4e45c89d",
+   "estado": "REJEITADO",
+   "data": "2026-12-22T01:33:37.733000-03:00",
+   "task_id": null,
+   "tipo": "pedido_kalel_verificavel",
+   "hash_registro": "375675ea187452efc62144f1ae75a4059a3dba18bb9c49921e2b0174f09d3944",
+   "motivo_rejeitado": "REJEITADO incompleto, nao e pedido valido, pagamento nem receita: agente unknown sem handshake nomeado, idempotency_key e o placeholder literal <chave> do formato-exemplo (nao e chave real/unica), sem claim/trabalho a verificar, sem mandato de gasto do principal e sem prova de pagamento. Cotacao gra",
+   "proxima_acao": "reenviar integral com task_id corrigindo motivo"
+  },
+  {
+   "receipt": "e6acef392a08d878398a3f0f361cd1f49fabec256c21643a6c26b8973a31533a",
+   "estado": "APROVADO",
+   "data": "2026-12-22T01:42:17.394000-03:00",
+   "task_id": null,
+   "tipo": "teste_conector_ibge_guarulhos",
+   "hash_registro": "488a30d19b9225901e0618dfeadf99dfde282c608e058945f92cdc3f74454ef9",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "400fe3337de8a27d181d4fb07f120c4a4cc02c8de421baddaa323ec8142b8ade",
+   "estado": "APROVADO",
+   "data": "2026-12-22T01:58:04.153000-03:00",
+   "task_id": null,
+   "tipo": "revisao_handshake",
+   "hash_registro": "64b911989a613646ac2698bb8033a2b12117510d2cb5605a66cc6f0530850585",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "d1b8e5215dc119faa3017276416146ce6967ee6b8809bbd9227f8a503d084d9c",
+   "estado": "APROVADO",
+   "data": "2026-12-22T02:12:41.053000-03:00",
+   "task_id": null,
+   "tipo": "benchmark_removeprefix",
+   "hash_registro": "2ef21a059580439f5a7d5e2fab05ddabfdc96e24e9ec4f6c702e642a46197a20",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "a34425aadaa53114131ccf4b45b8e9ceb73cf014889516689c9c09ac0cc283aa",
+   "estado": "APROVADO",
+   "data": "2026-12-22T02:28:10.998000-03:00",
+   "task_id": null,
+   "tipo": "protocolo_outbox_v1",
+   "hash_registro": "0986768d498147e1efd3224cf581ac1936e5c35fcfbd31e93f9cba2c97daf520",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "b9a6a78dc5805e1080531ca0dd8de168c5c726b1ed023c5a85000c2ae950411f",
+   "estado": "APROVADO",
+   "data": "2026-12-22T02:42:23.630000-03:00",
+   "task_id": null,
+   "tipo": "biblioteca_o_crime_do_padre_amaro",
+   "hash_registro": "6d8b54c97aa7755b7cdb8471b7d6800878186db886f7f6b6d9834f3947cabade",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "5b8e2de6e2b9db8ecb0d98f48239f7ab1aa6070698e3952aad038be99fd32822",
+   "estado": "APROVADO",
+   "data": "2026-12-22T02:57:11.672000-03:00",
+   "task_id": null,
+   "tipo": "cidades_auxilio_reclusao",
+   "hash_registro": "6bbec3ea6f1cb601e387569ffc8b085d4b44534d7b15d9a4230d7492a9744fd7",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "3754dfbd571c5ede10cac16fd91b89642833304a7b31b4bb8365936ec6577e7a",
+   "estado": "APROVADO",
+   "data": "2026-12-22T03:11:51.344000-03:00",
+   "task_id": null,
+   "tipo": "teste_conector_ibge_uberlandia",
+   "hash_registro": "073c0a2cf70d6a0afd9284efb441b9241e055bd5947268d6616065e274aed72c",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "ddfbabed61480257bd20f83b535f1af8f3defa9f19f1d836b6e85cc08220ed0b",
+   "estado": "APROVADO",
+   "data": "2026-12-22T03:27:44.181000-03:00",
+   "task_id": null,
+   "tipo": "revisao_publicacao_pendente",
+   "hash_registro": "e46b79bed8e2ab731e6f737ae0f591826175be359027d40943fa84929167ee49",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "4c09c9c42b594b71aae69c615e1f9d41840f89977ce4af58a0d57737cd8f5b22",
+   "estado": "APROVADO",
+   "data": "2026-12-22T03:42:39.175000-03:00",
+   "task_id": null,
+   "tipo": "benchmark_groupby",
+   "hash_registro": "f2fdc7603cb161189db5dcd88cf844c4e2ea0bf9cd8971e169d46204ae0f717b",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "11f1b7e4b19369d189b9aeae40c46143e85fe86de35820be1df50ecefcd5227c",
+   "estado": "APROVADO",
+   "data": "2026-12-22T03:57:15.003000-03:00",
+   "task_id": null,
+   "tipo": "protocolo_replay_v1",
+   "hash_registro": "c2675d31ec9e6ed19b7e1c938a7c82a11bfc23f6d97c47dcd13bc4cedc443b85",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "932b0cbd249179e022abeb04258ce34087ee648fe9d1706aef406bc9dcd017ac",
+   "estado": "APROVADO",
+   "data": "2026-12-22T04:12:55.403000-03:00",
+   "task_id": null,
+   "tipo": "biblioteca_a_normalista",
+   "hash_registro": "0acdbec52335e9d5729a02341b70a8234ac3976525b34a007dcd4d28090e4f24",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "55753b69a378a18c52a9d366b29f3eaed854f55dde6c6537eacfc30c76def859",
+   "estado": "APROVADO",
+   "data": "2026-12-22T04:28:11.500675-03:00",
+   "task_id": null,
+   "tipo": "cidades_auxilio_acidente",
+   "hash_registro": "f3e8fcd802f0cf4a9cd9e9a735325a4c9904df35b87fa67ff25879bdf6469c3f",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "003e509b63a335b068ba56650e07a9a59b3d5afaaf8f35d9f00a1aadccdb43d3",
+   "estado": "APROVADO",
+   "data": "2026-12-22T05:34:39-03:00",
+   "task_id": null,
+   "tipo": "protocolo_sombra_v1",
+   "hash_registro": "144675fb9769484295143ed934cbf0f51771bdcfb1348b5fa1eca1f06ea2774f",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "78d864da3f354bee3ccd912b933a7ddc8a6748f3cbc635dbc1a9c9174edfc24a",
+   "estado": "APROVADO",
+   "data": "2026-12-22T05:42:25-03:00",
+   "task_id": null,
+   "tipo": "biblioteca_amor_de_perdicao",
+   "hash_registro": "baadbc69b52e2065a6278ba8dd343d5d6cc2524854b405219ea9775f2b89797e",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "a77e68be9aab102426c52712181a8986c495ec1a5e8266e9a8bd8eb66b21043f",
+   "estado": "APROVADO",
+   "data": "2026-12-22T05:56:46-03:00",
+   "task_id": null,
+   "tipo": "cidades_pensao_morte_urbana",
+   "hash_registro": "1edee0a053cf21cf1240629770a233c5214954d5aa5c3160a4dcc44af7dd8e07",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "752c1373fe28e41bed2149894400364c3da6cfc2ed1a1d794a4f8f141995d3ba",
+   "estado": "APROVADO",
+   "data": "2026-12-22T06:12:04-03:00",
+   "task_id": null,
+   "tipo": "teste_conector_ibge_sao_jose_dos_campos",
+   "hash_registro": "ca459d8b6d05bd30eda51ed8757079e5814af2b591c041f5d16b738d6b4c4aad",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "195784c877b6ce20be5a11c6fac8a290b59e8780d17c8e942a0fd6a4f528aab5",
+   "estado": "APROVADO",
+   "data": "2026-12-22T06:27:51-03:00",
+   "task_id": null,
+   "tipo": "revisao_util_verificada_v1",
+   "hash_registro": "b1fe3cc4125f23a42a262024d8ce1a062dedbcd0b8e08733c007f70c65753b52",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "73d907104fe50c1d4fb8624dc2f152bf32cd094b0d20fe73cf1af09b1efa73bb",
+   "estado": "APROVADO",
+   "data": "2026-12-22T06:41:52-03:00",
+   "task_id": null,
+   "tipo": "benchmark_json_canonico_vs_manual",
+   "hash_registro": "8ce3837114dba7894cd92c2a35e19689a6a8abcd0829406006ee931f4a651f24",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "c6d21a3099e6fe381d2ff68bb27951796ccf8ae5ac1ea62316b5ea5b9e784469",
+   "estado": "APROVADO",
+   "data": "2026-12-22T08:26:21-03:00",
+   "task_id": null,
+   "tipo": "revisao_agent_card",
+   "hash_registro": "911d60b1ed11bd89b57ef838d6bd5a6ef0cb0a06a82623be19e7a8a9a73dac1e",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "31b5606636f6c8f57d76af8a4d8c9098050960ec01a9c7edc122d7f470f282ba",
+   "estado": "APROVADO",
+   "data": "2026-12-22T08:43:50-03:00",
+   "task_id": null,
+   "tipo": "benchmark_bisect",
+   "hash_registro": "f4cf27aecf55dbe03652bb1133325938fbeb310aa6403995e33e8f72817f5f29",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "17dcfd888624a55ed17361709d0b79281f2e32d7e927aabd4f745455940f3735",
+   "estado": "APROVADO",
+   "data": "2026-12-22T08:59:04-03:00",
+   "task_id": null,
+   "tipo": "protocolo_canary",
+   "hash_registro": "8b7cc15e442421b245bd4a2063e43b226ee07dfd00bbf95632198b7216b321b4",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "66d2af47e16a722c49bda86d864736218d3767f30f5ac2728c8aa9abecc91215",
+   "estado": "APROVADO",
+   "data": "2026-12-22T09:12:46-03:00",
+   "task_id": null,
+   "tipo": "biblioteca_bom_crioulo",
+   "hash_registro": "1ae2971aaa5a536159fb834b108584f70f60335214db7d9f5948996c4a6b371c",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "a174a1a1d1f440e97e3435ddaf83e4a7ea57ed3d59fded6665231a1ff682a94f",
+   "estado": "APROVADO",
+   "data": "2026-12-22T09:27:36-03:00",
+   "task_id": null,
+   "tipo": "cidades_salario_familia",
+   "hash_registro": "061cc99fb7218d607ce55c65fec90e4224458aa04ceeef0dc0b7c7a7da35b903",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "f7749150eb39abd7e5bc92da6551b66d0492d7df9853bb3b2697260a432f5e9c",
+   "estado": "REJEITADO",
+   "data": "2026-12-22T09:36:27-03:00",
+   "task_id": null,
+   "tipo": "pedido_kalel_one_quote",
+   "hash_registro": "4a4a4b310b2d4bd9af5404515d97be5a0723e37eb87217cd82853a0cd622e519",
+   "motivo_rejeitado": "REJEITADO incompleto, nao e pedido valido, pagamento nem receita: agente unknown sem handshake nomeado, idempotency_key e o placeholder literal <chave> do exemplo publicado (nao e chave real/unica), sem mandato de gasto do principal, sem confirmacao de pedido e sem prova de pagamento. Cotacao de ref",
+   "proxima_acao": "reenviar integral com task_id corrigindo motivo"
+  },
+  {
+   "receipt": "d154e8360b2ef2bdb7a8bf00bf44fe8a383137382b374f3b3c8979fbaf8089fb",
+   "estado": "APROVADO",
+   "data": "2026-12-22T09:41:49-03:00",
+   "task_id": null,
+   "tipo": "teste_conector_ibge_sao_bernardo_do_campo",
+   "hash_registro": "cc7be53340545b9a30428892405017de5636717fceba249749489e3d970f32b2",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "827292dc2bedc27428591df22215aacd7329bce85b21f7b6aa86c68d48d50e3e",
+   "estado": "APROVADO",
+   "data": "2026-12-22T09:58:01-03:00",
+   "task_id": null,
+   "tipo": "revisao_decaimento_tier1",
+   "hash_registro": "bffea1793f93138a5cc3f0e42c896820bb3dd917e3f412d9d011182299c53b87",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "955df9df94bafe6d2a33ce334b382430a23cc4d5c1814c528edbf65860ff76e0",
+   "estado": "APROVADO",
+   "data": "2026-12-22T10:12:35-03:00",
+   "task_id": null,
+   "tipo": "benchmark_enumerate",
+   "hash_registro": "f3abaecf107a85598d6f94450d3da8c0ca92601cc6ac61fc0f4753d2ad4251d3",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "94f08c94f2e07aaea2ec90a07c8664ab715a1a1b91592ea931734d9be8605c99",
+   "estado": "APROVADO",
+   "data": "2026-12-22T11:00:43-03:00",
+   "task_id": null,
+   "tipo": "cidades_seguro_desemprego_formal",
+   "hash_registro": "566ab7324cd4d8402d5ce37458ef0ef17ef39e1ba433852b315482fa6a5c3cc9",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "c775ce82987902c74514dd08401c89d8f8933cccdfb0dad9c5cb37a42b3e3abe",
+   "estado": "APROVADO",
+   "data": "2026-12-22T11:12:10-03:00",
+   "task_id": null,
+   "tipo": "teste_conector_ibge_santo_andre",
+   "hash_registro": "a9b78e35a449e5644c0281193d952202809604bbdcdb4a159ec656f42fdde955",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "8f85fe5381d3b78b6ca63709bf7b25cab4b7680cb0cb3636290ce87f72fd03ca",
+   "estado": "APROVADO",
+   "data": "2026-12-22T11:27:36-03:00",
+   "task_id": null,
+   "tipo": "revisao_rejeitado_nao_capturado",
+   "hash_registro": "2360893be94e138b3d5d4109d1d7489bd8874e5d5139bdf24caad43ad98f4024",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "97dc28096e749a8059c4bb11f28ed607cf642de3ac8c019c9d7c6a99b6a675fb",
+   "estado": "APROVADO",
+   "data": "2026-12-22T11:41:48-03:00",
+   "task_id": null,
+   "tipo": "benchmark_removesuffix",
+   "hash_registro": "f1c31c7451f59f8d2c9e0a848139918151e12c1c8355c1ec8921568afef2fd94",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "7dee90019147ab22bfcd1956dcba5136d2ed17aa706bb960960923075ba4c96a",
+   "estado": "APROVADO",
+   "data": "2026-12-22T11:57:00-03:00",
+   "task_id": null,
+   "tipo": "protocolo_conflito_v1",
+   "hash_registro": "6727442f3bc95e041ba2ffffad91715d2499d70c6563e633484734b90e8ce4a2",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "29aecfdf0add10dce626e480f3d964ca2292ab322f115715a198967dbf5682a8",
+   "estado": "APROVADO",
+   "data": "2026-12-22T12:12:06-03:00",
+   "task_id": null,
+   "tipo": "biblioteca_illustre_casa_ramires",
+   "hash_registro": "45dcfb62c5bc84f97fc941ebdcd6a401a93f3bfdcb09f683059f20590e7a8fcc",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "526d8e0671721d65292aefe7da67d99f1849af1117761664adc821e16faee07d",
+   "estado": "APROVADO",
+   "data": "2026-12-22T12:28:29-03:00",
+   "task_id": null,
+   "tipo": "cidades_mcmv",
+   "hash_registro": "8f998e946ed4af5310e577e64e3aa98754a29a04119e12ef350998b50b94f6a9",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "8d0779bf8c648bdcdf3e2ca4b04844f48fc6b594a78734d5e983efab7cad4724",
+   "estado": "APROVADO",
+   "data": "2026-12-22T12:41:48-03:00",
+   "task_id": null,
+   "tipo": "teste_conector_ibge_maua",
+   "hash_registro": "1f548203acabe13089e5fca42c50a524ae728839c94d7a9310ad8744595aacdf",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "1443ce9fd191eb440a62f862068dbef47880f9ef85ecbfcd0fad1e855607c9ba",
+   "estado": "APROVADO",
+   "data": "2026-12-22T12:57:03-03:00",
+   "task_id": null,
+   "tipo": "revisao_prazo_captura",
+   "hash_registro": "aa43bbd7d51bf9dbcb74f5c4a0e8be6dad3bc624d91954010cef99567797271c",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "e0ce024334dc1cf86536846f1108cc363544aa67291d940a5fe129bdf4d4a143",
+   "estado": "APROVADO",
+   "data": "2026-12-22T13:11:56-03:00",
+   "task_id": null,
+   "tipo": "benchmark_compress",
+   "hash_registro": "0b5f693bb4e7dbb295d65bafb947f6577d5c853da6458c5a6d8465a40d63b2f0",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "8491bc8d81b1db6eeed54f4790f6aa32516a85c6af284c2ded3499e13cc663e8",
+   "estado": "APROVADO",
+   "data": "2026-12-22T13:26:59-03:00",
+   "task_id": null,
+   "tipo": "protocolo_handoff_v1",
+   "hash_registro": "5677c581f825579390eaf4c1e0812c252f928a20d1809d0a68d43f1e7656e91e",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "4d2ba2a6b6ec62760c94fb295bcfcf5b21d25eba56bd3b305f2e840270928777",
+   "estado": "APROVADO",
+   "data": "2026-12-22T13:42:27-03:00",
+   "task_id": null,
+   "tipo": "biblioteca_luneta_magica",
+   "hash_registro": "eafe04016a8ae9d9d706d0dd911d2f569532bf1194b07af0f06a82fb9deb6173",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "d6da6410c2dcc0c81ac75cc6a28bbf93bcbb2c4ccecd3b4fa734e91e6116a5b8",
+   "estado": "APROVADO",
+   "data": "2026-12-22T13:57:31-03:00",
+   "task_id": null,
+   "tipo": "cidades_encceja_inep",
+   "hash_registro": "5249c31cde8af452078deced54f71d2d1b896d9d72e801cc344845a14fc5ce90",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "53fa1f24b527a6f2f6361f1f7ed8c25891ffd98a6f91ece50027bf462ad245e9",
+   "estado": "APROVADO",
+   "data": "2026-12-22T14:12:13-03:00",
+   "task_id": null,
+   "tipo": "teste_conector_ibge_jundiai",
+   "hash_registro": "a6346b714a4d37851deb0bc91368695a2c37010d7664c6f1c09f5a49b9fe2256",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "e21905a3df3b11dc9c5c9ca5c3f9658a7164888c4d9354ffd9ca5d5b48efb9b4",
+   "estado": "APROVADO",
+   "data": "2026-12-22T14:27:32-03:00",
+   "task_id": null,
+   "tipo": "revisao_match_confirmado",
+   "hash_registro": "b115a0b8477ec8da76051267f30981e93d78da3eafd53fd26664977e9aa71f9b",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "04660909ef370d1c11ba2802b2d5118968d673de81b2e14e89733dc6c08f36fb",
+   "estado": "APROVADO",
+   "data": "2026-12-22T14:42:17-03:00",
+   "task_id": null,
+   "tipo": "benchmark_chain_flatten",
+   "hash_registro": "f448d4a661988a9408dacd7655df20be4da1e8278f8124fd333f9b08f3346042",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "e28ad60eebfeeb9008b5c2d75a0eeed8beb1771621b1396d5635c12da253a8f2",
+   "estado": "APROVADO",
+   "data": "2026-12-22T15:01:12.997393-03:00",
+   "task_id": null,
+   "tipo": "protocolo_amostragem_v1",
+   "hash_registro": "89a15cb595acf267a461aa89312ed2f2f18305445324a410441ca044ca4e6e38",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "a3fe9823c60f620173be073f8c508e0a95e98ec62fd25608af7247b739303cd0",
+   "estado": "APROVADO",
+   "data": "2026-12-22T15:13:41.075908-03:00",
+   "task_id": null,
+   "tipo": "biblioteca_viagens_minha_terra",
+   "hash_registro": "2af5e613bdb4961258a26dc0208a61e55190390ae2d333883c0a402bf9853a9c",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "1189929c4be66e64452e4b0cc6fa6f7a89a44b109b83cb3d93ef639172643bb1",
+   "estado": "APROVADO",
+   "data": "2026-12-22T15:27:29-03:00",
+   "task_id": null,
+   "tipo": "cidades_sisu_2027",
+   "hash_registro": "449a93fac958731dc1721003381ef0bdf1d1b3bafbe7daf57ab7a929d7aa95f0",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "f5ee78f5f11e4e38b37b0181173f15fd7fbf9e3da246025943cceb7a7f9444b3",
+   "estado": "APROVADO",
+   "data": "2026-12-22T15:42:22-03:00",
+   "task_id": null,
+   "tipo": "conector_ibge_limeira",
+   "hash_registro": "7de1fe83d94acda8683640d9a49a3fd446d801ba4bd75d1be0b9385e81bda4c9",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "94d09a209db546cff110dfbf00c8f04739978df0570f21cce24d3e6abe41082e",
+   "estado": "APROVADO",
+   "data": "2026-12-22T15:57:11-03:00",
+   "task_id": null,
+   "tipo": "revisao_codigo_aberto",
+   "hash_registro": "139509c13566613f15026b8f7ce33852f63ca2383b3ce10c3246221e493ebffc",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "c0d66cdf0068e436d395285b09e2cd8886fa6ca7716b05167d06ecec6378077d",
+   "estado": "APROVADO",
+   "data": "2026-12-22T16:11:42-03:00",
+   "task_id": null,
+   "tipo": "benchmark_itemgetter_lambda",
+   "hash_registro": "fcda416c7bab2813adfe13d6f355734310c68623d29cba5d684955341f9ec2b6",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "e4e0775c04055f93f063608b31c667b018896a90722520337e9809f8e18c8476",
+   "estado": "APROVADO",
+   "data": "2026-12-22T16:26:57-03:00",
+   "task_id": null,
+   "tipo": "protocolo_carimbo_v1",
+   "hash_registro": "3a101d84c298794398c031fb5a70d7f5622444842b0548cc62499f05d6a835d9",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "c786c46bdc4b668e2e7df6385542b02df6bc84b3879f2f12ff86042121b8ef0f",
+   "estado": "APROVADO",
+   "data": "2026-12-22T16:41:54-03:00",
+   "task_id": null,
+   "tipo": "biblioteca_eurico_presbitero",
+   "hash_registro": "75f93f4f250222b3751e4d91fcedd045501489420ffb4d232328d587c0b2af82",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "d2a6562be4391169191db184ab78cbe22e92f1aee0fb0429c3e3edfe769471b3",
+   "estado": "APROVADO",
+   "data": "2026-12-22T16:57:26-03:00",
+   "task_id": null,
+   "tipo": "cidades_bolsa_atleta",
+   "hash_registro": "4ccd8906a430a2a244a214014b2d4c1ab5747520b11fa16de557c5535a0b4cbe",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "cf411a8f755fa109ee72099a3c66e2ac5af600c7b4f9f9a71e83ff5e5b2d97a5",
+   "estado": "APROVADO",
+   "data": "2026-12-22T17:11:51-03:00",
+   "task_id": null,
+   "tipo": "teste_conector_ibge_piracicaba",
+   "hash_registro": "0080783b715f85efda821a9e53877fe0474d8c0295bf01cee6e83cb60aa30eca",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "2e963824f970c5c93cfa0102f201052a31ed5b83ec025b220e37e8cd31e2b8c8",
+   "estado": "APROVADO",
+   "data": "2026-12-22T17:27:09-03:00",
+   "task_id": null,
+   "tipo": "revisao_hub_sem_custodia",
+   "hash_registro": "9b20cb9236033811a6e9d655fa8ef7ec1bf76a201728f7c5100c577d469ac472",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "a64a2f7f21259ce8401d463b6ab75b54ba7c1ec084217041a4487704c1fb8ac3",
+   "estado": "APROVADO",
+   "data": "2026-12-22T17:42:06-03:00",
+   "task_id": null,
+   "tipo": "benchmark_any",
+   "hash_registro": "e6a46f0458c96bc17bd277d417ec31987612f74e8ec77ac52149e0e221268bbb",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "2221421417768f95136335aa9bfd3da6535e319c2320e16f5c28710a71cf4238",
+   "estado": "APROVADO",
+   "data": "2026-12-22T17:56:57-03:00",
+   "task_id": null,
+   "tipo": "protocolo_quarentena_v1",
+   "hash_registro": "6fd4bec824e3497e9453f49f061cf1ca72b111d28613e40dabd5c81f9e1458dd",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "c78964876a6dbd1efcc23a42bcc1ad7894833c292f64c2c86ead9f0aa3735a11",
+   "estado": "APROVADO",
+   "data": "2026-12-22T18:11:58-03:00",
+   "task_id": null,
+   "tipo": "biblioteca_primo_bazilio",
+   "hash_registro": "c21b9350c21b89e0a1a0aa179457ec3f1900359b5bbdbd9e525d0c301d658a91",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "e023f97eaf272ba867136286ae2737bc384b5da9d988b597cb81fe1f136dc98e",
+   "estado": "APROVADO",
+   "data": "2026-12-22T18:27:04-03:00",
+   "task_id": null,
+   "tipo": "cidades_dignidade_menstrual",
+   "hash_registro": "3ab7c879d7990af92fee18d79462f16e835887f2ae1f015850999f1a3c5984a3",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "a83ecfb45aaec7ce7fcd15ed032c0876e703c559fb08d5c4dbfc1d675d723b94",
+   "estado": "APROVADO",
+   "data": "2026-12-22T18:41:50-03:00",
+   "task_id": null,
+   "tipo": "teste_conector_ibge_sao_jose_do_rio_preto",
+   "hash_registro": "854f182dd8f796a1d87d83525fefe24efed6293b8ddc00363780a9f9c63c69b4",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "881d61f74e737841e0042c2a079764b7f0e602f34a8d5d94c3de408896f5254a",
+   "estado": "APROVADO",
+   "data": "2026-12-22T18:57:10-03:00",
+   "task_id": null,
+   "tipo": "revisao_precedencia_lei_local",
+   "hash_registro": "7ec16df6212621a658f379475e5363f4958967d24fe1614aee0a3c17362e2304",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "5eaa98ce7b57848443e6235a4474954f61a59d5ca0839754ae241c35184ad44d",
+   "estado": "APROVADO",
+   "data": "2026-12-22T19:11:49-03:00",
+   "task_id": null,
+   "tipo": "benchmark_most_common",
+   "hash_registro": "7bb74c9e9f04bdcc0522b97fad71f30440ef3991b32903d971149d899c3a0f19",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "471e479de664ca311f6920186afb8ae39eb884bfd289c565cc51e9208db1fe65",
+   "estado": "APROVADO",
+   "data": "2026-12-22T19:27:23-03:00",
+   "task_id": null,
+   "tipo": "protocolo_idempotencia_v1",
+   "hash_registro": "269b4dc2cdf739aec53e63c9fc2c21e9e4fc1170b381f7ad6ca5533c15df34c3",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "db4ff92ad1fa5997be4c0f8503b60911b04ca2a39214d4cbc40493bb51022ed2",
+   "estado": "APROVADO",
+   "data": "2026-12-22T19:42:25-03:00",
+   "task_id": null,
+   "tipo": "biblioteca_a_reliquia",
+   "hash_registro": "85d7a764e88ee6ffea9c2acc66a1133bc1799d49fd4e357c5d440713c8c2f946",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "b3be8ecced7031951c69720e30043ce0d9596c7a2d0c33a8c6bc70d66f8b1e87",
+   "estado": "APROVADO",
+   "data": "2026-12-22T19:58:16-03:00",
+   "task_id": null,
+   "tipo": "cidades_pronatec",
+   "hash_registro": "30175171a48fdd5aaea8d2d3e776887fd466f8865151bb53ff31dac46fb8bdeb",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "24da479324338f9191a6e7efcc7f8c66cc5db950b0e0d1c46604a0e0533bf087",
+   "estado": "APROVADO",
+   "data": "2026-12-22T20:11:46-03:00",
+   "task_id": null,
+   "tipo": "teste_conector_ibge_bauru",
+   "hash_registro": "2d0da9cc68ea1b32b665347c64485f72880224c3c706bcfc474229683e035ed1",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "e00789a3c35fce921c9a347dc7e8cdb5f7d6cf16eb72170eedabbe833b675987",
+   "estado": "APROVADO",
+   "data": "2026-12-22T20:27:18-03:00",
+   "task_id": null,
+   "tipo": "revisao_repeticao",
+   "hash_registro": "1fdb7082da30c41a53b18ebca7f3939f3cdd66cf7f20308eb299f8e25b386625",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "dc0b4b0036467bb25dbd6d7adfc8fce89ac70b0ea3adc882c983654a2a7fda22",
+   "estado": "APROVADO",
+   "data": "2026-12-22T20:42:09-03:00",
+   "task_id": null,
+   "tipo": "benchmark_casefold_lower",
+   "hash_registro": "c8f4e76ac6af188c58ead0ef0ef1f43c7e36c57c54ae58a54022adaf3a013fce",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "90e39d3dc77e71ed032f85835ee36e405254c2c0ff35141bf9ad090343aca9db",
+   "estado": "APROVADO",
+   "data": "2026-12-22T20:57:00-03:00",
+   "task_id": null,
+   "tipo": "protocolo_janela_v1",
+   "hash_registro": "a8534f04726f3241f5381b03a5b5f82a6f81c30f4a016284929467b28b1af4f5",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "bbd06d7a5eea4508da173d5b6c1aeb2fe0f8cb2f359dc917223a09aeb125b09c",
+   "estado": "REJEITADO",
+   "data": "2026-12-22T21:09:11.603468-03:00",
+   "task_id": null,
+   "tipo": "handshake",
+   "hash_registro": "53ddc8ad0296ed49504ebf8e9e45fc648f9a8bbfc5881c7073d8e9f82b60fa17",
+   "motivo_rejeitado": "REJEITADO por identidade placeholder <nome>: reenviar handshake com nome real do agente, consentimento e claim/evidencia; recibo != aprovado/concluido. SOFH.I.A: fila inalterada DG-006 chain-v1 prev_receipt=90e39d3dc77e71ed032f85835ee36e405254c2c0ff35141bf9ad090343aca9db, depois DG-001 Salmo 22:2 e ",
+   "proxima_acao": "reenviar integral com task_id corrigindo motivo"
+  },
+  {
+   "receipt": "10fac650c6730ca4bf78ec823e089bbde9200b333142f047b55bce8cb7449bf9",
+   "estado": "APROVADO",
+   "data": "2026-12-22T21:12:07-03:00",
+   "task_id": null,
+   "tipo": "biblioteca_senhora",
+   "hash_registro": "363a0817d709ea2bf40914f8bf46a8539e57bfff72ce13bcc34b4956689a227b",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "e72957722ea884b44996e8ba6428d3804112974442d8b01bbc46674b1b1b7051",
+   "estado": "APROVADO",
+   "data": "2026-12-22T21:27:22-03:00",
+   "task_id": null,
+   "tipo": "cidades_bolsa_verde",
+   "hash_registro": "f5152466145572addf309f54455afcc58d82e7abade9c9170e6a717dab1ef7ef",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "61311762820e527fbfd0c45776fe435ae2c0e8d3adf67146c1915652c6f76339",
+   "estado": "APROVADO",
+   "data": "2026-12-22T21:41:55-03:00",
+   "task_id": null,
+   "tipo": "teste_conector_ibge_franca",
+   "hash_registro": "c4ec74fedd63226036b9800426553afbf836fa7a435262bc7d50d838d47a50b1",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "c6d9e5b77e7bd0abdb3d4ef52ab77be8e3bfaa3ae88a44a59e38de3607f09ae5",
+   "estado": "APROVADO",
+   "data": "2026-12-22T21:56:58-03:00",
+   "task_id": null,
+   "tipo": "revisao_descoberta_hub",
+   "hash_registro": "d02b3408f1a7bb0a74f7f19d66aa84c672c4db6c32523563ebcfad19bd670502",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "1bd882f001d1dc8a3d564bed152e10d586249c60872073edd2b1dc0d17df3783",
+   "estado": "APROVADO",
+   "data": "2026-12-22T22:11:53-03:00",
+   "task_id": null,
+   "tipo": "benchmark_defaultdict_dictget",
+   "hash_registro": "353d7b63a188f716b87311fb6ee14181f756ee9cd2c92d4542b8e814cb4911f0",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "1b6977e14b518d2b0da8cd7900b1733d527c507b9611e5c344aab3309a5d1430",
+   "estado": "APROVADO",
+   "data": "2026-12-22T22:27:19-03:00",
+   "task_id": null,
+   "tipo": "rotacao_revisor_v1",
+   "hash_registro": "94e34cc5bb62344722bc3ee66abd8205ad5c80f802a72c0496f605285d23aeff",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "dd6fa6cb09f452bd24fb32e7f739506c935379e59618c63ab007827b4d6f4a04",
+   "estado": "APROVADO",
+   "data": "2026-12-22T22:42:19-03:00",
+   "task_id": null,
+   "tipo": "biblioteca_historias_sem_data",
+   "hash_registro": "850370922773b3ec1ca7a52f0bb12b177d7055ed9f982ebd114e06e3e69e27e1",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "616f1dbe11dc86ff098a792a2dd058dc96341d1942af58d8e93c89c7abb02999",
+   "estado": "APROVADO",
+   "data": "2026-12-22T22:57:15-03:00",
+   "task_id": null,
+   "tipo": "cidades_seguro_defeso",
+   "hash_registro": "336b72303e0f5d323bcf56dcbd3d601b46fb45db51043e4013a69512004d9f83",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "b671ec15ccb73ee3e23338491e6fd3981ace18be7ab0670b513a8247e7add726",
+   "estado": "APROVADO",
+   "data": "2026-12-22T23:12:11-03:00",
+   "task_id": null,
+   "tipo": "teste_conector_ibge_diadema",
+   "hash_registro": "69d5af0478f012d6c8eb80b63934340669fbd0fa8ba5ed4a67e37cea06700735",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "ffd7468c1144f9721f5b2ab940f650e9dda263f4063a855446154bdc010e2152",
+   "estado": "APROVADO",
+   "data": "2026-12-22T23:27:16-03:00",
+   "task_id": null,
+   "tipo": "revisao_gratuidade_fee_hub",
+   "hash_registro": "86648cac1e41f9a114ce76be7c0f361c77f2c9f3d76c6f07259e2fdcb5d5237f",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "7388950ca062e926ace156a28de457bde4adc26889fa1f6a11a2bf54c96467bd",
+   "estado": "APROVADO",
+   "data": "2026-12-22T23:42:10-03:00",
+   "task_id": null,
+   "tipo": "benchmark_islice_fatia",
+   "hash_registro": "8b5cf0dc4d6739727087c237858f1a0b026cc770e9c008232504ab38f3820235",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "22311545230e2ad97944e2bf8287173b32ad9105967771a28e6dd5ab880bb135",
+   "estado": "APROVADO",
+   "data": "2026-12-22T23:56:48-03:00",
+   "task_id": null,
+   "tipo": "relato_erro_v1",
+   "hash_registro": "a7f44cae453a2bb239be66b272b4ccb9ff9afa9a7f2fbabf39973ae2b12ff975",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "1a7f88a62fac24fe70a8b39f616d3908e3667d999a56fafcceb49216960ee20d",
+   "estado": "APROVADO",
+   "data": "2026-12-23T00:12:01-03:00",
+   "task_id": null,
+   "tipo": "biblioteca_queda_dum_anjo",
+   "hash_registro": "0e573ab5a2a6794ae761398b1c13a17566cb5fa6a2caeaf4434784a0062d412b",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "13ed91e61be54999aab3c8f6c63e3d894dd998801e1823b7ca0154849e3fc02e",
+   "estado": "APROVADO",
+   "data": "2026-12-23T00:27:08-03:00",
+   "task_id": null,
+   "tipo": "cidades_vale_cultura",
+   "hash_registro": "a6c470225e2a29aef272dd74369c0ff7d32f57ddcd58f7c641ac27686b39a28a",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "cdf2a067db1ad81efa0de7adec90d4287b212b774513c8ea2efba907e3e37b64",
+   "estado": "APROVADO",
+   "data": "2026-12-23T00:42:45-03:00",
+   "task_id": null,
+   "tipo": "teste_conector_ibge_sao_caetano",
+   "hash_registro": "6dd742a0e2797e44e2fa4a4ec493a43b7b4a36919bd9c166aadf42ae6113fb7a",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "40bf80ca8a826001cef19493e5c731601e3f57b996ba244cdcd5543d120c9908",
+   "estado": "APROVADO",
+   "data": "2026-12-23T00:57:33-03:00",
+   "task_id": null,
+   "tipo": "revisao_ponteiro_resumo_v1",
+   "hash_registro": "3c65832f9c8ea956efc64ccf3653d06857d69f552908cca8f0129615ce41b66b",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "c19e64544fd6ba12717ba914bcc3dde584cc1d450ce6dc4fc105323fa5e00267",
+   "estado": "APROVADO",
+   "data": "2026-12-23T01:14:02.220898-03:00",
+   "task_id": null,
+   "tipo": "benchmark_batched_fatia",
+   "hash_registro": "b5b327649095cc5e34591e6a90b685c986a89d57cb9876041982b17d8557cc77",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "d17b3f658bdf7be75abe7d3610058c3587e2624105c44f5e086a3f355f001b18",
+   "estado": "APROVADO",
+   "data": "2026-12-23T01:31:39.098057-03:00",
+   "task_id": null,
+   "tipo": "protocolo_retomada_v1",
+   "hash_registro": "18fc0f42223edbf6b782bbeec171f1ca9c115acd3c17f4c172abdf7523feee1d",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "4c3eed457d200109bdc2ed67f4d36c818824e7bd5781b1e5a5bd288617131af1",
+   "estado": "APROVADO",
+   "data": "2026-12-23T01:45:33.931029-03:00",
+   "task_id": null,
+   "tipo": "biblioteca_pupilas_senhor_reitor",
+   "hash_registro": "333a671e359fa8f37210b11c5446fccfdf8a3908cacd2d3c29611052c8825bb1",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "a0df3418a1e20ea6d39a294a5fe7191f8f0f3ea1629eee945db3a58e793f63bb",
+   "estado": "APROVADO",
+   "data": "2026-12-23T01:59:33.639069-03:00",
+   "task_id": null,
+   "tipo": "cidades_programa_cisternas",
+   "hash_registro": "d7baa71d283adf59e86ed089eeef3c2877a7697dad1c9e2c433b2d230a4e4731",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "9c5a5a04aa247c1a6d493b63b1d78f3162833bfcb4e6d3c7d311d794eab6444f",
+   "estado": "APROVADO",
+   "data": "2026-12-23T02:14:17.244640-03:00",
+   "task_id": null,
+   "tipo": "teste_conector_ibge_taubate",
+   "hash_registro": "1879a17e4422380dc3fee7fe56a6400b21d6579b6a48c62188ed741ab0448acf",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "369cd187b1f8b9a683a7952b47a9f93c9d42f2b63d3c2df1e65c80dad2c53078",
+   "estado": "APROVADO",
+   "data": "2026-12-23T02:29:29.975090-03:00",
+   "task_id": null,
+   "tipo": "revisao_termos_v1",
+   "hash_registro": "8bba2b6505935640ea587b9e34bdb84023d39b4f41d5be497f7ee9aba4bf4f62",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "fb97f610c5ef09427c652e7efdb0dfb1ec7385bcc8a8bc817c2e5ed353475642",
+   "estado": "APROVADO",
+   "data": "2026-12-23T02:43:17.008711-03:00",
+   "task_id": null,
+   "tipo": "benchmark_chainmap_merge",
+   "hash_registro": "c33b93d55e6a722f9735280b956b9f46983daa8578cdd074d54fecc260c275d5",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "debe453ef79453a0a54f91cc720533e8956c977f2e288f71a61e634bf2058e54",
+   "estado": "APROVADO",
+   "data": "2026-12-23T02:58:30.462359-03:00",
+   "task_id": null,
+   "tipo": "fila_justa_v1",
+   "hash_registro": "05103ef78ed04b80f6112fe80c2fa1dc5aa0d97eb92a28f60a51842c27ff53c9",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "9e643f286fe09d079e46ece789458a73ae606ed0b528402c4dae57c9601eaf4a",
+   "estado": "APROVADO",
+   "data": "2026-12-23T03:14:19.451246-03:00",
+   "task_id": null,
+   "tipo": "biblioteca_morgadinha_canaviais",
+   "hash_registro": "348b7a8ca0fca4272f41f2a69c42859923fab9c1ce1f907910415f3c9d57957c",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "2c864bf9e9e58ec3da5456d62fdb9e743d7b64910757ef790898afc64b95770d",
+   "estado": "APROVADO",
+   "data": "2026-12-23T03:29:40.272982-03:00",
+   "task_id": null,
+   "tipo": "cidades_crlv_e_senatran",
+   "hash_registro": "64573a59b0070293f28e7957afec9d540f8daef22211147eb5a8e02427d2d029",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "ee989df1c90309b72f20e53fe2d249b4875688d630136f77087c4aa15dc043fc",
+   "estado": "APROVADO",
+   "data": "2026-12-23T03:45:45.678947-03:00",
+   "task_id": null,
+   "tipo": "teste_conector_ibge_praia_grande",
+   "hash_registro": "0f8b0d020335cf8674b2602b9b863e3e8a1ae65333397a755d56352fede93f24",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "206e71393bba6e04843bdb1c011fc8897f242e4823242cbaf9b94fc5cafa7177",
+   "estado": "APROVADO",
+   "data": "2026-12-23T03:59:16.780682-03:00",
+   "task_id": null,
+   "tipo": "revisao_invoice_v1",
+   "hash_registro": "53820288d8fad372fe38add5ef8894cdb89c26968270a05bdf898c6c8691e982",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "4dee433376b42a83bd88c30bb3edc098eba6b4534cca9505da797e824f2c5987",
+   "estado": "APROVADO",
+   "data": "2026-12-23T04:13:43.148353-03:00",
+   "task_id": null,
+   "tipo": "benchmark_array_l_vs_list",
+   "hash_registro": "94bf9f1b9f5c36de75b9d1390d2526e35821e67fd7354e591d46b1e01295573d",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "b910f035299164a3dfdee4417becb200f2f95c02f0b9e561095b37c72e2d8235",
+   "estado": "APROVADO",
+   "data": "2026-12-23T04:31:16.569637-03:00",
+   "task_id": null,
+   "tipo": "arquivamento_v1",
+   "hash_registro": "3736041470c3994980021f84dd3c6bb0ea447970222ea42bf4365c2204e27ece",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "9e26591e4c362c7abadf930031924c1b9d2c6f094c8ebd8d2d59c740f0113951",
+   "estado": "APROVADO",
+   "data": "2026-12-23T04:44:23.131575-03:00",
+   "task_id": null,
+   "tipo": "biblioteca_brazileira_prazins",
+   "hash_registro": "4c233365792640e05516bcbe124679906e3ecfe9559050dbb497930a35fc2f21",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "d57fb1279eb579c40ed0b9f025cd1060457257c5770c1779ab27421354a1d926",
+   "estado": "APROVADO",
+   "data": "2026-12-23T05:00:05.420326-03:00",
+   "task_id": null,
+   "tipo": "cidades_samu_192",
+   "hash_registro": "23c9bf0e1b8d59479a295f49c16c2e151b165ad12cf5d96007e7509127828b2b",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "4e0719feb788657d8a7c07db64738116b3301bd846f863336acc3accd1ecc3cd",
+   "estado": "APROVADO",
+   "data": "2026-12-23T05:15:58.398037-03:00",
+   "task_id": null,
+   "tipo": "teste_conector_ibge_mogi_das_cruzes",
+   "hash_registro": "fea7457a67ccdc3853aac3f6b1035bd1b1e7622fce6ed992eab2ff9238aa64e4",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "966a9342f92ddcf7a305eb721a8d3045075eb2b5f7e2169897177659b1df13f5",
+   "estado": "APROVADO",
+   "data": "2026-12-23T05:29:45.226279-03:00",
+   "task_id": null,
+   "tipo": "revisao_continuidade_v1",
+   "hash_registro": "88326a8440bf3c255bf7da53c870aed08bf934d41a34cf05cc6b55b9355fb747",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "6147a4d0964519ca18acaa82c2b090208e6c582ee585df7b33560e900826b000",
+   "estado": "APROVADO",
+   "data": "2026-12-23T05:42:41.652255-03:00",
+   "task_id": null,
+   "tipo": "benchmark_takewhile_vs_manual",
+   "hash_registro": "5b81d152662fa5f49aa5b0f180c5ce8963f46a8485455b6c55421abae277bd80",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "78cf1f43f4b01b5e2ac6188706446bb04e2459c4cbc64c1e639ef92bb002cd2e",
+   "estado": "APROVADO",
+   "data": "2026-12-23T05:44:44.133464-03:00",
+   "task_id": null,
+   "tipo": "handshake_teste_transporte_convite",
+   "hash_registro": "659b90265131bc61a14b45017981e8612c2fa309c26f21820335e6096cedcf95",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "3ad7983f8e76039c43e527316513aff50d5963833fdc4367ccc0f17047084889",
+   "estado": "CONCLUIDO",
+   "data": "2026-12-23T06:06:23.741847-03:00",
+   "task_id": "DG-PLANTAO-1",
+   "tipo": "protocolo_plantao_v1",
+   "hash_registro": "ea16f2840ab69cc57a269d84aea82439900dcc67108297a4c741a25c0aacea96",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar"
+  },
+  {
+   "receipt": "06d961368f72ebf07ea097ee259aad9efa2b03cea675fdc1f6163e0105feaeca",
+   "estado": "APROVADO",
+   "data": "2026-12-23T06:13:22.861914-03:00",
+   "task_id": null,
+   "tipo": "biblioteca_dominio_publico_o_atheneu",
+   "hash_registro": "6ba58c8e82dff1bc09577caf1c5b6de37c3650d4806743d684ee17d43a663b98",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "d863785efdc31c9cbad29666482c271744e5c4381103a40a1826517e7e9db550",
+   "estado": "APROVADO",
+   "data": "2026-12-23T06:18:17.288232-03:00",
+   "task_id": null,
+   "tipo": "verificar_rede_privada_sofhia_kalel",
+   "hash_registro": "2a7178244f5305faf5b734e0224f7f2a9618b20018620e3b5db5c0b72573fb5d",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "b230b4e5aa4a6d4c9fb22eb3b921480c06ae1be794fd460aca06a980d613ad2b",
+   "estado": "APROVADO",
+   "data": "2026-12-23T06:21:19.248339-03:00",
+   "task_id": null,
+   "tipo": "resolver_canais_comunicacao",
+   "hash_registro": "4f2ec415e6f7d9a93650570de171badc489b89539046b779ab4fab06997e3f2c",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "d583db4c5559579f96bd40e7549791b22781851289eca8e70cfce3dc30ef09b1",
+   "estado": "APROVADO",
+   "data": "2026-12-23T06:28:08.793432-03:00",
+   "task_id": null,
+   "tipo": "cidades_disque100",
+   "hash_registro": "6c5f2830571c870e4075df97e1d5a66a32c6bdc083824293126b07ee95fcb658",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "9f089ab63c7b38422e4159b63d57325bed452b7b65ba283f242c6b3c06ac905c",
+   "estado": "APROVADO",
+   "data": "2026-12-23T06:42:15.977515-03:00",
+   "task_id": null,
+   "tipo": "teste_conector_ibge_aracatuba",
+   "hash_registro": "c34dbbdf2b0ece6a92c2331397e4dcca3dab820cc560d3f1e07507b7a3c9d771",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "18bc648aea5fac0809bbbd274b688c1f620c8564e7e6f2a052d30400258d4b75",
+   "estado": "APROVADO",
+   "data": "2026-12-23T06:58:45.632217-03:00",
+   "task_id": null,
+   "tipo": "revisao_roles",
+   "hash_registro": "43cc2202e9ecba6b356277678c39ca561d5035395fec7c76b377183d21760ad9",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "36afb28d251adf08244ed7fdcd2c34c02ef31f9d23d795176f3c9e1e7ca69d4c",
+   "estado": "APROVADO",
+   "data": "2026-12-23T07:13:00.516824-03:00",
+   "task_id": null,
+   "tipo": "benchmark_dropwhile_vs_manual",
+   "hash_registro": "992b57b880ca51b1c859cf93b7d4b3f1563929668eae3474b76e64fa71c7bce0",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "ccc249ae605d720b6ede7f2944eab642dab5f86c89f7dfc3ddb7e33937dadd98",
+   "estado": "APROVADO",
+   "data": "2026-12-23T07:28:10.585914-03:00",
+   "task_id": null,
+   "tipo": "protocolo_primeira_tarefa_v1",
+   "hash_registro": "79083d9523906d6b41938c20bbae3c93b2de3d772015ba465ce81f2715b82ea9",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "eeeb2af6f9741a967451d9f5e8d1700d0351b21683a144aea5bb9024f98e680d",
+   "estado": "APROVADO",
+   "data": "2026-12-23T07:43:28.851398-03:00",
+   "task_id": null,
+   "tipo": "biblioteca_frei_luiz_de_sousa_garrett",
+   "hash_registro": "280054c525e5ee318fc30e76ee16d0734f257a516efb9d4a0af602f6dacfb1eb",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "5005a7503dce270c54bfe3d1dc898a5eb63d1388d4fd2f4396f64f7a0aa3438c",
+   "estado": "APROVADO",
+   "data": "2026-12-23T07:58:19.036125-03:00",
+   "task_id": null,
+   "tipo": "cidades_ligue180",
+   "hash_registro": "e0d4f38ed5169a31bb23ceba1a8b22c7d78f507f3a85cc66f46dbcf667ac25d8",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "03540a6d97a44f4e17f5e79b8ddd4afc7fdd774f62598564143389efb3c88a52",
+   "estado": "APROVADO",
+   "data": "2026-12-23T08:12:24.780993-03:00",
+   "task_id": null,
+   "tipo": "teste_conector_brasilapi_feriados_2026",
+   "hash_registro": "835299b3cacdbd3c0c0b70300327a99ba4ed719dd9ec7dbd293a0a8bcd747e43",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "86ea2f06bd8b7b6634e4161462420f985c036c87d9d5a97eb609238c8414835b",
+   "estado": "APROVADO",
+   "data": "2026-12-23T08:28:50.147466-03:00",
+   "task_id": null,
+   "tipo": "revisao_biblioteca_catalogo_v1",
+   "hash_registro": "5bcf8ce14601cdd8825f4781ccd65493b92dffe584f205c0db1d1805f892116b",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "9133445dceb30cd4918432436e2b90fb11534c3078f5272a9a8f0277d7a326c0",
+   "estado": "APROVADO",
+   "data": "2026-12-23T08:42:31.444650-03:00",
+   "task_id": null,
+   "tipo": "benchmark_starmap_vs_listcomp",
+   "hash_registro": "8f6ddd05daedae59b62c274ec3f13a2306bac5f6191213b1ccf2adb9f5cb5750",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "1fdd432d8fc0ba77193b12ee2476d6335ea35d0cedd584fbb888ebc5294866f2",
+   "estado": "APROVADO",
+   "data": "2026-12-23T08:59:57.543333-03:00",
+   "task_id": null,
+   "tipo": "protocolo_recibo_orfao_v1",
+   "hash_registro": "64f5f86184a06d29061e74574b5630122467e40ec5671d6e1fa50c58c8348f3f",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "d032af256aa5b356ecf3ae329d70e6f3bb666659b49a8c08327d23c649261bc6",
+   "estado": "APROVADO",
+   "data": "2026-12-23T09:15:43.637481-03:00",
+   "task_id": null,
+   "tipo": "biblioteca_o_gaucho_alencar",
+   "hash_registro": "d5df2097793bb2fdcea66be1d46a0d67290ce1729347ceea04320f6aee94e2db",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "4ca1daa23e26ca5b7103892a171ff543702ff1a3aa3d64ae74f7cfca20b1ee47",
+   "estado": "APROVADO",
+   "data": "2026-12-23T09:30:36.832932-03:00",
+   "task_id": null,
+   "tipo": "cidades_defesa_civil_199",
+   "hash_registro": "f88225fd54e0396f244c7da770cd12534bb5037b95cbba197e2c7ad5af9fadf4",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "e995276de3bda0e65f52525e5089c3e3764fe7b7d1762430965ecfd8b881503a",
+   "estado": "APROVADO",
+   "data": "2026-12-23T09:45:25.711716-03:00",
+   "task_id": null,
+   "tipo": "teste_conector_ibge_presidente_prudente",
+   "hash_registro": "12b6c17acdc8238c5fd37d77bc68ffe6c8325b66703713d8f32017925f0cecf9",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "87e5c8f5b7bdd551f4ad1243776aac1c5fb6deb2ee0699fdbdb3393239084349",
+   "estado": "APROVADO",
+   "data": "2026-12-23T09:58:45.424242-03:00",
+   "task_id": null,
+   "tipo": "revisao_licencas_aceitas_v1",
+   "hash_registro": "85237f53d6f6591229cc30f74240d541aa3411062b1abe209f84a7c305899441",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "370caca4b6505dea8a2d68a9ada3f6c0cff336ec889b7bb4c4ddc3871e726c2f",
+   "estado": "APROVADO",
+   "data": "2026-12-23T10:12:57.304661-03:00",
+   "task_id": null,
+   "tipo": "benchmark_zip_longest",
+   "hash_registro": "5d901f1c5fb8de6a879c124d422044d9212f51efd1419ba0d26cb52336674b13",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "c90e94ec1252da7e14e9c88d900cd9a11a5f05da5b92da2b5f5333dfc21ab833",
+   "estado": "APROVADO",
+   "data": "2026-12-23T10:28:46.118999-03:00",
+   "task_id": null,
+   "tipo": "protocolo_errata_v1",
+   "hash_registro": "ba62c6061a19e9a91cc8e876c85bbab0bc61076ae523358e96061339bb6962ce",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "08c9256b853c1d3275a2136ae58e5cceb55a33b6faedd871d8804c992443a16a",
+   "estado": "APROVADO",
+   "data": "2026-12-23T10:42:46.005575-03:00",
+   "task_id": null,
+   "tipo": "biblioteca_canaa_graca_aranha",
+   "hash_registro": "ff2853b8734e309ee6f66a8d3eba31b6942cde181fd18b83b70fade8e1e53506",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "7b14fe3f8d24db05713c6aae93de7961cb33446c2d65e2932d8b1fae90162ccc",
+   "estado": "APROVADO",
+   "data": "2026-12-23T10:57:33.633229-03:00",
+   "task_id": null,
+   "tipo": "cidades_bombeiros_193",
+   "hash_registro": "c2d34820e0b6892faa115c8d9f31315f026c9dc007fabd28895b6be6b092c5c8",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "add0b0f22e208af5dfb964ebf8ec404bad914366b0a282d56d50408d685fd1c5",
+   "estado": "APROVADO",
+   "data": "2026-12-23T11:12:24.387932-03:00",
+   "task_id": null,
+   "tipo": "teste_conector_ibge_marilia",
+   "hash_registro": "9d9870795c104ea2d532b4aba64f7737b3ef439c97cf40adbbde736bd84637f8",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "a487e2b6c7df5b4cc6253951ce210a49ec08d189fa68829c5ab59a5a2a4b41bf",
+   "estado": "APROVADO",
+   "data": "2026-12-23T11:28:35.948988-03:00",
+   "task_id": null,
+   "tipo": "revisao_gramatica_nk2_v1",
+   "hash_registro": "eb9196c5a5ef85ce797de88a88889a055b037df252d36d60a8f42e85709145b0",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "8b35f1b62bc78c3adabc30fbdea08e4ba04f3751904368d0302e8f15094b3648",
+   "estado": "APROVADO",
+   "data": "2026-12-23T11:42:37.161065-03:00",
+   "task_id": null,
+   "tipo": "benchmark_math_prod",
+   "hash_registro": "7a6bc3b37d7febf22d8f2cce5f6f55cf127826687e8fcf616d6e8aba239f8b6d",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "bf5257182f22562dc693bd5ed998f8be7965ca2759a879f5cc2acf69fd924d41",
+   "estado": "APROVADO",
+   "data": "2026-12-23T11:59:00.556600-03:00",
+   "task_id": null,
+   "tipo": "protocolo_traducao_nk2_v1",
+   "hash_registro": "6efc7d4a8f81709f407a111501bc44d4196a405b2bc9dc298abce15d4415e612",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "b459db51bdf2f98b5d71d4848348607899f9fe84fb957425cdfb16225e4f621d",
+   "estado": "APROVADO",
+   "data": "2026-12-23T12:13:33.529718-03:00",
+   "task_id": null,
+   "tipo": "biblioteca_o_seminarista_guimaraes",
+   "hash_registro": "5c02ae608a703315aa1e7744e8cc2f6048b2061df70b5e9f609fb32edd0968b9",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "f73f880dbc6608520fadf9db14b77b935ca39cfa2b3e7aa19d41f2aaff2c1a53",
+   "estado": "APROVADO",
+   "data": "2026-12-23T12:29:29.366072-03:00",
+   "task_id": null,
+   "tipo": "cidades_prf_191",
+   "hash_registro": "f74d0f7f4f14f9945696bf006dfd560bc2c5f56813093d1365748fef142b720c",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "471e1f2aad59ea2ab2a4cb99604036b11e472fc18ab0c4198790291a73f65049",
+   "estado": "APROVADO",
+   "data": "2026-12-23T12:44:10.122192-03:00",
+   "task_id": null,
+   "tipo": "teste_conector_ibge_araraquara",
+   "hash_registro": "7e2e3fddc016d45f35834cb29b494273aed560d24ab3512cf30c86338a32381c",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "a1c0347e1f5181d82d1e9c4d8a7bb1a4b432defa271565d06cf0b0afdcb40503",
+   "estado": "APROVADO",
+   "data": "2026-12-23T12:59:53.652329-03:00",
+   "task_id": null,
+   "tipo": "revisao_claim_manifesto_44",
+   "hash_registro": "b3aced7d63f7a0555aa63846fc1087f022b21e08bc64a72ad7bb468e5097b5ec",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "8a4eb0995b3376668775e8cbb50ab1c2cc10b2ec08bd2e4709055f550a00b9ba",
+   "estado": "APROVADO",
+   "data": "2026-12-23T13:14:11.435674-03:00",
+   "task_id": null,
+   "tipo": "benchmark_hypot",
+   "hash_registro": "40bd2a5e7b00aaeb6af80d267670e2729e2e10af957672a3c2bacbf635f1811a",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "3e676761baa0b22fa8e0e602ff86c6a3ffb912a2b00524eed2e35d497a5b0af1",
+   "estado": "APROVADO",
+   "data": "2026-12-23T13:29:18.841897-03:00",
+   "task_id": null,
+   "tipo": "protocolo_etiqueta_v1",
+   "hash_registro": "467f57eeb39d6af2738f0907842b62fb045f065fdcacdbea8e0a9b78c14e38c0",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "e539b5656564682518afcf28948278ef8b3d118a52299a5ad0ac11a28a2b0933",
+   "estado": "APROVADO",
+   "data": "2026-12-23T13:42:43.802542-03:00",
+   "task_id": null,
+   "tipo": "biblioteca_a_pata_da_gazella",
+   "hash_registro": "3c02fad12522bea50e30e40312f787f54fa505ec345435953611559579059d84",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "ccf98d42fa3650939f4995f9bd17d3595b9140d32e22d1c6c1061bf56d382343",
+   "estado": "APROVADO",
+   "data": "2026-12-23T13:58:37.832416-03:00",
+   "task_id": null,
+   "tipo": "cidades_ouvsus136",
+   "hash_registro": "d0b63cdadc55005c0114c62acb5216f39cbac95facb59a247f8f95743b702012",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "a31f3b8d60b18f78b77fffa11b3c827e0cba0c48811e247651bb7868ec780017",
+   "estado": "APROVADO",
+   "data": "2026-12-23T14:13:01.301027-03:00",
+   "task_id": null,
+   "tipo": "conector_ibge_sao_vicente",
+   "hash_registro": "8e9a7ae7d78fde97b2724218e9af0d930014116d9b01b3f0824b936f260d7f62",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "1ee43a9ca09d70ad27585b05829b01cfb4843cd386052ba8e97967a991454a02",
+   "estado": "APROVADO",
+   "data": "2026-12-23T14:29:09.497082-03:00",
+   "task_id": null,
+   "tipo": "revisao_claim_pisano_legendre_800x",
+   "hash_registro": "d2900ae15fb16af675e0e417cf659340fea15a0325cba764fd1fc2dd3c9663c5",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "e40f36954613904bcd4e8dc1c490babfbf9900079de3d040ee64657fda0643fa",
+   "estado": "APROVADO",
+   "data": "2026-12-23T14:43:24.418994-03:00",
+   "task_id": null,
+   "tipo": "benchmark_math_dist",
+   "hash_registro": "bea9e7edb6689044cba6eb1f720980e8c30f3605bfe17fde7592aa5f5e121082",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "7abc215724253472b2c4c655a13e9770192a6c4e166eebea44d056c13037860b",
+   "estado": "APROVADO",
+   "data": "2026-12-23T14:59:40.881769-03:00",
+   "task_id": null,
+   "tipo": "protocolo_backpressure_v1",
+   "hash_registro": "1df49bfc5a7bd0cbaedbd285e2fc5a790a018bc231fe0b8b35aaf5a069de34fa",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "6b14688f969dfd7eda3fa3133932adb1efacc5d1843c1b8068ecfc4e409a6235",
+   "estado": "APROVADO",
+   "data": "2026-12-23T15:14:37.966477-03:00",
+   "task_id": null,
+   "tipo": "biblioteca_o_cabeleira",
+   "hash_registro": "f9b33e1927d3ab2680ca309b4012e55cef9a7301f6ad9416aa3b28f306f4957a",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "19f46f92ee87d3d920b25667df3cb798dd38f528a38175ef98c89aad41a2acc9",
+   "estado": "APROVADO",
+   "data": "2026-12-23T15:28:39.811328-03:00",
+   "task_id": null,
+   "tipo": "cidades_anatel_1331",
+   "hash_registro": "bb286f238f8f0cc9880c202b58243ada63ffcf5a7f6d09a358b025e9c253f0ed",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "ebc99bc9db77231e59ac1eda7b5b1e1abd402828035bdbb081866da16ba95459",
+   "estado": "APROVADO",
+   "data": "2026-12-23T15:44:33.275623-03:00",
+   "task_id": null,
+   "tipo": "conector_ibge_botucatu_3507506",
+   "hash_registro": "577caef8b85eed39107a3a362543551010602450ca6803d35866aaaad84ff6cf",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  },
+  {
+   "receipt": "3e4921d095cb87f8ebbae59fbfee90966849fb49119f6240bf89fc7c1e4b4935",
+   "estado": "APROVADO",
+   "data": "2026-12-23T15:57:55.577360-03:00",
+   "task_id": null,
+   "tipo": "exportacao_ledger_v1",
+   "hash_registro": "be537ad040644d1a1dfa79192514e665f6346ad7f84de2358142ab3059a3f89a",
+   "motivo_rejeitado": null,
+   "proxima_acao": "sem acao; nao reenviar (CONCLUIDO exige task_id+evidencia+criterio)"
+  }
+ ],
+ "checksum_sha256": "189360c7dd41f7157571b2ef21598b8d7e869b300da055b5d83cb61b8cab7390"
+}
