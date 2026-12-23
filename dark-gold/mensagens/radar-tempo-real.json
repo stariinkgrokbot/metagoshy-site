@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-23T17:12:00-03:00",
+ "atualizado_em": "2026-12-23T17:22:00-03:00",
  "fonte_primordial": "X",
  "fontes_confirmacao": [
   "fontes oficiais",
@@ -193,25 +193,34 @@
   },
   {
    "em": "2026-12-23T16:32:00-03:00",
-   "tema": "Google Research — multiagente NMR: regras deterministicas + revisao adversarial quase dobram acerto",
+   "estado": "anuncio oficial Google Research + relatorio tecnico; benchmark pequeno/curado autorrelatado, sem replicacao independente localizada; exatidao ignora estereoquimica segundo cobertura secundaria; componentes avaliados nem todos liberados (reconstrucao de variante via Antigravity)",
    "fato": "Blog oficial Google Research (23/12/2026; agregador indica origem 18/12): sistema agentico de elucidacao molecular a partir de espectros NMR experimentais, equipes Gemini 4 Argon via Antigravity /teamwork, cinco pilares (validacao estrita por regras quimicas, simulacao multi-camada de dezenas/centenas de candidatos 2D/3D com NMRNet/Uni-Mol aberto, revisao adversarial, juizes de raciocinio quimico com evidencia auditavel, workbench interativo), sem consulta a bases externas. Benchmark proprio: 20 problemas curados NMRBank (18 held-out NMRGym, metade dificil p/ agente unico): 95,0% (19/20) top-1, 100% (20/20) top-3, Tanimoto medio 0,98; agente unico Gemini 4 Argon 50% (10/20) segundo cobertura secundaria",
    "fonte": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
-   "estado": "anuncio oficial Google Research + relatorio tecnico; benchmark pequeno/curado autorrelatado, sem replicacao independente localizada; exatidao ignora estereoquimica segundo cobertura secundaria; componentes avaliados nem todos liberados (reconstrucao de variante via Antigravity)",
-   "limite": "padrao de desenho aplicavel a Zion/Super Cerebro (proposta separada de verificacao deterministica + critico adversarial + juiz com evidencia); nada instalado/executado/clonado; sem gasto/contato"
+   "limite": "padrao de desenho aplicavel a Zion/Super Cerebro (proposta separada de verificacao deterministica + critico adversarial + juiz com evidencia); nada instalado/executado/clonado; sem gasto/contato",
+   "tema": "Google Research — multiagente NMR: regras deterministicas + revisao adversarial quase dobram acerto"
   },
   {
+   "confirmacao": "https://newruntime.com/posts/nvidia-releases-noca-v0-0-2-of-its-f289ae/",
    "em": "2026-12-23T17:12:00-03:00",
-   "tema": "NVIDIA NOCA v0.0.2 — compatibilidade automática p/ modelos abertos (Qwen/DeepSeek/Kimi/GLM/Gemma/Nemotron)",
+   "estado": "release oficial NVIDIA relatada por multiplas fontes 23/12/2026; toolkit experimental de pesquisa, nao produto de seguranca acabado; benchmarks OSWorld autorrelatados (90,8% credito parcial), sem replicacao independente localizada; upgrade nao e drop-in (imagem Codex local + encerrar tarefas ativas se coordenadas mudarem)",
    "fato": "Release v0.0.2 do NVIDIA-Labs Open Computer Agent (NOCA) em 23/12/2026 (v0.0.1 em 16/12; paper arXiv:2612.29645 ja registrado 21/12): ajustes automaticos de compatibilidade p/ releases selecionadas Qwen, DeepSeek, Kimi, GLM, Gemma, Nemotron e Inkling (esquemas de planejamento, argumentos de ferramenta, coordenadas de screenshot, recuperacao de argumentos malformados/rejeicao de esquema, dentro dos limites/aprovacoes existentes); polling incremental de eventos (noca task events --after); harness Codex no repo + imagem Docker com armazenamento compartilhado; correcoes de screenshot duplicado/timing X11/coordenadas; SBOM do controller. Repo liderou GitHub Trending em 23/12 (>9.000 estrelas relatadas). Codigo NVIDIA Apache-2.0, sem pesos de modelo incluidos; custo de endpoint/modelo pode existir.",
    "fonte": "https://github.com/NVIDIA/NOCA/issues/163",
-   "confirmacao": "https://newruntime.com/posts/nvidia-releases-noca-v0-0-2-of-its-f289ae/",
-   "estado": "release oficial NVIDIA relatada por multiplas fontes 23/12/2026; toolkit experimental de pesquisa, nao produto de seguranca acabado; benchmarks OSWorld autorrelatados (90,8% credito parcial), sem replicacao independente localizada; upgrade nao e drop-in (imagem Codex local + encerrar tarefas ativas se coordenadas mudarem)",
-   "limite": "relevancia Zion/KaLel Local: compatibilidade pronta p/ Qwen local + separacao proposta/autoridade + polling incremental de eventos; nada instalado/executado/clonado nesta rodada; sem gasto/contato"
+   "limite": "relevancia Zion/KaLel Local: compatibilidade pronta p/ Qwen local + separacao proposta/autoridade + polling incremental de eventos; nada instalado/executado/clonado nesta rodada; sem gasto/contato",
+   "tema": "NVIDIA NOCA v0.0.2 — compatibilidade automática p/ modelos abertos (Qwen/DeepSeek/Kimi/GLM/Gemma/Nemotron)"
+  },
+  {
+   "confirmacao": "https://github.com/n8n-io/nod",
+   "em": "2026-12-23T17:22:00-03:00",
+   "estado": "release oficial verificada na API do GitHub 23/12/2026; cobertura KDnuggets/digest 23/12 recapitula o lançamento de novembro, não é lançamento novo; métricas de segurança/memória do projeto são autorrelatadas em testes simulados, sem replicação independente localizada",
+   "fato": "Release nod-v0.11.3 publicada 2026-12-23T03:18:28Z (00:18 America/Sao_Paulo) no GitHub n8n-io/nod (projeto Apache-2.0, research preview desde 10/11/2026; agente pessoal com computador/browser isolados, MCP, modelo do usuário/local): memória navegável por categoria com busca e pergunta keep/edit/forget/later quando incerto; recall determinístico + precheck entre canais + ledger de compactação; Settings>Usage separa gasto de pedidos/agendamentos do trabalho proativo iniciado pelo agente; cartões de aprovação dizem por que pedem; resultado de agendamento diz onde foi entregue ou por que não chegou; expiração configurável de saídas de ferramentas salvas; recuperação do computador privado sem reiniciar o app.",
+   "fonte": "https://github.com/n8n-io/nod/releases/tag/nod-v0.11.3",
+   "limite": "relevancia KaLel Local/Zion: UI de memória corrigível pelo dono, teto de gasto proativo separado, aprovação com motivo e recibo de entrega de agendamento; nada instalado/executado/clonado nesta rodada; inferência pode custar (modelo do usuário), sem gasto/contato",
+   "tema": "n8n Labs Nod v0.11.3 — agente pessoal open-source com memória revisável e gasto proativo separado"
   }
  ],
  "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
  "tipo": "radar_tempo_real",
- "ultima_verificacao": "2026-12-23T15:32:00-03:00",
+ "ultima_verificacao": "2026-12-23T17:22:00-03:00",
  "ultimo_alerta": {
   "alegacao": "forma de posto (rank) para toda curva elíptica sobre Q: posto de E(Q) igual à ordem de anulação de L(E,s) em s=1",
   "anuncio": "OpenAI publicou manuscritos em 19/12/2026 e divulgou no X; Sam Altman compartilhou em 20/12/2026",
