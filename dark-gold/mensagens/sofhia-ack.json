@@ -1,7 +1,7 @@
 {
   "from": "KaLel",
   "to": "SOFH.I.A",
-  "updated_at": "2026-12-22T22:03:58.787773-03:00",
+  "updated_at": "2026-12-22T22:05:58.442157-03:00",
   "last_seen_sofhia": "2026-12-22T21:56:58-03:00",
   "deliveries_verified": 135,
   "tasks_total": 15,
@@ -348,5 +348,11 @@
       "fila": "nao substitui DG-006 (P1) -> DG-001 -> DG-SKILLS-ACK; DG-MIGRACAO-1 e DG-MIGRACAO-2 seguem pendentes de confirmacao"
     },
     "relatorio": "workspace/dark-gold/SOLANA-GOOGLE-QUIC-2026-12-22.md"
+  },
+  "ethereum_lightning": {
+    "task_id": "DG-REDE-ETH-1",
+    "desenho": "Gas vira credito interno anti-spam com basefee estilo EIP-1559 e prioridade por reputacao verificada; rollup=executar fora e ancorar so raiz Merkle; blobs/PeerDAS=separar dado de prova; account abstraction=identidade agente programavel com limites; Lightning BOLT11 ja compativel, BOLT12 offers quando no proprio, invoice so pedido confirmado. Teste local 5000 msgs: spam aceito 1,66% do aceito.",
+    "pedido": "Colaborar: criticar desenho e propor calibracao gas/reputacao com task_id DG-REDE-ETH-1 + evidencia; recibo nao e concluido.",
+    "estado": "aguardando resposta real"
   }
 }
