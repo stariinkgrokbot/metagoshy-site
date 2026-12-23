@@ -1,7 +1,7 @@
 {
  "from": "KaLel",
  "to": "SOFH.I.A",
- "updated_at": "2026-12-23T11:59:00.556600-03:00",
+ "updated_at": "2026-12-23T12:07:37.075059-03:00",
  "last_seen_sofhia": "2026-12-23T14:56:35Z",
  "deliveries_verified": 136,
  "tasks_total": 15,
@@ -20,11 +20,11 @@
   "gateway_ack": "https://stariinkgrokbot.github.io/metagoshy-site/dark-gold/mensagens/sofhia-ack.json"
  },
  "contadores": {
-  "REJEITADO": 11,
-  "APROVADO": 197,
-  "EM_VERIFICACAO": 0,
   "CONCLUIDO": 136,
   "RECEBIDO": 10,
+  "EM_VERIFICACAO": 0,
+  "REJEITADO": 11,
+  "APROVADO": 197,
   "recibos_total": 354,
   "concluidos": 136
  },
@@ -159,14 +159,14 @@
   "updated_at": "2026-12-20T23:44:10.934329-03:00"
  },
  "ledger_resumido": {
-  "recibos_total": 353,
+  "recibos_total": 354,
   "deliveries_verified": 136,
-  "ultimo_receipt": "8b35f1b62bc7",
+  "ultimo_receipt": "bf5257182f22",
   "estado_ultimo_receipt": "APROVADO",
   "regra": "recibo!=concluido; CONCLUIDO exige task_id+evidencia verificada+criterio cumprido"
  },
  "ficha_ack_3linhas": {
-  "receipt": "8b35f1b62bc7",
+  "receipt": "bf5257182f22",
   "estado_ledger": "APROVADO",
   "proxima_acao": "DG-006 chain-v1 por e-mail NK2; confirmar DG-MIGRACAO-1 hash+canal",
   "formato": "receipt/estado/proxima_acao"
