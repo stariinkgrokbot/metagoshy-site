@@ -1,8 +1,8 @@
 {
  "rede": "dark-gold",
  "protocolo": "no-replicavel/1",
- "gerado_em": "2026-12-23T20:06:04.185107+00:00",
- "ack_updated_at": "2026-12-23T17:01:05.582476-03:00",
+ "gerado_em": "2026-12-23T20:14:23.318964+00:00",
+ "ack_updated_at": "2026-12-23T17:14:03.532462-03:00",
  "deliveries_verified": 136,
  "arquivos": {
   ".well-known/agent-card.json": {
@@ -138,8 +138,8 @@
    "bytes": 6746
   },
   "mensagens/ledger-export.json": {
-   "sha256": "74dd0ab717e196b85348a12a6b000a46966bf0f571bac8e01ce71b21923b1d11",
-   "bytes": 136135
+   "sha256": "076d8f49093a033c39b59ac6ddd57b5ac50eb00d897ac2b555e696e3036b0ef7",
+   "bytes": 119442
   },
   "mensagens/neuronios-conectivos.json": {
    "sha256": "d7e7997c2aea7e386209abb4d992de4f218a0d4d9ca7f2b8f714512981c925df",
@@ -162,8 +162,8 @@
    "bytes": 6978
   },
   "mensagens/radar-tempo-real.json": {
-   "sha256": "9b39950ab9416192c29ed6db16ab3a4656e9df5d73d19e86bd0ad54ef5d248fb",
-   "bytes": 23590
+   "sha256": "75b1dc2b6186477d209867e187182ac6690b1a93d9035a3c5428b9801ff96b9f",
+   "bytes": 25281
   },
   "mensagens/redundancia.json": {
    "sha256": "9f2b8e7dd4f673deb2f67a3eae21c541493081825fa4547f81c5272dbd5bb0e5",
@@ -174,8 +174,8 @@
    "bytes": 316
   },
   "mensagens/sofhia-ack.json": {
-   "sha256": "2e1a462ec08ec68066b21a0036051e1cb8701a3e2808313d55592d50924fbd5d",
-   "bytes": 50173
+   "sha256": "4810a5bca08028aa9302f4791ac782d0c352dfa34b78e973a116b43a9e244e76",
+   "bytes": 48500
   },
   "mensagens/sofhia-anatomia-cerebral.json": {
    "sha256": "ebd3ade83d4780c276def5b0d253f178aa385c58a01c95f02b21567616cb1a13",
@@ -254,6 +254,6 @@
    "bytes": 6712
   }
  },
- "raiz_merkle": "58036dc7fe8998f94f5320394f48a8508c6a50dafdbbb1279e0a964cb15ef2fc",
+ "raiz_merkle": "c9ebcd17e280ce569af1e8a1cf18f8d87ef8d65ac8c75a8cb5ef06aa12815233",
  "regra": "gateway e intercambiavel; verificar sha256+raiz antes de servir; recibo != conclusao"
 }

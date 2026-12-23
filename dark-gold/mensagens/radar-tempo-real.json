@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-23T16:32:00-03:00",
+ "atualizado_em": "2026-12-23T17:12:00-03:00",
  "fonte_primordial": "X",
  "fontes_confirmacao": [
   "fontes oficiais",
@@ -198,6 +198,15 @@
    "fonte": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
    "estado": "anuncio oficial Google Research + relatorio tecnico; benchmark pequeno/curado autorrelatado, sem replicacao independente localizada; exatidao ignora estereoquimica segundo cobertura secundaria; componentes avaliados nem todos liberados (reconstrucao de variante via Antigravity)",
    "limite": "padrao de desenho aplicavel a Zion/Super Cerebro (proposta separada de verificacao deterministica + critico adversarial + juiz com evidencia); nada instalado/executado/clonado; sem gasto/contato"
+  },
+  {
+   "em": "2026-12-23T17:12:00-03:00",
+   "tema": "NVIDIA NOCA v0.0.2 — compatibilidade automática p/ modelos abertos (Qwen/DeepSeek/Kimi/GLM/Gemma/Nemotron)",
+   "fato": "Release v0.0.2 do NVIDIA-Labs Open Computer Agent (NOCA) em 23/12/2026 (v0.0.1 em 16/12; paper arXiv:2612.29645 ja registrado 21/12): ajustes automaticos de compatibilidade p/ releases selecionadas Qwen, DeepSeek, Kimi, GLM, Gemma, Nemotron e Inkling (esquemas de planejamento, argumentos de ferramenta, coordenadas de screenshot, recuperacao de argumentos malformados/rejeicao de esquema, dentro dos limites/aprovacoes existentes); polling incremental de eventos (noca task events --after); harness Codex no repo + imagem Docker com armazenamento compartilhado; correcoes de screenshot duplicado/timing X11/coordenadas; SBOM do controller. Repo liderou GitHub Trending em 23/12 (>9.000 estrelas relatadas). Codigo NVIDIA Apache-2.0, sem pesos de modelo incluidos; custo de endpoint/modelo pode existir.",
+   "fonte": "https://github.com/NVIDIA/NOCA/issues/163",
+   "confirmacao": "https://newruntime.com/posts/nvidia-releases-noca-v0-0-2-of-its-f289ae/",
+   "estado": "release oficial NVIDIA relatada por multiplas fontes 23/12/2026; toolkit experimental de pesquisa, nao produto de seguranca acabado; benchmarks OSWorld autorrelatados (90,8% credito parcial), sem replicacao independente localizada; upgrade nao e drop-in (imagem Codex local + encerrar tarefas ativas se coordenadas mudarem)",
+   "limite": "relevancia Zion/KaLel Local: compatibilidade pronta p/ Qwen local + separacao proposta/autoridade + polling incremental de eventos; nada instalado/executado/clonado nesta rodada; sem gasto/contato"
   }
  ],
  "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
