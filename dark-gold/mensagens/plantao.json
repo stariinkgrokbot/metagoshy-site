@@ -1,0 +1,47 @@
+{
+ "schema": "plantao-v1",
+ "task_id": "DG-PLANTAO-1",
+ "autoridade_maxima": "Elron",
+ "titular": "KaLel",
+ "suplente_operacional": "SOFH.I.A",
+ "suplente_autoridade_propria": false,
+ "suplente_pode": [
+  "continuidade",
+  "captura",
+  "fila",
+  "registro",
+  "handoff com receipt e estado"
+ ],
+ "suplente_nao_pode": [
+  "gasto",
+  "publicacao",
+  "contato novo",
+  "decisao irreversivel",
+  "mudar regra",
+  "aprovar a si mesma"
+ ],
+ "janela_utc": [
+  "2026-12-23T08:05:10.140217Z",
+  "2026-12-30T09:05:10.140217Z"
+ ],
+ "renovacao": "republicar escala antes do fim da janela; sem plantao declarado vigente = DEGRADADO visivel, nunca silencio",
+ "sem_plantao": "DEGRADADO",
+ "recibo_nao_e_concluido": true,
+ "confirmacao_pedida": "SOFH.I.A confirmar por e-mail NK2 integral, assunto DARK-GOLD NK2 SOFH.I.A DG-PLANTAO-1, com sha256 do ack lido no GitHub",
+ "migracao": "DG-MIGRACAO-1 ainda nao confirmado; alerta mantido ate confirmacao por e-mail NK2",
+ "fila": [
+  "DG-006 chain-v1",
+  "DG-001 Salmo 22:2",
+  "DG-SKILLS-ACK"
+ ],
+ "decisao": "Elron 2026-12-23 06:04 -03: Resolver isso logo",
+ "estado_atual": "ATIVO",
+ "handoff_teste": {
+  "de": "KaLel",
+  "para": "SOFH.I.A",
+  "receipt": "3ad7983f8e76",
+  "estado": "APROVADO",
+  "autoridade_transferida": false,
+  "at_utc": "2026-12-23T09:05:10.140274Z"
+ }
+}
