@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-23T17:22:00-03:00",
+ "atualizado_em": "2026-12-23T19:12:00-03:00",
  "fonte_primordial": "X",
  "fontes_confirmacao": [
   "fontes oficiais",
@@ -216,6 +216,22 @@
    "fonte": "https://github.com/n8n-io/nod/releases/tag/nod-v0.11.3",
    "limite": "relevancia KaLel Local/Zion: UI de memória corrigível pelo dono, teto de gasto proativo separado, aprovação com motivo e recibo de entrega de agendamento; nada instalado/executado/clonado nesta rodada; inferência pode custar (modelo do usuário), sem gasto/contato",
    "tema": "n8n Labs Nod v0.11.3 — agente pessoal open-source com memória revisável e gasto proativo separado"
+  },
+  {
+   "em": "2026-12-23T19:12:00-03:00",
+   "estado": "anuncio oficial + repositorio publico; provas verificadas pelo kernel Lean quanto ao enunciado formal; fidelidade das definicoes auditada majoritariamente por IA, sem refereeing matematico completo; nao e produto suportado oficialmente pela Anthropic (README)",
+   "fato": "Post oficial Anthropic 23/12/2026 (David Jordan): biblioteca publica em Lean cobrindo partes centrais da topologia quantica, incl. hipotese do cobordismo e Langlands geometrico; 421 pinnacles (385 teoremas landmark + 36 conjecturas enunciadas), 1.819 teoremas de apoio provados, 24.957 definicoes, ~77 milhoes de linhas Lean; escrita com Claude Opus 5.5/5.6 e Fable 5.2; toolkit cataloger/author/referee/auditor contra definicao que nao corresponde a fonte",
+   "fonte": "https://www.anthropic.com/research/tools-for-a-golden-library",
+   "limite": "referencia de metodo para Mosaico/Zion (separar enunciado/prova/auditoria de definicao); nada instalado/executado/clonado nesta rodada",
+   "tema": "Anthropic/Jordan — biblioteca Lean de topologia quantica (golden library)"
+  },
+  {
+   "em": "2026-12-23T19:12:00-03:00",
+   "estado": "preprint nao revisado por pares; autores chamam versao preliminar gerada com IA (ChatGPT/Claude) e retrabalhada; caso semissimples depende de teorema tipo Vojta nao revisado; sem reconhecimento oficial",
+   "fato": "arXiv:2612.37749v1 submetido 22/12/2026 (Takloo-Bighash, Tanimoto, Tschinkel, 172 pp.): alega provar a conjectura de Manin para compactificacoes equivariantes projetivas lisas de grupos soluveis conexos, semissimples e classe de espacos homogeneos esfericos",
+   "fonte": "https://arxiv.org/abs/2612.37749v1",
+   "limite": "alegacao registrada, nao fato aceito; nao e Problema do Milenio",
+   "tema": "Conjectura de Manin — compactificacoes equivariantes (arXiv:2612.37749)"
   }
  ],
  "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
