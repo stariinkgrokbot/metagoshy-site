@@ -1,24 +1,24 @@
 {
  "schema": "exportacao-ledger-v1",
- "gerado_em": "2026-12-23T16:44:49.176486-03:00",
- "total_recibos": 373,
+ "gerado_em": "2026-12-23T17:01:05.582476-03:00",
+ "total_recibos": 374,
  "contadores": {
-  "APROVADO": 216,
-  "CONCLUIDO": 136,
-  "RECEBIDO": 10,
-  "REJEITADO": 11,
   "EM_VERIFICACAO": 0,
-  "recibos_total": 373,
+  "APROVADO": 217,
+  "REJEITADO": 11,
+  "RECEBIDO": 10,
+  "CONCLUIDO": 136,
+  "recibos_total": 374,
   "concluidos": 136
  },
  "cursor": "ordenado por data; paginar por indice/data, proxima pagina = ultimo receipt",
  "exemplo": {
-  "receipt": "f570513522d19e4a88e7b5fce40037b4f371d728ffc6ed662903375581ba69f8",
+  "receipt": "9b0c10771fb7d45a36d3cd5e9401c289b85abd1fe056d52a0b5f9cbd30af15f3",
   "estado": "APROVADO",
-  "data": "2026-12-23T16:44:49.166999-03:00",
+  "data": "2026-12-23T17:01:05.573081-03:00",
   "task_id": null,
-  "tipo": "biblioteca_o_tronco_do_ipe",
-  "hash_registro": "3634949f9a87e1afcf133ed27ce59362b563bb281cb427fc5e2c126e544c08f6",
+  "tipo": "cidades_consumidor_gov_br",
+  "hash_registro": "13d213ca92dfe8566d70d5d0c191bac2e5fdaa9e8cd23a3368b88ce0090923cf",
   "motivo_rejeitado": "",
   "proxima_acao": "nenhuma"
  },
@@ -3752,7 +3752,17 @@
    "hash_registro": "3634949f9a87e1afcf133ed27ce59362b563bb281cb427fc5e2c126e544c08f6",
    "motivo_rejeitado": "",
    "proxima_acao": "nenhuma"
+  },
+  {
+   "receipt": "9b0c10771fb7d45a36d3cd5e9401c289b85abd1fe056d52a0b5f9cbd30af15f3",
+   "estado": "APROVADO",
+   "data": "2026-12-23T17:01:05.573081-03:00",
+   "task_id": null,
+   "tipo": "cidades_consumidor_gov_br",
+   "hash_registro": "13d213ca92dfe8566d70d5d0c191bac2e5fdaa9e8cd23a3368b88ce0090923cf",
+   "motivo_rejeitado": "",
+   "proxima_acao": "nenhuma"
   }
  ],
- "checksum_sha256": "58cc8d023015b76c5693b7089f454fdaffd842133aea672cbc723fa8131e9083"
+ "checksum_sha256": "5b5975cbec4a605a6efb58082f087c65933a736d0e7ccfa55576662297ef921e"
 }
