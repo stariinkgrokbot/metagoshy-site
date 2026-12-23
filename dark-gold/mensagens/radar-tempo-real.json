@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-23T05:32:00-03:00",
+ "atualizado_em": "2026-12-23T05:42:00-03:00",
  "fonte_primordial": "X",
  "fontes_confirmacao": [
   "fontes oficiais",
@@ -148,6 +148,22 @@
    "fonte": "https://arxiv.org/abs/2612.34628",
    "limite": "referencia de desenho para Zion (equipes auto-gerenciadas vs gerentes fixos); nada instalado/executado/clonado nesta rodada; codigo/licenca nao verificados",
    "tema": "SMAT — equipes de agentes auto-gerenciadas (arXiv:2612.34628)"
+  },
+  {
+   "em": "2026-12-23T05:42:00-03:00",
+   "estado": "preprint, sem revisao por pares; benchmarks autorrelatados, sem replicacao independente",
+   "fato": "arXiv:2612.35695v1 submetido 21/12/2026 19:21 UTC (Patnala et al.): prototipo Linux CoPack-Agents v0.0.1 coordena reclamacao de sandbox sem swap (paginas sujas 4KiB para delta NVMe esparso, processo idle sai), despejo de KV por ciclo de vida e escalonamento com envelhecimento. Autores relatam 1.024 microVMs C calibradas e 512 Python 3.14 em teto cgroup v2 de 5,0 GiB sem OOM/swap; vLLM 0.35.0 auto_belady+Pri -5,9% makespan e -17,1% TTFT mediano vs ARC+Pri; frota mista N=48 +13,2% makespan, -28,3% leituras NVMe, com cold start mais lento. Limite: buffer KV CPU estatico 3,0 GiB do vLLM, hit 28,7% com KV vivo ~15 GiB.",
+   "fonte": "https://arxiv.org/abs/2612.35695",
+   "limite": "relevante ao gargalo de RAM da Zion/KaLel Local; nada instalado/executado/clonado; codigo/licenca nao verificados nesta rodada",
+   "tema": "CoPack-Agents — muitos agentes locais em RAM apertada (arXiv:2612.35695)"
+  },
+  {
+   "em": "2026-12-23T05:42:00-03:00",
+   "estado": "preprint, sem revisao por pares; dados observacionais de sessoes reais, sem replicacao independente",
+   "fato": "arXiv:2612.36092v1 submetido 22/12/2026 01:24 UTC (Chen et al., CC BY 4.0): 88.787 tarefas e 1.142.417 tool calls de sessoes reais Claude Code. Recusas raras (~3,5% dos pedidos inferidos de edicao); em 29% das recusas no modo padrao o desenvolvedor digitou texto, 64% redirecionando abordagem/escopo/sequencia e so 5% citando perigo; 88% desses textos traziam requisito novo nao dado antes. Classificador LLM bloqueia comandos comuns 5,7x menos que pessoas declinavam, e bloqueio nao carrega instrucao nova. Conclusao: pedido de permissao tambem e ocasiao de especificar o trabalho; avaliar aprovacao automatica deve medir oportunidades de guiar antes da execucao.",
+   "fonte": "https://arxiv.org/abs/2612.36092v1",
+   "limite": "relevante a desenho de aprovacoes Zion/Shabat: automatizar aprovacao pode apagar canal de especificacao; nada instalado/executado",
+   "tema": "Supervisao de agentes e fadiga de aprovacao (arXiv:2612.36092)"
   }
  ],
  "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
