@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-23T20:12:00-03:00",
+ "atualizado_em": "2026-12-23T20:22:00-03:00",
  "fonte_primordial": "X",
  "fontes_confirmacao": [
   "fontes oficiais",
@@ -249,11 +249,20 @@
    "fonte": "https://www.techrepublic.com/article/news-devin-ai-coding-app-iphone-ipad/",
    "limite": "referencia de produto p/ KaLel Local movel (celular como controle/supervisao, computo na nuvem); nenhum download/compra/conta feito",
    "tema": "Cognition Devin — app iPhone/iPad (supervisao movel de agente de codigo na nuvem)"
+  },
+  {
+   "confirmacao": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+   "em": "2026-12-23T20:22:00-03:00",
+   "estado": "post publico no X de Sam Altman (@sama) em 23/12/2026 relatado por TechCrunch (14:19 PST) e outras coberturas; proposta, nao lei/projeto com patrocinador, orcamento ou prazo publicados; ideia apresentada a parlamentares em 15/12 segundo coberturas",
+   "fato": "Altman propos em 23/12/2026 no X (https://x.com/sama/status/2135841878721589325) agencia federal dos EUA de duplo mandato (proteger de danos graves + acesso abundante aos beneficios), focada so nos poucos labs mais avancados e sistemas capazes de dano catastrofico; limites comuns de capacidade com safety case para avancar (medida geral de inteligencia, capacidades especificas, confianca em alinhamento, seguranca de datacenters), inspecao nos labs regulados, eventual limite de quao inteligente a IA pode ser em relacao a pessoas (subindo com a capacidade humana), framework nacional e padroes internacionais. Altman afirma que a OpenAI ja desacelerou substancialmente a melhoria de capacidade por iniciativa propria.",
+   "fonte": "https://x.com/sama/status/2135841878721589325",
+   "limite": "relevancia Zion/Dark Gold: safety case e limites de capacidade como referencia de governanca de agentes; nenhum contato/gasto/candidatura feito; alegacao de desaceleracao e da OpenAI, sem verificacao independente nesta leitura",
+   "tema": "Sam Altman no X 23/12/2026 — proposta de agencia federal de IA com limites de capacidade e safety cases"
   }
  ],
  "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
  "tipo": "radar_tempo_real",
- "ultima_verificacao": "2026-12-23T20:12:00-03:00",
+ "ultima_verificacao": "2026-12-23T20:22:00-03:00",
  "ultimo_alerta": {
   "alegacao": "forma de posto (rank) para toda curva elíptica sobre Q: posto de E(Q) igual à ordem de anulação de L(E,s) em s=1",
   "anuncio": "OpenAI publicou manuscritos em 19/12/2026 e divulgou no X; Sam Altman compartilhou em 20/12/2026",
