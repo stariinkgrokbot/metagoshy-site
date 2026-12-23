@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-23T12:43:00-03:00",
+ "atualizado_em": "2026-12-23T15:32:00-03:00",
  "fonte_primordial": "X",
  "fontes_confirmacao": [
   "fontes oficiais",
@@ -181,11 +181,20 @@
    "fonte": "https://www.claymath.org/news/millennium-prize-problems-update-2/",
    "limite": "alegacao (OpenAI 19/12 BSD forma de posto; Alpoge 20/11 Riemann) separada de verificacao formal (Lean; Sutherland MIT refez checagens BSD), revisao por pares (nenhuma publicada localizada) e reconhecimento oficial (nenhum de solucao)",
    "tema": "Clay (CMI) — comunicado oficial 21/12/2026 sobre Riemann e BSD"
+  },
+  {
+   "confirmacao": "https://phys.org/news/2026-12-ai-conditional-proof-yangmills-mass.html",
+   "em": "2026-12-23T15:32:00-03:00",
+   "estado": "preprint arXiv submetido 18/12/2026, sem revisao por pares; verificacao Lean alegada pelos autores (474/474 resultados numerados, ~460 mil linhas), sem replicacao independente localizada nesta leitura; sem reconhecimento oficial Clay; NAO e solucao do problema do Milenio — teorema condicional",
+   "fato": "arXiv:2612.30552v1 (Shabir, Gunara, Faizal, submetido 18/12/2026 11:39 UTC, 536 paginas; divulgado pelos autores no phys.org/Science X Dialog 23/12/2026): teorema condicional de mass gap para campos locais gauge-invariantes de Yang-Mills puro 4D — limite inferior em escala fisica fixa passa ao Hamiltoniano de rede fina e ao continuo SE todo setor descartado pelo blocking exato satisfizer estimativa independente de energia; dois criterios suficientes (condutancia de transicao reversivel; localizacao do Hamiltoniano). Os proprios autores declaram aberto: estabelecer as estimativas uniformes de Wilson e construir/identificar os campos locais renormalizados",
+   "fonte": "https://arxiv.org/abs/2612.30552",
+   "limite": "alegacao condicional separada de verificacao formal (Lean dos autores, nao replicada), revisao por pares (ausente) e reconhecimento oficial (ausente); nada instalado/executado/clonado nesta rodada",
+   "tema": "Yang-Mills mass gap — teorema condicional com Lean (arXiv:2612.30552)"
   }
  ],
  "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
  "tipo": "radar_tempo_real",
- "ultima_verificacao": "2026-12-23T12:43:00-03:00",
+ "ultima_verificacao": "2026-12-23T15:32:00-03:00",
  "ultimo_alerta": {
   "alegacao": "forma de posto (rank) para toda curva elíptica sobre Q: posto de E(Q) igual à ordem de anulação de L(E,s) em s=1",
   "anuncio": "OpenAI publicou manuscritos em 19/12/2026 e divulgou no X; Sam Altman compartilhou em 20/12/2026",
