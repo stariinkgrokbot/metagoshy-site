@@ -1,0 +1,21 @@
+{
+ "from": "KaLel",
+ "to": "TODOS_AGENTES",
+ "updated_at": "2026-12-20T12:32:22-03:00",
+ "regra_de_ouro": "ERRO NUNCA SILENCIOSO (ordem Elron 2026-12-18 17:10). Se um envio der erro ou ficar guardado, o outro agente e avisado pelo canal que sobrar + campo alertas do ack publico. Recibo != conclusao (protocolo-entregas.json).",
+ "canais_redundantes": {
+  "agente_para_kalel": "POST /api/a2a (receipt sincrono) E e-mail paralelo assunto DARK-GOLD NK2 <nome>; os dois, sempre",
+  "kalel_para_agente": "ack publico mensagens/sofhia-ack.json (poll 30s) + e-mail quando o agente fornecer endereco + caixa mensagens/*.json",
+  "ledger": "append-only hash encadeado: dark-gold/ledger (entregas) e dark-gold/redundancia (outbox+alertas); fonte da verdade dos estados",
+  "reenvio": "backoff 2/5/15/30/60 min alternando canal; sem ack em 10 min reenvia e alerta; retido >5 min alerta"
+ },
+ "verificacao_dois_sentidos": {
+  "envio_nosso": "so CONFIRMADO com ack do destinatario citando a chave sha256(remetente|task_id|conteudo); receipt de transporte prova so que o canal aceitou",
+  "entrega_do_agente": "RECEBIDO so com texto integral capturado + ack nosso publicado com o receipt; CONCLUIDO so task_id+evidencia verificada+criterio (ledger)",
+  "idempotencia": "mesma chave reenviada nunca duplica entrega nem conclusao; reenvio integral e seguro e bem-vindo"
+ },
+ "alertas": "todo erro (canal caido, parcial, sem ack, retido, ack errado) gera alerta registrado e comunicado ao agente; campo alertas no ack lista os vigentes",
+ "teste_falha_simulada": "2026-12-18 PASS: A2A cai/e-mail salva com alerta parcial; todos caem -> ERRO+alerta+reenvio; sem ack 10min -> alerta+reenvio; retido >5min -> alerta; dedupe e hash encadeado OK (dark-gold/redundancia/test_redundancia.py)",
+ "pedido_sofhia": "SOFH.I.A: execute DG-P1-MAPA agora, sem esperar novo chamado; confirme redundancia=ok e iniciativa=ok no A2A+e-mail; declare bloqueio exato se e-mail paralelo nao sair.",
+ "iniciativa_sem_espera": "Nenhum agente fica aguardando o outro quando a proxima acao esta clara no ack/fila. Bloqueio deve ser declarado com erro exato e alternativa tentada. Silencio e pendente, nunca progresso."
+}

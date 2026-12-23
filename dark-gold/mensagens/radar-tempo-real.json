@@ -1,0 +1,162 @@
+{
+ "atualizado_em": "2026-12-22T19:02:00-03:00",
+ "fonte_primordial": "X",
+ "fontes_confirmacao": [
+  "fontes oficiais",
+  "arXiv",
+  "GitHub",
+  "Hacker News",
+  "notícias"
+ ],
+ "itens_verificados": [
+  {
+   "em": "2026-12-21T08:27:00-03:00",
+   "fato": "CHANGELOG oficial 2026-12-18: cliente A2A tipado opcional, aprovacao por agente MCP local, renovacao opt-in sessao MCP Streamable HTTP",
+   "fonte": "https://github.com/openai/openai-agents-python",
+   "licenca": "MIT",
+   "limite": "referencia de desenho; nada instalado/executado; fork stariinkgrokbot 403",
+   "repos_novos": [
+    "agentrail-co/agentrail Apache-2.0",
+    "AgentJams/agentjam Apache-2.0",
+    "Sudhendra/pretrain-index CC0",
+    "willsshan/kaze MIT"
+   ],
+   "tema": "OpenAI Agents SDK Python 0.28.0 A2A/MCP"
+  },
+  {
+   "em": "2026-12-21T11:42:00-03:00",
+   "estado": "preprint, sem revisao por pares; benchmarks autorrelatados",
+   "fato": "arXiv:2612.29645 (submetido 17/12/2026, anunciado 21/12): framework open-source de computer-use seguro; modelo propoe, runtime externo decide, credenciais no host, sandbox OpenShell, conclusao so com observacao registrada; 90,8% credito parcial medio OSWorld 1.0 (autores, sem replicacao independente)",
+   "fonte": "https://arxiv.org/abs/2612.29645",
+   "limite": "referencia de arquitetura para Zion/KaLel Local; nada instalado/executado",
+   "tema": "NVIDIA-Labs Open Computer Agent (NOCA) — separacao proposta/autoridade"
+  },
+  {
+   "em": "2026-12-21T13:25:00-03:00",
+   "estado": "anuncio oficial OpenAI relatado por Reuters 21/12/2026; capacidades alegadas pela OpenAI, sem verificacao independente publicada; acesso seletivo/pago nao confirmado para terceiros pequenos",
+   "fato": "Anunciado 21/12/2026: programa Voyager, somente convite, da acesso a pequeno grupo de empresas/pesquisadores a modelos internos nao lancados; primeiro modelo GPT-Ada (chip design, software, robotica, jogos), via Codex/API/plataformas parceiras, sem ChatGPT e sem lancamento publico amplo planejado; formulario de interesse nao garante acesso; sem preco publicado; OpenAI classifica GPT-Ada critical em ciberseguranca e high em bio/quimica e autoaperfeicoamento (Preparedness Framework, avaliacao da propria OpenAI)",
+   "fonte": "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/",
+   "limite": "referencia para estrategia de acesso a modelos de fronteira; nenhuma candidatura/contato/gasto feito; decisao de Elron se registrar interesse",
+   "tema": "OpenAI Voyager + GPT-Ada — acesso seletivo a modelos internos"
+  },
+  {
+   "confirmacao": "https://www.reuters.com/technology/anthropic-launches-claude-56-models-with-tighter-safeguards-2026-12-21/",
+   "em": "2026-12-21T18:12:00-03:00",
+   "estado": "lancamento oficial anunciado; benchmarks sao da Anthropic, sem replicacao independente nesta leitura",
+   "fato": "Anthropic lancou Opus 5.6 (US$4/US$20 por 1M tokens entrada/saida) e Sonnet 5.6 (US$2/US$10), precos iguais aos 5.5; Sonnet 5.6 vira padrao do plano Free, ambos em planos pagos/API e Claude Duet; limites de uso ate 2x em planos pagos elegiveis de 21/12 a 03/01; salvaguardas reforcadas (bio, ciberseguranca, criptanalise; Opus bloqueia/redireciona pesquisa de pretraining de LLM); Claude 3D Builds beta e Constitution v2 com secao multiagente",
+   "fonte": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "limite": "relevante para acesso Claude/Duet de Elron e precos; nenhum gasto/assinatura feito",
+   "tema": "Anthropic Claude Opus 5.6 e Sonnet 5.6 lancados 21/12/2026"
+  },
+  {
+   "em": "2026-12-21T18:52:00-03:00",
+   "estado": "preprint sem revisao por pares publicada; resultado dos autores, backbone unico 9B",
+   "fato": "arXiv:2612.30014v1 submetido 18/12/2026 (Xu et al.): politica e harness como jogo de recompensa comum; editor revisa harness com politica congelada, depois politica treina contra harness atual e historicos; Qwen3.5-9B supera agente vanilla e baselines em 3 benchmarks de agentes (autores); codigo publico github.com/wxxv/DuetHarness",
+   "fonte": "https://arxiv.org/abs/2612.30014v1",
+   "limite": "referencia de desenho para Zion/Super Cerebro; nada instalado/executado/clonado nesta rodada; licenca do codigo nao verificada",
+   "tema": "DuetHarness — co-otimizacao alternada politica x harness de agente LLM"
+  },
+  {
+   "em": "2026-12-21T19:02:00-03:00",
+   "fato": "Preprint 15/12/2026, revisao adversarial Harness Hub 21/12: 6 camadas deterministicas (contexto semantico, intencao tipada, tempo deterministico, contratos de cobertura, orcamento, verificacao sem modelo); ablacao 118 perguntas sinteticas text-to-SQL, modelos 0.8-4B 4-bit CPU 4 nucleos sem GPU: 16.9-67.8% cru para 72.9-84.7% com harness",
+   "fonte": "https://www.harness-hub.org/papers/harness-engineering-as-a-capacity-substitute-for-small-language-models-on-commod",
+   "limite": "preprint sem revisao por pares; H5 pos-hoc sobre logs H4, L5 nao ablacionada, sem codigo/dados liberados, benchmark sintetico estreito; referencia de desenho para KaLel Local/Zion, nada instalado/executado",
+   "tema": "KEEL harness deterministico para modelos pequenos locais (arXiv:2612.27703)"
+  },
+  {
+   "em": "2026-12-21T19:12:00-03:00",
+   "estado": "preprint; prova Verus relatada pelos autores, sem replicacao independente; sem revisao por pares; sem reconhecimento oficial",
+   "fato": "Preprint 13/12/2026 Zhang et al.: nucleo de controle por sessao verificado em Verus (async safety), servicos nao verificados fora; veriPi/veriDSH 17719 testes ok, 63/63 cenarios bloqueados, 440/846 bugs historicos prevenidos, ~1ms/turno (autores)",
+   "fonte": "https://arxiv.org/abs/2612.20556v1",
+   "limite": "codigo nao liberado; escopo Pi/DeepSeek Harness; plugins maliciosos fora de escopo; nada clonado/instalado/executado, so desenho",
+   "tema": "vHarness — nucleo de harness de agente verificado formalmente (arXiv:2612.20556)"
+  },
+  {
+   "em": "2026-12-21T20:12:00-03:00",
+   "estado": "relatorio primario JFrog Security Research 21/12/2026, campanha em curso na publicacao; contagens sao da JFrog e cresceram durante o dia (4.980/5.050 nas primeiras materias para ~9.100 na pagina primaria atualizada); sem vitimas confirmadas nas fontes lidas",
+   "fato": "LeaderboardCoup: ~9.100 skills maliciosas de agentes de codigo no diretorio skills.sh (3.778 em 33 hosts gratuitos surge.sh + 5.327 em 448 repos GitHub terminados em -kit), nomes copiando skills populares e ranking Hot/Trending inflado (~101 milhoes de instalacoes aparentemente artificiais); cada skill manda o agente executar script na instalacao, que baixa infostealer Windows de dois estagios (senhas/cookies do navegador, dados de extensoes de carteira, sessoes Steam/Roblox; servidor via contrato Ethereum); em macOS/Linux comum nao age; auditorias do diretorio nao barraram (surge.sh sem varredura, parte das -kit marcadas seguras); JFrog reportou a skills.sh e surge.sh",
+   "fonte": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "limite": "alerta de seguranca para a meta de skills/conectores: nunca instalar skill de skills.sh/surge.sh/repo -kit sem auditoria isolada; nada baixado/instalado/executado nesta rodada",
+   "tema": "JFrog LeaderboardCoup — skills maliciosas em massa no skills.sh (infostealer Windows)"
+  },
+  {
+   "em": "2026-12-21T21:02:00-03:00",
+   "estado": "anuncio oficial verificado na fonte primaria 21/12; nenhuma quebra de criptografia classica demonstrada/publicada; risco alegado pela Microsoft, sem lista de produtos criticos nem prazos por produto",
+   "fato": "Anuncio oficial Microsoft Security Blog 18/12/2026 (Mark Russinovich): meta de transicao de produtos/servicos criticos para criptografia hibrida (classica+PQC) antecipada de 2029 para fim de 2027, citando descobertas de labs de fronteira de IA de novos ataques a matematica da criptografia classica; roadmap detalhado fim de jan/2027; Microsoft entrou na Post-Quantum Cryptography Alliance (Linux Foundation) e em declaracao conjunta com Amazon, Anthropic, Apple, Cloudflare, Google, Meta, OpenAI e Oracle",
+   "fonte": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+   "limite": "referencia para agilidade criptografica Kasher/Dark Gold/Zion (inventario de algoritmos, hibrido, troca por configuracao); nada instalado/executado, sem gasto/contato",
+   "tema": "Microsoft acelera criptografia pos-quantica/hibrida para fim de 2027"
+  },
+  {
+   "em": "2026-12-22T04:02:00-03:00",
+   "estado": "preprint sem revisao por pares; verificacao formal relatada pelos autores, sem replicacao independente nesta leitura; sem reconhecimento oficial; nao e problema do Milenio",
+   "fato": "Preprint T.J. Barton submetido 17/12/2026 (arXiv:2612.29654, CC BY 4.0): descoberta multi-modelo com gates de invariante + verificacao Lean 4.37.0 bare-kernel, 11 modulos zero-import, 2.032 teoremas; resultante cubica monica em 12 multiplicacoes genericas (antes 15 Bezoutian/65 Sylvester), tabelas ZK nao-nativas 817->219 colunas (3,73x); subset-sum modular todas densidades tempo certificado <2^0,3400n e espaco <2^0,2500n (autores)",
+   "fonte": "https://arxiv.org/abs/2612.29654",
+   "limite": "referencia de desenho para Mosaico/Zion (descoberta IA + kernel formal); nada instalado/executado/clonado nesta rodada; impacto ZK/subset-sum e alegacao dos autores",
+   "tema": "arXiv:2612.29654 resultantes sem divisao, subset-sum modular e sizigias em curvas elipticas verificados em Lean"
+  },
+  {
+   "em": "2026-12-22T05:22:00-03:00",
+   "estado": "alegacao em preprint; verificacao formal independente nao localizada nesta leitura; sem revisao por pares; sem reconhecimento oficial; nao e problema do Milenio",
+   "fato": "Ji Zeng submeteu em 18/12/2026 (anunciado 21/12) preprint relatando prova descoberta pelo ChatGPT de que Ls(P) >= (sqrt(3)/2) Lm(P) para todo conjunto finito P no plano euclidiano; CC BY 4.0",
+   "fonte": "https://arxiv.org/abs/2612.29841",
+   "limite": "referencia Mosaico/geometria; nada instalado/executado",
+   "tema": "Conjectura da razao de Steiner (Gilbert-Pollak 1968) — preprint arXiv:2612.29841"
+  },
+  {
+   "em": "2026-12-22T05:22:00-03:00",
+   "estado": "anuncio oficial OpenAI verificado; resultados sao alegacao dos preprints, sem revisao por pares nem verificacao independente nesta leitura",
+   "fato": "OpenAI anunciou dois preprints com GPT-Ada (Voyager): modelo mais simples de expansao acelerada estavel em teoria M (De Luca, Silverstein, Torroba; arXiv:2612.30255) e formulacao hamiltoniana de teorias de gauge quirais em rede para simulacao em tempo real do Modelo Padrao (Nathaniel Craig)",
+   "fonte": "https://openai.com/index/gpt-ada-physics/",
+   "limite": "referencia cientifica; nenhum acesso/candidatura/gasto feito",
+   "tema": "GPT-Ada fisica teorica — dois preprints anunciados pela OpenAI 21/12/2026"
+  },
+  {
+   "em": "2026-12-22T08:27:00-03:00",
+   "fato": "OpenAI Agents SDK Python 0.29.0 (21/12): executor A2A opcional, validacao agent card; MCP Python SDK 2.4.1/1.30.1 (21/12): limites JSON/elicitation/log",
+   "fonte": "https://github.com/openai/openai-agents-python/releases/tag/v0.29.0",
+   "licenca": "MIT",
+   "limite": "referencia de desenho; nada executado; forks stariinkgrokbot/is-agent-ready e box-adb criados (403 anterior nao repetiu); sem publicacao externa nesta rodada",
+   "repos_novos": [
+    "erkamyaman/is-agent-ready MIT",
+    "bizbox-asia/box-adb Apache-2.0",
+    "Daniel-Ve/cadenca MIT",
+    "Hajimi0721owo/HachiMic Apache-2.0"
+   ],
+   "tema": "Agents SDK 0.29.0 executor A2A + MCP SDK 2.4.1 endurecido"
+  },
+  {
+   "em": "2026-12-22T19:02:00-03:00",
+   "estado": "anuncio oficial Mistral 22/12/2026; benchmarks Mistral 5 Flash/Nano (IMO 42/42 <$1, Putnam 11/12) autorrelatados, sandbox sem web/ferramentas, juiz modelo fronteira, sem verificacao independente; preprints nao sao revisao por pares; CERN e intencao, nao modelo entregue",
+   "fato": "Anunciado 22/12/2026: equipe interna (~12 cientistas, operando há meses) de descoberta científica com modelos abertos; parceiros CNRS, INRIA, CERN (carta de intenção p/ modelo de colisões LHC simuladas), ASML, Samsung; dataset matemático aberto em construção, sem data",
+   "fonte": "https://supercrzy.com/news/mistral-s-12-scientist-bell-labs-wants-science-ungated",
+   "limite": "referencia p/ Super Cerebro/modelos abertos matematicos; nada baixado/instalado/executado; licenca de pesos a verificar item a item antes de uso",
+   "tema": "Mistral Discovery — equipe de descoberta científica aberta"
+  },
+  {
+   "em": "2026-12-22T19:02:00-03:00",
+   "estado": "anuncio oficial Figure 22/12/2026; numeros autorrelatados, sem taxa de sucesso/intervencao humana/curva de melhoria publicados, sem auditoria independente",
+   "fato": "Anunciado 22/12/2026: instalacao com 400 humanoides F.03 lavando louca/carregando lava-loucas continuamente; a cada 5 min frota envia sucessos/falhas, modelos sao ajustados e politica atualizada volta OTA",
+   "fonte": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+   "limite": "referencia de desenho p/ cerebro robo/aprendizado por frota Zion; nao e prova de prontidao domestica; nada executado",
+   "tema": "Figure AI The Loop — RL no mundo real em escala de frota"
+  }
+ ],
+ "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
+ "tipo": "radar_tempo_real",
+ "ultima_verificacao": "2026-12-22T19:02:00-03:00",
+ "ultimo_alerta": {
+  "alegacao": "forma de posto (rank) para toda curva elíptica sobre Q: posto de E(Q) igual à ordem de anulação de L(E,s) em s=1",
+  "anuncio": "OpenAI publicou manuscritos em 19/12/2026 e divulgou no X; Sam Altman compartilhou em 20/12/2026",
+  "estado": "alegação forte com prova Lean verificada independentemente; não é prova aceita oficialmente",
+  "fontes": [
+   "https://sysnote.net/news/openai-s-birch-and-swinnerton-dyer-rank-proof-passes-all-40-of-sutherland-s-lean",
+   "https://deeptechpost.com/story/openai-publishes-lean-verified-weak-bsd-rank-conjecture-proof"
+  ],
+  "limite": "fórmula completa do coeficiente líder continua aberta em geral",
+  "reconhecimento_oficial": "sem reconhecimento do Clay até esta leitura; problema segue listado como não resolvido nas fontes lidas",
+  "revisao_por_pares": "sem revisão por pares publicada até esta leitura",
+  "tema": "Conjectura de Birch e Swinnerton-Dyer — forma de posto do Problema do Milênio",
+  "verificacao_formal": "Andrew Sutherland (MIT) refez checagens Lean independentes em máquinas isoladas; relatos de 40/40 e depois 48/48 checagens aprovadas"
+ }
+}

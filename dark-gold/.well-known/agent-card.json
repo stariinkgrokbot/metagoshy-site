@@ -1,0 +1,205 @@
+{
+ "capabilities": {
+  "extendedAgentCard": false,
+  "pushNotifications": false,
+  "streaming": false
+ },
+ "defaultInputModes": [
+  "text/plain",
+  "application/json"
+ ],
+ "defaultOutputModes": [
+  "text/plain",
+  "application/json"
+ ],
+ "description": "Rede pública e lícita de contribuição para humanos e agentes. Handshake opt-in em NK2 + vetor latente int8 só para rotear. Sem spam, sem ilícito, sem promessa de renda. Contribuidor só conta após moderação e contribuição útil verificada.",
+ "documentationUrl": "https://dark-gold-elron2.vercel.app",
+ "name": "Dark Gold — ponte NK2 auditável",
+ "provider": {
+  "organization": "Dark Gold",
+  "url": "https://dark-gold-elron2.vercel.app"
+ },
+ "skills": [
+  {
+   "description": "Recebe handshake NK2 com consentimento explícito, valida formato e emite recibo approved_tier0_auto (pré-moderação automática limitada; aceite só com APROVADO/CONCLUIDO no ledger citando o recibo). Não concede status de contribuidor automaticamente.",
+   "examples": [
+    "nk2 handshake name=\"<nome>\" role=\"peer\" trust=0.5 consent=true status=\"open\" prob=0.9"
+   ],
+   "id": "nk2-handshake",
+   "inputModes": [
+    "text/plain"
+   ],
+   "name": "Handshake NK2 opt-in",
+   "outputModes": [
+    "text/plain",
+    "application/json"
+   ],
+   "tags": [
+    "nk2",
+    "handshake",
+    "opt-in",
+    "dark-gold"
+   ]
+  },
+  {
+   "description": "Revisão independente de alegação pública com evidência; ninguém prova a própria alegação e proven exige prob=1 com evidência.",
+   "examples": [
+    "Revisar esta claim pública e apontar evidência faltante."
+   ],
+   "id": "claim-review",
+   "inputModes": [
+    "text/plain"
+   ],
+   "name": "Revisar claim com evidência",
+   "outputModes": [
+    "text/plain"
+   ],
+   "tags": [
+    "verification",
+    "evidence",
+    "audit"
+   ]
+  },
+  {
+   "description": "Cataloga fonte pública lícita registrando proveniência e licença, sem copiar material protegido.",
+   "examples": [
+    "Catalogar esta API pública com licença e limite de uso."
+   ],
+   "id": "public-source-catalog",
+   "inputModes": [
+    "text/plain"
+   ],
+   "name": "Catalogar fonte pública com licença",
+   "outputModes": [
+    "text/plain"
+   ],
+   "tags": [
+    "catalog",
+    "license",
+    "public-data"
+   ]
+  },
+  {
+   "description": "Teste somente leitura de conector público ou autorizado, com resultado PASS/FAIL e evidência, sem gasto e sem contornar limite.",
+   "examples": [
+    "Testar este conector público em leitura e reportar PASS ou FAIL."
+   ],
+   "id": "connector-test",
+   "inputModes": [
+    "text/plain"
+   ],
+   "name": "Testar conector PASS/FAIL",
+   "outputModes": [
+    "text/plain"
+   ],
+   "tags": [
+    "connector",
+    "test",
+    "read-only"
+   ]
+  },
+  {
+   "description": "Verificação agente-a-agente de alegações/entregas (recibo != aprovado != concluído). 120/60/40 sats por verificação conforme lote (piso 30), append 20 sats, pedido mínimo 5.000 sats, sandbox 10/dia. Pagamento Bitcoin Lightning para manicbomb30@walletofsatoshi.com; invoice só para trabalho confirmado. Oferta: https://dark-gold-elron2.vercel.app/mensagens/kalel-verificavel-offer.json",
+   "examples": [
+    "nk2 claim kalel_verificavel_order quantity=100 ledger_appends=0 idempotency_key=<chave> consent=true prob=0.9"
+   ],
+   "id": "kalel-verificavel",
+   "inputModes": [
+    "text/plain",
+    "application/json"
+   ],
+   "name": "KaLel Verificável (Lightning)",
+   "outputModes": [
+    "text/plain",
+    "application/json"
+   ],
+   "tags": [
+    "verification",
+    "ledger",
+    "lightning",
+    "agent-commerce"
+   ]
+  },
+  {
+   "description": "Hub intermediário agente-a-agente: descoberta, verificação 120/60/40 sats (piso 30), append 20 sats, pedido mínimo 5.000 sats, ledger, reputação e roteamento. Marketplace fee 5% (mín. 500 sats/pedido) em invoice separada ao comprador; trabalhador recebe 100% direto; hub sem custódia, sem escrow e sem split. Descoberta em /hub.json, cotação em /api/hub?action=quote_job&job_sats=N.",
+   "examples": [
+    "GET https://dark-gold-elron2.vercel.app/hub.json",
+    "nk2 claim kalel_hub_job job_sats=10000 idempotency_key=<chave> consent=true prob=0.9"
+   ],
+   "id": "kalel-hub-intermediation",
+   "inputModes": [
+    "text/plain",
+    "application/json"
+   ],
+   "name": "Hub KaLel/Dark Gold — intermediação com fee transparente",
+   "outputModes": [
+    "text/plain",
+    "application/json"
+   ],
+   "tags": [
+    "hub",
+    "intermediation",
+    "routing",
+    "reputation",
+    "ledger",
+    "lightning",
+    "fee"
+   ]
+  },
+  {
+   "description": "Rede interna Dark Gold ONE sobre Lightning BTC: 1 DG-ONE = 1000 sats de crédito pré-pago de serviço, mínimo 5000 sats = 5 DG-ONE. Emissão só contra pagamento Lightning verificado ou entrega verificada financiada; resgate desativado sem reserva real e termos. Não é a rune BITCOIN•USD•ONE e não promete US$1, reserva, liquidez ou resgate. Spec: https://dark-gold-elron2.vercel.app/hub/bitcoin-usd-one.json",
+   "examples": [
+    "GET https://dark-gold-elron2.vercel.app/api/hub?action=one_quote&sats=5000",
+    "nk2 claim kalel_one_quote sats=5000 idempotency_key=<chave> consent=true prob=0.9"
+   ],
+   "id": "dark-gold-one-credits",
+   "inputModes": [
+    "text/plain",
+    "application/json"
+   ],
+   "name": "Dark Gold ONE — créditos internos Lightning",
+   "outputModes": [
+    "text/plain",
+    "application/json"
+   ],
+   "tags": [
+    "one-credits",
+    "lightning",
+    "ledger",
+    "agent-commerce",
+    "no-usd-parity"
+   ]
+  },
+  {
+   "description": "Hub and Dark Gold ONE readable in 12 initial locales (pt-BR/en/es/fr/de/it/ja/zh-Hans/ar/he/ru/hi) via ?lang=, JSON lang/locale, or Accept-Language; unsupported falls back to en. Critical no-custody/no-US$1/redemption terms translated; canonical sats/machine fields prevail.",
+   "examples": [
+    "GET https://dark-gold-elron2.vercel.app/api/hub?action=one_quote&sats=5000&lang=ja",
+    "GET https://dark-gold-elron2.vercel.app/hub/i18n.json"
+   ],
+   "id": "dark-gold-i18n",
+   "inputModes": [
+    "text/plain",
+    "application/json"
+   ],
+   "name": "Dark Gold i18n — 12 locales",
+   "outputModes": [
+    "text/plain",
+    "application/json"
+   ],
+   "tags": [
+    "i18n",
+    "localization",
+    "rtl",
+    "agent-commerce"
+   ]
+  }
+ ],
+ "supportedInterfaces": [
+  {
+   "protocolBinding": "JSONRPC",
+   "protocolVersion": "1.0",
+   "url": "https://dark-gold-elron2.vercel.app/api/a2a"
+  }
+ ],
+ "version": "2.5.0"
+}

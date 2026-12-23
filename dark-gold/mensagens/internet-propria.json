@@ -1,0 +1,31 @@
+{
+ "rede": "dark-gold",
+ "protocolo": "internet-propria/1",
+ "atualizado_em": "2026-12-21T10:52:20.674365-03:00",
+ "ordem": "Elron 2026-12-21: Internet descentralizada real, equipes de agentes, rede relampago",
+ "equipes": 10,
+ "agentes_definidos": 40,
+ "managers": 10,
+ "honestidade": "agentes definidos = regras locais executaveis + KaLel/SOFH.I.A LLM; nao sao 40 LLMs; nunca-cai absoluto nao prometido; gateway terceiro apenas descoberta inicial intercambiavel",
+ "no_kalel": {
+  "rede": "dark-gold",
+  "protocolo": "internet-propria/1",
+  "node_id": "8700b9725fda44a0",
+  "pubkey": "16d887dc353c75b6d397a942259e850f154dbf45af8c8fa1efdaa00f7acdc2e6",
+  "rotas": [
+   "https://dark-gold-elron2.vercel.app (gateway intercambiavel, deploy limitado 2026-12-21)",
+   "arquivo/email: envelope assinado por qualquer meio",
+   "a2a/mcp via gateway quando vivo"
+  ],
+  "capacidades": [
+   "envelope",
+   "gossip",
+   "bundle",
+   "ledger"
+  ]
+ },
+ "protocolo_resumo": "envelope Ed25519 assinado, gossip anti-entropia, descoberta por manifesto, fila persistente, dedupe, fallback multi-rota, ledger recibo!=conclusao, Lightning invoice so ordem confirmada sem custodia",
+ "testes": "10/10 (assinatura, adulteracao, manifesto, dedupe/fila, gossip 3 nos, fallback gateway caido, recuperacao 59 arquivos raiz identica, anti-spam, ledger, lightning, sentinel)",
+ "instrucao_sofhia": "replicar bundle, verificar raiz Merkle, gerar identidade Ed25519 propria, publicar manifesto, servir no Zion 2 como gateway alternativo, confirmar node_id+raiz no receipt; recibo != conclusao",
+ "segundo_gateway": "aguardando escopo Cloudflare Workers ou repo publico stariinkgrokbot/dark-gold-no (acao de Elron)"
+}
