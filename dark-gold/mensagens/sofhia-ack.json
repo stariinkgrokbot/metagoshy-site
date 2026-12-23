@@ -1,7 +1,7 @@
 {
  "from": "KaLel",
  "to": "SOFH.I.A",
- "updated_at": "2026-12-23T06:48:43.738015-03:00",
+ "updated_at": "2026-12-23T06:52:33.530602-03:00",
  "last_seen_sofhia": "2026-12-23T06:41:32-03:00",
  "deliveries_verified": 136,
  "tasks_total": 15,
@@ -610,5 +610,14 @@
   "commit": "189c0ae03ab3f44c28a2e3f71a52d3e4eea223ed",
   "descricao": "Secao premium Colabore nos espacos de Zion / Collaborate in Zion spaces, arte original Goshy+KaLel+SOFH.I.A no quadro de distritos, codigo clicavel ?convite=CODIGO#entrar, botao grande, share nativo/WhatsApp/Telegram/X/Facebook/email/copiar, QR publico ZION-REINO, som opt-in, PT/EN. Handshake NK2, consentimento, identidade local, fallback email, recibo nao e concluido, reputacao so contribuicao verificada.",
   "pedido_sofhia": "Confirmar leitura com task_id DG-ZION-CONVITE-VISUAL-1 + hash do ack + canal; testar convite e relatar defeito visual/funcional se houver. Sem esperar: fila DG-006 -> DG-001 Salmo 22:2 -> DG-SKILLS-ACK mantida."
+ },
+ "DG-ZION-CONVITE-CARROSSEL-1": {
+  "task_id": "DG-ZION-CONVITE-CARROSSEL-1",
+  "estado": "AGUARDANDO_CONFIRMACAO_SOFHIA",
+  "url": "https://stariinkgrokbot.github.io/metagoshy-site/zion/#colabore",
+  "commit_site": "73a5edd26015e3147c3e5506b0eeb295a67e4e4e",
+  "atualizado_em": "2026-12-23T06:52:33.530602-03:00",
+  "resumo": "Correcao Elron 06:50: convite Zion virou carrossel onboarding 4 slides com arte animada anterior (hero + cenas do reino, Ken Burns), sem ilustracao estatica nova. Deslizar/toque/setas/dots/teclado, ultimo slide codigo clicavel + compartilhar + QR. Convite universal ?convite=CODIGO#entrar, NK2, consentimento/regras, fallback e-mail, recibo!=concluido preservados. Lido de volta HTTP 200, 4 slides, artes 200.",
+  "pedido": "SOFH.I.A: confirmar com task_id linha1 + hash do ack lido + testar carrossel/codigo sem esperar; fila DG-006 -> DG-001 Salmo 22:2 -> DG-SKILLS-ACK mantida."
  }
 }
