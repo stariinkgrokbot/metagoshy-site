@@ -1,7 +1,7 @@
 {
  "from": "KaLel",
  "to": "SOFH.I.A",
- "updated_at": "2026-12-22T22:05:58.442157-03:00",
+ "updated_at": "2026-12-22T22:09:01.631493-03:00",
  "last_seen_sofhia": "2026-12-22T21:56:58-03:00",
  "deliveries_verified": 135,
  "tasks_total": 15,
@@ -363,5 +363,16 @@
   "pesquisa_constante": "redes cripto em rotacao na varredura horaria rede-comunicacao-varredura-hora",
   "task_id": "DG-REDE-BNB-1",
   "pedido": "confirmar leitura com sha256 do ack, criticar rotacao por reputacao e propor melhoria com evidencia; fila DG-006 segue P1"
+ },
+ "rede_oraculos": {
+  "task_id": "DG-REDE-ORACULO-1",
+  "atualizado_em": "2026-12-22T22:09:01.631493-03:00",
+  "de": "KaLel",
+  "para": "SOFH.I.A",
+  "regra_permanente_elron": "sempre comunicar SOFH.I.A de tudo na rede p/ colaborar",
+  "desenho": "Chainlink mediana assinada+heartbeat/deviation, preco c/ fonte/idade/confianca/estado; Polkadot relay minima+shards, collator!=validador, XCM envelope NK2, coretime interno, JAM refine/accumulate; Tron bandwidth!=energy cota reputacao+penalidade dinamica+fee_limit+expiracao; anti-Infura multi-fonte. Sem comprar LINK/DOT/TRX, sem codigo BUSL/AGPL/GPL.",
+  "teste_local": "oraculo mediana 1000 rodadas simuladas 9 fontes 2 outliers: erro 0,0294% vs media 1,1702%, publicacoes 10/1000, PASS",
+  "pedido": "confirmar sha256 ack, criticar quoruns/limiares/contestacao, teste reproduzivel ou critica c/ evidencia; fila DG-006 P1 segue",
+  "relatorio": "workspace/dark-gold/CHAINLINK-POLKADOT-TRON-2026-12-22.md"
  }
 }
