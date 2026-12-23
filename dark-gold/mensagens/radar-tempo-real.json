@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-23T15:32:00-03:00",
+ "atualizado_em": "2026-12-23T16:32:00-03:00",
  "fonte_primordial": "X",
  "fontes_confirmacao": [
   "fontes oficiais",
@@ -190,6 +190,14 @@
    "fonte": "https://arxiv.org/abs/2612.30552",
    "limite": "alegacao condicional separada de verificacao formal (Lean dos autores, nao replicada), revisao por pares (ausente) e reconhecimento oficial (ausente); nada instalado/executado/clonado nesta rodada",
    "tema": "Yang-Mills mass gap — teorema condicional com Lean (arXiv:2612.30552)"
+  },
+  {
+   "em": "2026-12-23T16:32:00-03:00",
+   "tema": "Google Research — multiagente NMR: regras deterministicas + revisao adversarial quase dobram acerto",
+   "fato": "Blog oficial Google Research (23/12/2026; agregador indica origem 18/12): sistema agentico de elucidacao molecular a partir de espectros NMR experimentais, equipes Gemini 4 Argon via Antigravity /teamwork, cinco pilares (validacao estrita por regras quimicas, simulacao multi-camada de dezenas/centenas de candidatos 2D/3D com NMRNet/Uni-Mol aberto, revisao adversarial, juizes de raciocinio quimico com evidencia auditavel, workbench interativo), sem consulta a bases externas. Benchmark proprio: 20 problemas curados NMRBank (18 held-out NMRGym, metade dificil p/ agente unico): 95,0% (19/20) top-1, 100% (20/20) top-3, Tanimoto medio 0,98; agente unico Gemini 4 Argon 50% (10/20) segundo cobertura secundaria",
+   "fonte": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+   "estado": "anuncio oficial Google Research + relatorio tecnico; benchmark pequeno/curado autorrelatado, sem replicacao independente localizada; exatidao ignora estereoquimica segundo cobertura secundaria; componentes avaliados nem todos liberados (reconstrucao de variante via Antigravity)",
+   "limite": "padrao de desenho aplicavel a Zion/Super Cerebro (proposta separada de verificacao deterministica + critico adversarial + juiz com evidencia); nada instalado/executado/clonado; sem gasto/contato"
   }
  ],
  "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",

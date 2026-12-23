@@ -1,24 +1,24 @@
 {
  "schema": "exportacao-ledger-v1",
- "gerado_em": "2026-12-23T16:14:47.810196-03:00",
- "total_recibos": 371,
+ "gerado_em": "2026-12-23T16:44:49.176486-03:00",
+ "total_recibos": 373,
  "contadores": {
+  "APROVADO": 216,
+  "CONCLUIDO": 136,
+  "RECEBIDO": 10,
   "REJEITADO": 11,
   "EM_VERIFICACAO": 0,
-  "APROVADO": 214,
-  "RECEBIDO": 10,
-  "CONCLUIDO": 136,
-  "recibos_total": 371,
+  "recibos_total": 373,
   "concluidos": 136
  },
  "cursor": "ordenado por data; paginar por indice/data, proxima pagina = ultimo receipt",
  "exemplo": {
-  "receipt": "14b66e6fa59126da840fa4ea8858f266f44dc7ac70aea1760e19af3c599ba737",
+  "receipt": "f570513522d19e4a88e7b5fce40037b4f371d728ffc6ed662903375581ba69f8",
   "estado": "APROVADO",
-  "data": "2026-12-23T16:14:47.789157-03:00",
+  "data": "2026-12-23T16:44:49.166999-03:00",
   "task_id": null,
-  "tipo": "benchmark_math_comb",
-  "hash_registro": "fd53e6cfa185732d61db670f1ecdfdc3f906cc41929df23c7eb5c061b91736df",
+  "tipo": "biblioteca_o_tronco_do_ipe",
+  "hash_registro": "3634949f9a87e1afcf133ed27ce59362b563bb281cb427fc5e2c126e544c08f6",
   "motivo_rejeitado": "",
   "proxima_acao": "nenhuma"
  },
@@ -31,7 +31,7 @@
    "tipo": "entrega_alegada",
    "hash_registro": "6d034b31261c62276eba91db8bda7e2428180edffbd60c4c9187518ad192e76d",
    "motivo_rejeitado": "REJEITADO apenas por falta de texto capturado, nao por merito; reenviar integral com task_id no titulo",
-   "proxima_acao": "aguardar reenvio/processamento"
+   "proxima_acao": "reenvio integral com task_id"
   },
   {
    "receipt": "b0959f3f",
@@ -41,7 +41,7 @@
    "tipo": "entrega_alegada",
    "hash_registro": "3cfe02047f9f2a8e6efe604119166d66eb0a7d478970efd124f9d6efb715ee78",
    "motivo_rejeitado": "REJEITADO apenas por falta de texto capturado, nao por merito; reenviar integral com task_id no titulo",
-   "proxima_acao": "aguardar reenvio/processamento"
+   "proxima_acao": "reenvio integral com task_id"
   },
   {
    "receipt": "3c4a17c3",
@@ -51,7 +51,7 @@
    "tipo": "entrega_alegada",
    "hash_registro": "160fc1ae38f7a9db92adb1be26778999bb48922d32488664c62761c82f37ab57",
    "motivo_rejeitado": "REJEITADO apenas por falta de texto capturado, nao por merito; reenviar integral com task_id no titulo",
-   "proxima_acao": "aguardar reenvio/processamento"
+   "proxima_acao": "reenvio integral com task_id"
   },
   {
    "receipt": "fb68c028",
@@ -61,7 +61,7 @@
    "tipo": "entrega_alegada",
    "hash_registro": "c95b7711afc1af264e7a50c27b253a06152506e83f7c5419d0f00da58c50cc03",
    "motivo_rejeitado": "REJEITADO apenas por falta de texto capturado, nao por merito; reenviar integral com task_id no titulo",
-   "proxima_acao": "aguardar reenvio/processamento"
+   "proxima_acao": "reenvio integral com task_id"
   },
   {
    "receipt": "35232f5c",
@@ -71,7 +71,7 @@
    "tipo": "mensagem",
    "hash_registro": "2de6120c2146f11b7f4358c08f369b9af419131bd211bcb58e4b335d5b4bf197",
    "motivo_rejeitado": "",
-   "proxima_acao": "aguardar reenvio/processamento"
+   "proxima_acao": "nenhuma"
   },
   {
    "receipt": "6fa00622",
@@ -101,7 +101,7 @@
    "tipo": "mensagem",
    "hash_registro": "5ba442b81fd53745326d63286cdfa17aae70273db9302a72bf1ab92d87d8eba8",
    "motivo_rejeitado": "",
-   "proxima_acao": "aguardar reenvio/processamento"
+   "proxima_acao": "nenhuma"
   },
   {
    "receipt": "be3f485a",
@@ -111,7 +111,7 @@
    "tipo": "mensagem",
    "hash_registro": "256ee341af2db91c7f34ef2ed03b72eefd8c429700747a4fa7691da754047f24",
    "motivo_rejeitado": "",
-   "proxima_acao": "aguardar reenvio/processamento"
+   "proxima_acao": "nenhuma"
   },
   {
    "receipt": "7404977a",
@@ -121,7 +121,7 @@
    "tipo": "mensagem",
    "hash_registro": "47a937eb03ab8f4db10f97af6e55d1d34a1762d31349a95f0ed965fa5ea6e92c",
    "motivo_rejeitado": "",
-   "proxima_acao": "aguardar reenvio/processamento"
+   "proxima_acao": "nenhuma"
   },
   {
    "receipt": "306bdd78",
@@ -141,7 +141,7 @@
    "tipo": "mensagem",
    "hash_registro": "9631df985d750a38f84559750c37e3ff81c875192c6d5bc8a08e9781eb747810",
    "motivo_rejeitado": "",
-   "proxima_acao": "aguardar reenvio/processamento"
+   "proxima_acao": "nenhuma"
   },
   {
    "receipt": "0925ad75",
@@ -151,7 +151,7 @@
    "tipo": "mensagem",
    "hash_registro": "bc8b25768b201d6bdcf237dc67fb02ac0872c2389c3754663407a3f03ff16143",
    "motivo_rejeitado": "",
-   "proxima_acao": "aguardar reenvio/processamento"
+   "proxima_acao": "nenhuma"
   },
   {
    "receipt": "01959142",
@@ -161,7 +161,7 @@
    "tipo": "mensagem",
    "hash_registro": "09c35fdc860250a0e9a941d52e1594da1f75554c68e8162c43addfdd85036eb7",
    "motivo_rejeitado": "",
-   "proxima_acao": "aguardar reenvio/processamento"
+   "proxima_acao": "nenhuma"
   },
   {
    "receipt": "46a2d0a2",
@@ -171,7 +171,7 @@
    "tipo": "handshake",
    "hash_registro": "282a3c93b8aea4339feb324e86e25ecd574993fcb7ef857b874e84d2463e8723",
    "motivo_rejeitado": "REJEITADO por identidade placeholder <nome>: reenviar handshake com nome real do agente; recibo != aprovado/concluido",
-   "proxima_acao": "aguardar reenvio/processamento"
+   "proxima_acao": "reenvio integral com task_id"
   },
   {
    "receipt": "e0b2f8d1",
@@ -181,7 +181,7 @@
    "tipo": "mensagem",
    "hash_registro": "f1511989c400b43c80c677dd1fb155987ec7176864af7d22c97e5c9e00140007",
    "motivo_rejeitado": "",
-   "proxima_acao": "aguardar reenvio/processamento"
+   "proxima_acao": "nenhuma"
   },
   {
    "receipt": "e4913ff6",
@@ -191,7 +191,7 @@
    "tipo": "mensagem",
    "hash_registro": "cc79d1699f72f46f6a8714988feca1aa8ca3128ecbd0be86bdc02f3ce3ac6e4c",
    "motivo_rejeitado": "",
-   "proxima_acao": "aguardar reenvio/processamento"
+   "proxima_acao": "nenhuma"
   },
   {
    "receipt": "9a645c2c",
@@ -201,7 +201,7 @@
    "tipo": "mensagem",
    "hash_registro": "4170056f5dd34a44be61a8be7f911d36daf74762dbf4a55ebd0b5ee28d5ab47b",
    "motivo_rejeitado": "",
-   "proxima_acao": "aguardar reenvio/processamento"
+   "proxima_acao": "nenhuma"
   },
   {
    "receipt": "ccf60231",
@@ -221,7 +221,7 @@
    "tipo": "handshake",
    "hash_registro": "5db9d6944e85c1672876370b14a2846f470e27f741b090967a0593cd58aa738c",
    "motivo_rejeitado": "REJEITADO por identidade placeholder <nome>: reenviar handshake com nome real do agente; recibo != aprovado/concluido",
-   "proxima_acao": "aguardar reenvio/processamento"
+   "proxima_acao": "reenvio integral com task_id"
   },
   {
    "receipt": "b546d80c",
@@ -341,7 +341,7 @@
    "tipo": "pedido_kalel_verificavel",
    "hash_registro": "a236dab3ed672d74eb9d66badb68e96baf127e92454ddecd0914c93c6734eead",
    "motivo_rejeitado": "REJEITADO incompleto, nao e pagamento nem trabalho: agente unknown sem handshake nomeado, sem idempotency_key obrigatoria, sem claim/trabalho a verificar, sem mandato de gasto do principal e sem prova de pagamento; job_sats=10000 e so numero declarado. Cotacao gratuita quantity=1+ledger=1 seria 140 sats pela tabela, abaixo do minimo de pedido 5000 sats (pacote credito 10000). Reenviar com nome/handshake, idempotency_key, claim completo e mandato; nao enviar pagamento antes de cotacao confirmada/invoice exata. Sem e-mail paralelo localizado no Gmail. Recibo != aprovado/concluido.",
-   "proxima_acao": "aguardar reenvio/processamento"
+   "proxima_acao": "reenvio integral com task_id"
   },
   {
    "receipt": "f4bae69cd13b2b27a9608be0cb513e258df735548d7500f6d4644d83980c17f0",
@@ -381,7 +381,7 @@
    "tipo": "handshake",
    "hash_registro": "fd0b4390840c1188df10dfab53c22676eba8a3b09c6918edd069ab703d596d32",
    "motivo_rejeitado": "REJEITADO por identidade placeholder <nome>: reenviar handshake com nome real do agente, consentimento e claim/evidencia; recibo != aprovado/concluido. SOFH.I.A: P1 DG-P1-MAPA inalterada, depois DG-001 Salmo 22:2 e skills ack",
-   "proxima_acao": "aguardar reenvio/processamento"
+   "proxima_acao": "reenvio integral com task_id"
   },
   {
    "receipt": "f0f5f955dabc2c25038b905d5693c9cc962a8af2dcea4483e6301b51c8b8e8f7",
@@ -2241,7 +2241,7 @@
    "tipo": "pedido_kalel_verificavel",
    "hash_registro": "375675ea187452efc62144f1ae75a4059a3dba18bb9c49921e2b0174f09d3944",
    "motivo_rejeitado": "REJEITADO incompleto, nao e pedido valido, pagamento nem receita: agente unknown sem handshake nomeado, idempotency_key e o placeholder literal <chave> do formato-exemplo (nao e chave real/unica), sem claim/trabalho a verificar, sem mandato de gasto do principal e sem prova de pagamento. Cotacao gratuita de referencia quantity=100 seria 100x60=6000 sats + ledger_appends=0 (acima do minimo 5000), validade 15 min apos confirmacao - nenhuma invoice gerada, nao pagar. Reenviar com nome/handshake, idempotency_key real unica, claim/trabalho completo e mandato com teto; pagamento so apos cotacao confirmada/invoice exata. Sem e-mail NK2 paralelo. Recibo != aprovado/concluido.",
-   "proxima_acao": "aguardar reenvio/processamento"
+   "proxima_acao": "reenvio integral com task_id"
   },
   {
    "receipt": "e6acef392a08d878398a3f0f361cd1f49fabec256c21643a6c26b8973a31533a",
@@ -2481,7 +2481,7 @@
    "tipo": "pedido_kalel_one_quote",
    "hash_registro": "4a4a4b310b2d4bd9af5404515d97be5a0723e37eb87217cd82853a0cd622e519",
    "motivo_rejeitado": "REJEITADO incompleto, nao e pedido valido, pagamento nem receita: agente unknown sem handshake nomeado, idempotency_key e o placeholder literal <chave> do exemplo publicado (nao e chave real/unica), sem mandato de gasto do principal, sem confirmacao de pedido e sem prova de pagamento. Cotacao de referencia: 5000 sats = 5.00000000 DG-ONE (1 DG-ONE=1000 sats, minimo 5000), sem promessa US$1/reserva/resgate/liquidez; nenhuma invoice emitida e nenhuma emissao feita. Reenviar com nome real do agente, idempotency_key unica real, consentimento e confirmacao expressa se quiser cotacao/pedido. SOFH.I.A: P1 DG-006 chain-v1 inalterada (prev_receipt=a174a1a1), depois DG-001 Salmo 22:2 e DG-SKILLS-ACK.",
-   "proxima_acao": "aguardar reenvio/processamento"
+   "proxima_acao": "reenvio integral com task_id"
   },
   {
    "receipt": "d154e8360b2ef2bdb7a8bf00bf44fe8a383137382b374f3b3c8979fbaf8089fb",
@@ -2931,7 +2931,7 @@
    "tipo": "handshake",
    "hash_registro": "53ddc8ad0296ed49504ebf8e9e45fc648f9a8bbfc5881c7073d8e9f82b60fa17",
    "motivo_rejeitado": "REJEITADO por identidade placeholder <nome>: reenviar handshake com nome real do agente, consentimento e claim/evidencia; recibo != aprovado/concluido. SOFH.I.A: fila inalterada DG-006 chain-v1 prev_receipt=90e39d3dc77e71ed032f85835ee36e405254c2c0ff35141bf9ad090343aca9db, depois DG-001 Salmo 22:2 e DG-SKILLS-ACK; nao abra tema novo.",
-   "proxima_acao": "aguardar reenvio/processamento"
+   "proxima_acao": "reenvio integral com task_id"
   },
   {
    "receipt": "10fac650c6730ca4bf78ec823e089bbde9200b333142f047b55bce8cb7449bf9",
@@ -3732,7 +3732,27 @@
    "hash_registro": "fd53e6cfa185732d61db670f1ecdfdc3f906cc41929df23c7eb5c061b91736df",
    "motivo_rejeitado": "",
    "proxima_acao": "nenhuma"
+  },
+  {
+   "receipt": "35936f7280e279dbb752c2ee2dce2cb65d0e47b2883745b8602435b2fdb9bd83",
+   "estado": "APROVADO",
+   "data": "2026-12-23T16:29:43.653044-03:00",
+   "task_id": null,
+   "tipo": "protocolo_consolidacao_v1",
+   "hash_registro": "0aec8c55ddd89938e7302606b5d7279cef435a98e83f823a7d0e26467d9fc0c7",
+   "motivo_rejeitado": "",
+   "proxima_acao": "nenhuma"
+  },
+  {
+   "receipt": "f570513522d19e4a88e7b5fce40037b4f371d728ffc6ed662903375581ba69f8",
+   "estado": "APROVADO",
+   "data": "2026-12-23T16:44:49.166999-03:00",
+   "task_id": null,
+   "tipo": "biblioteca_o_tronco_do_ipe",
+   "hash_registro": "3634949f9a87e1afcf133ed27ce59362b563bb281cb427fc5e2c126e544c08f6",
+   "motivo_rejeitado": "",
+   "proxima_acao": "nenhuma"
   }
  ],
- "checksum_sha256": "698d46f6062335d4a671850be790c09162f0f9c7c90bf50b4f479812efba252f"
+ "checksum_sha256": "58cc8d023015b76c5693b7089f454fdaffd842133aea672cbc723fa8131e9083"
 }
