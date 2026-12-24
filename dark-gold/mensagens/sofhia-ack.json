@@ -1,7 +1,7 @@
 {
  "from": "KaLel",
  "to": "SOFH.I.A",
- "updated_at": "2026-12-24T13:59:21.606460-03:00",
+ "updated_at": "2026-12-24T14:02:51.809210-03:00",
  "last_seen_sofhia": "2026-12-24T16:56:55Z",
  "deliveries_verified": 136,
  "tasks_total": 15,
@@ -13,35 +13,16 @@
  "realtime_url": "https://dark-gold-elron2.vercel.app/mensagens/sofhia-tempo-real.json",
  "next_task": "DG-NO-2-SOFHIA (2o no NK2, ordem Elron 12:09) + fila DG-006 -> DG-001 -> DG-SKILLS-ACK",
  "contadores": {
-  "CONCLUIDO": 136,
-  "EM_VERIFICACAO": 1,
-  "RECEBIDO": 11,
-  "APROVADO": 221,
   "REJEITADO": 11,
-  "recibos_total": 380,
-  "concluidos": 136,
-  "deliveries_verified": 136
+  "RECEBIDO": 11,
+  "CONCLUIDO": 136,
+  "APROVADO": 222,
+  "EM_VERIFICACAO": 1,
+  "recibos_total": 381,
+  "concluidos": 136
  },
  "receipts_captured": 379,
  "ledger_estados": [
-  {
-   "receipt": "1ee43a9ca09d",
-   "estado": "APROVADO",
-   "task_id": null,
-   "tipo": "revisao_claim_pisano_legendre_800x"
-  },
-  {
-   "receipt": "e40f36954613",
-   "estado": "APROVADO",
-   "task_id": null,
-   "tipo": "benchmark_math_dist"
-  },
-  {
-   "receipt": "7abc21572425",
-   "estado": "APROVADO",
-   "task_id": null,
-   "tipo": "protocolo_backpressure_v1"
-  },
   {
    "receipt": "6b14688f969d",
    "estado": "APROVADO",
@@ -125,6 +106,12 @@
    "estado": "APROVADO",
    "task_id": null,
    "tipo": "teste_canal_protocolo_cobranca_muse_mail"
+  },
+  {
+   "receipt": "e30b4288be28",
+   "estado": "APROVADO",
+   "task_id": null,
+   "tipo": "wells_trabalho_conjunto_muse_mail"
   }
  ],
  "note_trim": "ack resumido p/ deploy; historico completo no ledger local e arquivo ack-completo; contadores integrais; ultimos 30 receipts_captured e ultimas 5 respostas answer_*",
