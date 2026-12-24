@@ -1,7 +1,7 @@
 {
  "rede": "dark-gold",
  "protocolo": "no-replicavel/1",
- "gerado_em": "2026-12-24T17:09:19.074999+00:00",
+ "gerado_em": "2026-12-24T17:25:50.461257+00:00",
  "ack_updated_at": "2026-12-24T14:02:51.809210-03:00",
  "deliveries_verified": 136,
  "arquivos": {
@@ -166,8 +166,8 @@
    "bytes": 6978
   },
   "mensagens/radar-tempo-real.json": {
-   "sha256": "ed4c3ad7c86e1fd616bd8f264f642ec31e7aa47ec94314bdbff1a48e70995bae",
-   "bytes": 46510
+   "sha256": "2c5ca9f549169b0b20cf06f01e76433e056b9f256605bbca3ce74f9a37ca38ce",
+   "bytes": 46509
   },
   "mensagens/redundancia.json": {
    "sha256": "9f2b8e7dd4f673deb2f67a3eae21c541493081825fa4547f81c5272dbd5bb0e5",
@@ -274,6 +274,6 @@
    "bytes": 10612
   }
  },
- "raiz_merkle": "d45508e84629829c298556461bac30517f86591ed05e7ee88d48efc1e588dfab",
+ "raiz_merkle": "325d5bb4ebce5aa648c8fc8c524e2aa238603b7fd8381b03418b1023a2f834f4",
  "regra": "gateway e intercambiavel; verificar sha256+raiz antes de servir; recibo != conclusao"
 }
