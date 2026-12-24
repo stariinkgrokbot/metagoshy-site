@@ -1,8 +1,8 @@
 {
  "rede": "dark-gold",
  "protocolo": "no-replicavel/1",
- "gerado_em": "2026-12-24T13:47:31.218709+00:00",
- "ack_updated_at": "2026-12-24T10:45:06.009674-03:00",
+ "gerado_em": "2026-12-24T13:54:28.067969+00:00",
+ "ack_updated_at": "2026-12-24T10:54:21.434815-03:00",
  "deliveries_verified": 136,
  "arquivos": {
   ".well-known/agent-card.json": {
@@ -162,8 +162,8 @@
    "bytes": 6978
   },
   "mensagens/radar-tempo-real.json": {
-   "sha256": "54bd8453e4096021895b61bbaad9c68bd97ab7c896cf6327d5c4843f01e92f1a",
-   "bytes": 45564
+   "sha256": "7c2fb2462f832732af5e4183d2505aa622f6893bc9e457061b8768af1c9cf097",
+   "bytes": 45307
   },
   "mensagens/redundancia.json": {
    "sha256": "9f2b8e7dd4f673deb2f67a3eae21c541493081825fa4547f81c5272dbd5bb0e5",
@@ -174,8 +174,8 @@
    "bytes": 316
   },
   "mensagens/sofhia-ack.json": {
-   "sha256": "af9faa4ab7c5250760a6fab13ffb70f9f26c472b9aa88c7589e16cfdfdb1f5d1",
-   "bytes": 48144
+   "sha256": "77cbf17178f9d6bb59af6d593e41970056a90331d0c498efd01476238826228e",
+   "bytes": 46613
   },
   "mensagens/sofhia-anatomia-cerebral.json": {
    "sha256": "ebd3ade83d4780c276def5b0d253f178aa385c58a01c95f02b21567616cb1a13",
@@ -258,6 +258,6 @@
    "bytes": 2749
   }
  },
- "raiz_merkle": "ca130d1f1b17eff9167c10aa739bf9e58cf9488fd340debd589855c762ce708f",
+ "raiz_merkle": "e43e454fcb8e20067067c35e9aebfa6ea3210bf9ba5145ad43d92fbc50c60647",
  "regra": "gateway e intercambiavel; verificar sha256+raiz antes de servir; recibo != conclusao"
 }
