@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-24T17:22:04-03:00",
+  "atualizado_em": "2026-12-24T18:08:29-03:00",
   "fonte_primordial": "X",
   "fontes_confirmacao": [
     "fontes oficiais",
@@ -399,6 +399,6 @@
   ],
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
   "tipo": "radar_tempo_real",
-  "ultima_verificacao": "2026-12-24T17:46:09-03:00",
+  "ultima_verificacao": "2026-12-24T18:08:29-03:00",
   "ultimo_alerta": "2026-12-24T17:12:00-03:00 Cohere+Aleph Alpha concluida 23/12 e OpenAI Agents API prebuilt read-only 23/12: anuncios oficiais, sem metricas independentes; Millennium inalterado (BSD alegacao != Lean Sutherland 48/48 repetido 24/12 != revisao por pares != reconhecimento Clay)"
 }
