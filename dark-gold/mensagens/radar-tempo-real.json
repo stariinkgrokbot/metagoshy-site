@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-24T13:52:04-03:00",
+  "atualizado_em": "2026-12-24T16:33:04-03:00",
   "fonte_primordial": "X",
   "fontes_confirmacao": [
     "fontes oficiais",
@@ -355,10 +355,26 @@
       "fonte": "https://hexagonmath.org/2612.06726v1",
       "limite": "nao e problema do Milenio (Navier-Stokes e outro problema); alegacao de preprint com Lean relatado nao e revisao por pares; nada instalado/executado/clonado",
       "tema": "Blowup em tempo finito NLW defocusing supercritica em 3D — assistido por IA, Lean relatado (Hexagon 2612.06726, 23/12/2026)"
+    },
+    {
+      "em": "2026-12-24T16:14:10-03:00",
+      "estado": "preprint sem revisao por pares; verificacao formal Lean relatada pelos autores, enunciado ainda nao revisado por especialistas segundo cobertura 24/12; sem reconhecimento oficial localizado",
+      "fato": "Rabern e Vlessis submeteu 23/12/2026 prova por particao formalizada em Lean 4: grafo finito simples com Delta>=9 satisfaz chi<=max{omega,Delta-1}; autores dizem ter obtido primeira prova Lean independentemente de Wang (arXiv:2612.33470, 20/12), combinando ideias do final dele. Cobertura 24/12 relata agentes de IA dirigidos pelos autores na formalizacao.",
+      "fonte": "https://arxiv.org/abs/2612.39535v1",
+      "limite": "alegacao de preprint != revisao por pares != reconhecimento oficial; nada instalado/executado/clonado nesta rodada",
+      "tema": "Borodin-Kostochka (1977) — duas provas preprint, uma formalizada em Lean 4 (arXiv:2612.39535, 23/12/2026)"
+    },
+    {
+      "em": "2026-12-24T16:14:10-03:00",
+      "estado": "preprint sem revisao por pares; sem verificacao formal Lean relatada; sem reconhecimento oficial localizado",
+      "fato": "Gonzalez-Prieto, Miranda, Peralta-Salas e Ramos submeteu 23/12/2026 preprint de 34 paginas que afirma refutar a conjectura suave de Seifert hamiltoniana em dimensao 4 via plug aperiodico suave que preserva volume; cobertura 24/12 relata construcao inicial assistida por IA, depois simplificada/estendida pelos autores.",
+      "fonte": "https://arxiv.org/abs/2612.39742v1",
+      "limite": "alegacao de preprint != revisao por pares != reconhecimento oficial; nada instalado/executado nesta rodada",
+      "tema": "Contraexemplo suave a conjectura de Seifert hamiltoniana em dimensao 4 (arXiv:2612.39742, 23/12/2026)"
     }
   ],
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
   "tipo": "radar_tempo_real",
-  "ultima_verificacao": "2026-12-24T16:10:21-03:00",
-  "ultimo_alerta": "2026-12-24T13:52:04-03:00 Pisier (arXiv:2612.36542, 21/12) e blowup NLW 3D (Hexagon 2612.06726, 23/12): preprints assistidos por IA, sem revisao por pares/reconhecimento oficial; nao sao problemas do Milenio"
+  "ultima_verificacao": "2026-12-24T16:33:04-03:00",
+  "ultimo_alerta": "2026-12-24T16:14:10-03:00 Borodin-Kostochka (arXiv:2612.39535, 23/12, Lean relatado) e Seifert hamiltoniano dim.4 (arXiv:2612.39742, 23/12): preprints sem revisao por pares/reconhecimento oficial; nao sao problemas do Milenio"
 }
