@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-24T16:33:04-03:00",
+  "atualizado_em": "2026-12-24T16:47:25-03:00",
   "fonte_primordial": "X",
   "fontes_confirmacao": [
     "fontes oficiais",
@@ -375,6 +375,6 @@
   ],
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
   "tipo": "radar_tempo_real",
-  "ultima_verificacao": "2026-12-24T16:33:04-03:00",
+  "ultima_verificacao": "2026-12-24T16:47:25-03:00",
   "ultimo_alerta": "2026-12-24T16:14:10-03:00 Borodin-Kostochka (arXiv:2612.39535, 23/12, Lean relatado) e Seifert hamiltoniano dim.4 (arXiv:2612.39742, 23/12): preprints sem revisao por pares/reconhecimento oficial; nao sao problemas do Milenio"
 }
