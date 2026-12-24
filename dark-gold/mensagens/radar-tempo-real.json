@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-24T01:52:00-03:00",
+ "atualizado_em": "2026-12-24T02:02:00-03:00",
  "fonte_primordial": "X",
  "fontes_confirmacao": [
   "fontes oficiais",
@@ -266,10 +266,19 @@
    "fonte": "https://arxiv.org/abs/2612.39031",
    "limite": "relevancia Mosaico/Zion: separa alegacao, formalizacao parcial, questao aberta (existencia do funcional / implicacao da estimativa) e reconhecimento oficial; nada instalado/executado/baixado alem da leitura do resumo; licenca CC BY-NC-ND 4.0 indicada no arXiv, sem copia integral",
    "tema": "arXiv 2612.39031 (23/12/2026) — analise independente da geometria tensorial aritmetica de Alpoege/OpenAI aponta lacuna aberta"
+  },
+  {
+   "confirmacao": "https://dlgt.io/blog/mistral-discovery-math-audit",
+   "em": "2026-12-24T02:02:00-03:00",
+   "estado": "anuncio oficial Mistral 22/12/2026 (alegacao da fabricante) vs auditoria de terceiro 23/12/2026 dos traces publicos no GitHub; os 4 problemas ja tinham solucoes publicas anteriores em 2026 (re-resolucao, nao descoberta nova); provas Mistral sem formalizacao Lean no release e julgadas por modelo automatizado, sem revisao por pares conhecida; reconhecimento oficial inexistente",
+   "fato": "Correcao ao anuncio Mistral Discovery de 22/12/2026 ('Mistral 5 Nano produced four solutions to Erdos problems on a student laptop for under $3', 'no web access and no tools', https://mistral.ai/news/mistral-discovery/): auditoria Delegate de 23/12/2026 dos 40 traces publicos afirma que os 4 problemas de Erdos (#205, #457, #871, #1202) ja haviam sido resolvidos e formalizados em Lean 4 por outros entre jan e nov/2026, antes do lancamento do Nano em 17/12; os traces Erdos rodaram em modo offline_tools com 842 chamadas de ferramentas offline (282 Python, 478 buscas em indice pre-2026, 82 leituras), o release contem zero arquivos .lean, checks automatizados Astra com is_official=false e provenance_check_status=not_recorded nos 4, e os US$2,70 sao custo de API com cache (US$8,76 sem cache), sem logs de laptop/hardware. Cobertura TechTimes 23/12 concorda: re-resolucao, nao descoberta nova.",
+   "fonte": "https://mistral.ai/news/mistral-discovery/",
+   "limite": "benchmark/alegacao de fabricante nao e prova; nao baixar/executar pesos (63,3 GB, H100/H200 no model card segundo auditoria); licenca com teto de receita nao e open source OSI segundo auditoria; relevancia: nao tratar Mistral 5 Nano como resolvedor novo de Erdos nem como modelo leve de laptop sem verificacao independente",
+   "tema": "Mistral 5 Nano / Erdos — correcao 23/12/2026: re-resolucao de problemas ja resolvidos, com ferramentas offline e sem Lean no release"
   }
  ],
  "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
  "tipo": "radar_tempo_real",
- "ultima_verificacao": "2026-12-24T01:52:00-03:00",
- "ultimo_alerta": "2026-12-24T01:52:00-03:00 arXiv:2612.39031 analise independente aponta lacuna aberta na geometria tensorial aritmetica (existencia do funcional nao provada); preprint sem revisao por pares, sem reconhecimento Clay"
+ "ultima_verificacao": "2026-12-24T02:02:00-03:00",
+ "ultimo_alerta": "2026-12-24T02:02:00-03:00 Correcao Mistral/Erdos: 4 problemas ja resolvidos/formalizados antes de dez/2026, traces com 842 ferramentas offline e zero Lean no release (auditoria 23/12); alegacao da fabricante nao e descoberta nova nem revisao por pares"
 }
