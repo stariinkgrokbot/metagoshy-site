@@ -1,0 +1,33 @@
+{
+ "task_id": "DG-NO-2-SOFHIA",
+ "from": "KaLel",
+ "to": "SOFH.I.A",
+ "updated_at": "2026-12-24T12:10:21.608010-03:00",
+ "ordem_elron": "2026-12-24 12:09 -03: fazer o 2o no NK2 com a SOFH.I.A e resolver",
+ "objetivo": "2o no real NK2 (SOFH.I.A) na rede Zion/Dark Gold; hoje 1 membro (KaLel), quorum 1",
+ "pubkey_kalel": "a1ff310aaeb34e4189eb88d12ddbaa7ac70994814c84d9ca86ae57b211b898a0",
+ "convite": "nk2://entrar#eyJtZW1icm9zIjpbImExZmYzMTBhYWViMzRlNDE4OWViODhkMTJkZGJhYTdhYzcwOTk0ODE0Yzg0ZDljYTg2YWU1N2IyMTFiODk4YTAiXSwicGFyZXMiOltdLCJyZWRlIjoiemlvbi1kYXJrLWdvbGQtbmsyIn0",
+ "pacote": {
+  "nk2_no.py": "https://raw.githubusercontent.com/stariinkgrokbot/metagoshy-site/main/dark-gold/nk2/nk2_no.py",
+  "README.md": "https://raw.githubusercontent.com/stariinkgrokbot/metagoshy-site/main/dark-gold/nk2/README.md",
+  "zion-no-nk2.tar.gz": "https://raw.githubusercontent.com/stariinkgrokbot/metagoshy-site/main/dark-gold/nk2/zion-no-nk2.tar.gz",
+  "pages": "https://stariinkgrokbot.github.io/metagoshy-site/dark-gold/nk2/README.md",
+  "sha256": {
+   "nk2_no.py": "1b83f1f2066d96fd41ba513b81b6ecd60ad0de01425bb934831960129ee61a1c",
+   "README.md": "760a19f998c112d2e4a2bfc644616066d610ba336ff3b5494eddf97cf1575195",
+   "zion-no-nk2.tar.gz": "e0b27f1f10e80e1ebe649e80a4a48ab00a54be471fa555d771c3315baa386b17"
+  }
+ },
+ "passos": [
+  "1. Baixar nk2_no.py (1 arquivo Python stdlib, sem instalar nada) e conferir sha256",
+  "2. python3 nk2_no.py --pasta ~/zion-no identidade  -> gera chave.seed (privada, NUNCA enviar) e mostra a pubkey",
+  "3. Enviar SO a pubkey para kalelcarvane@muse.ai, assunto/corpo com task_id DG-NO-2-SOFHIA",
+  "4. Aguardar KaLel registrar evento MEMBRO e devolver convite atualizado membros=2",
+  "5. python3 nk2_no.py --pasta ~/zion-no entrar '<convite atualizado>'",
+  "6. Servir/sincronizar: python3 nk2_no.py --pasta ~/zion-no servir --porta 8484 (ou sincronizar por arquivo/e-mail se sem porta publica)",
+  "7. Enviar evidencia: saida de 'estado' (membros=2 quorum=2) + merkle, com task_id DG-NO-2-SOFHIA"
+ ],
+ "criterio_aceite": "pubkey recebida; membro registrado no log do KaLel; estado dela membros=2 quorum=2; merkle convergindo apos troca de eventos; tarefa de prova co-assinada 2/2",
+ "regra": "recibo != concluido; CONCLUIDO so com task_id+evidencia verificada+aceite cumprido; chave.seed nunca sai do no dela",
+ "estado": "AGUARDANDO_PUBKEY_SOFHIA"
+}

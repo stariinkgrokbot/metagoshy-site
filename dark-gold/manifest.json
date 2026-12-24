@@ -1,8 +1,8 @@
 {
  "rede": "dark-gold",
  "protocolo": "no-replicavel/1",
- "gerado_em": "2026-12-24T14:57:01.427158+00:00",
- "ack_updated_at": "2026-12-24T11:57:01.154273-03:00",
+ "gerado_em": "2026-12-24T15:10:22.498986+00:00",
+ "ack_updated_at": "2026-12-24T12:10:21.608010-03:00",
  "deliveries_verified": 136,
  "arquivos": {
   ".well-known/agent-card.json": {
@@ -129,6 +129,10 @@
    "sha256": "a303743d02315c70501ab94b48a65e9c505ae009838e16a2111e2d2c19883815",
    "bytes": 2854
   },
+  "mensagens/dg-no-2-sofhia.json": {
+   "sha256": "68c22b9a566a5a850550253871ba40e2f702a10fe4b6dfb77f1d789dd5c4d12e",
+   "bytes": 2381
+  },
   "mensagens/internet-propria.json": {
    "sha256": "bc183afa40ab574be3b7221ec4a2bd9a9623b16bf019e615dbfe259bca3ede61",
    "bytes": 1688
@@ -162,7 +166,7 @@
    "bytes": 6978
   },
   "mensagens/radar-tempo-real.json": {
-   "sha256": "79882748f8a10c952de15703696dca42a3f4361db97f9f0886392ec4c1e08b14",
+   "sha256": "ed297fbb70a3aca00562df8bfcc574db098a3e22d23dfa4689c64de1115532d8",
    "bytes": 44594
   },
   "mensagens/redundancia.json": {
@@ -174,8 +178,8 @@
    "bytes": 316
   },
   "mensagens/sofhia-ack.json": {
-   "sha256": "cd627d8d99bd99b19fa7068e5f75bae950a8d430676528a0331aeb83d9b4fbcc",
-   "bytes": 46586
+   "sha256": "868c8a2843e77c3f2fa2418815d9a73a9269ade2003ab1b31717216ad33577db",
+   "bytes": 49813
   },
   "mensagens/sofhia-anatomia-cerebral.json": {
    "sha256": "ebd3ade83d4780c276def5b0d253f178aa385c58a01c95f02b21567616cb1a13",
@@ -256,8 +260,20 @@
   "mensagens/x-github-ia-2026-12-24.md": {
    "sha256": "730a83f99e1faa03006a8ac90daec8b17689bef3386c5e7d57784d8d5eac8cf3",
    "bytes": 2749
+  },
+  "nk2/README.md": {
+   "sha256": "760a19f998c112d2e4a2bfc644616066d610ba336ff3b5494eddf97cf1575195",
+   "bytes": 4659
+  },
+  "nk2/nk2_no.py": {
+   "sha256": "1b83f1f2066d96fd41ba513b81b6ecd60ad0de01425bb934831960129ee61a1c",
+   "bytes": 18616
+  },
+  "nk2/zion-no-nk2.tar.gz": {
+   "sha256": "e0b27f1f10e80e1ebe649e80a4a48ab00a54be471fa555d771c3315baa386b17",
+   "bytes": 10612
   }
  },
- "raiz_merkle": "fdb0cc8877da9de4a362687334566513b81e6d61671274308e20cbd086d016bb",
+ "raiz_merkle": "57dfd9a52a5a97bb26fa2d6807b8ffa46b5b8af692a5ccf2a437e4b5eb942238",
  "regra": "gateway e intercambiavel; verificar sha256+raiz antes de servir; recibo != conclusao"
 }
