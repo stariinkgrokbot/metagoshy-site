@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-24T12:23:09-03:00",
+  "atualizado_em": "2026-12-24T12:35:03-03:00",
   "fonte_primordial": "X",
   "fontes_confirmacao": [
     "fontes oficiais",
@@ -343,6 +343,6 @@
   ],
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
   "tipo": "radar_tempo_real",
-  "ultima_verificacao": "2026-12-24T12:23:09-03:00",
+  "ultima_verificacao": "2026-12-24T12:35:03-03:00",
   "ultimo_alerta": "2026-12-24T09:43:14-03:00 Thompson F nao automatico (arXiv:2612.37669, 22/12): preprint assistido por IA, Lean relatado pelos autores, sem revisao por pares/reconhecimento oficial; amenabilidade segue aberta"
 }
