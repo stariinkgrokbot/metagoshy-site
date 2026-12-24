@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-24T13:33:03-03:00",
+  "atualizado_em": "2026-12-24T13:52:04-03:00",
   "fonte_primordial": "X",
   "fontes_confirmacao": [
     "fontes oficiais",
@@ -339,10 +339,26 @@
       "fonte": "https://arxiv.org/abs/2612.37669v1",
       "limite": "nao e problema do Milenio; alegacao de preprint com Lean relatado nao e revisao por pares nem aceitacao da comunidade; nada instalado/executado",
       "tema": "Grupo de Thompson F nao e automatico — prova assistida por IA verificada em Lean (arXiv:2612.37669, 22/12/2026)"
+    },
+    {
+      "em": "2026-12-24T13:52:04-03:00",
+      "estado": "preprint arXiv sem revisao por pares publicada localizada; sem verificacao formal Lean mencionada; sem reconhecimento oficial; modelo de IA nao nomeado",
+      "fato": "arXiv:2612.36542v1 submetido 21/12/2026 16:05 UTC (Altschuler, Tikhomirov; 8 paginas): nota alega provar a dicotomia de Pisier (1981) — todo politopo origin-simetrico d-dimensional com e^{o(d)} facetas tem secao central de dimensao tendendo a infinito arbitrariamente proxima de um cubo; resumo declara: prova desenvolvida por IA, autores contribuiram apenas exposicao",
+      "fonte": "https://arxiv.org/abs/2612.36542v1",
+      "limite": "nao e problema do Milenio; alegacao de preprint nao e revisao por pares nem aceitacao da comunidade; nada instalado/executado",
+      "tema": "Dicotomia de Pisier (1981) — prova desenvolvida por IA segundo autores (arXiv:2612.36542, 21/12/2026)"
+    },
+    {
+      "em": "2026-12-24T13:52:04-03:00",
+      "estado": "preprint Hexagon sem revisao por pares publicada localizada; formalizacao Lean do teorema principal relatada pelos autores (nao reexecutada aqui); sem reconhecimento oficial",
+      "fato": "Hexagon 2612.06726v1 (Choi, Lindblad; divulgado 23/12/2026): para todo p impar suficientemente grande, dados iniciais suaves de suporte compacto cuja solucao de u_tt-Delta u+u^p=0 em R3 explode em tempo finito; procedencia declara uso de ChatGPT e Claude no argumento/manuscrito e agentes LLM na formalizacao Lean, concluida 22/12 segundo autores",
+      "fonte": "https://hexagonmath.org/2612.06726v1",
+      "limite": "nao e problema do Milenio (Navier-Stokes e outro problema); alegacao de preprint com Lean relatado nao e revisao por pares; nada instalado/executado/clonado",
+      "tema": "Blowup em tempo finito NLW defocusing supercritica em 3D — assistido por IA, Lean relatado (Hexagon 2612.06726, 23/12/2026)"
     }
   ],
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
   "tipo": "radar_tempo_real",
-  "ultima_verificacao": "2026-12-24T13:42:04-03:00",
-  "ultimo_alerta": "2026-12-24T09:43:14-03:00 Thompson F nao automatico (arXiv:2612.37669, 22/12): preprint assistido por IA, Lean relatado pelos autores, sem revisao por pares/reconhecimento oficial; amenabilidade segue aberta"
+  "ultima_verificacao": "2026-12-24T13:59:00-03:00",
+  "ultimo_alerta": "2026-12-24T13:52:04-03:00 Pisier (arXiv:2612.36542, 21/12) e blowup NLW 3D (Hexagon 2612.06726, 23/12): preprints assistidos por IA, sem revisao por pares/reconhecimento oficial; nao sao problemas do Milenio"
 }
