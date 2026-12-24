@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-24T10:52:47-03:00",
+  "atualizado_em": "2026-12-24T11:01:37-03:00",
   "fonte_primordial": "X",
   "fontes_confirmacao": [
     "fontes oficiais",
@@ -343,10 +343,6 @@
   ],
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
   "tipo": "radar_tempo_real",
-  "ultima_verificacao": {
-    "em": "2026-12-24T10:52:47-03:00",
-    "observacao": "X primordial publico site:x.com sem resultados; X privado @PadraoBitcoin bloqueado 403 Access denied, sem contorno, ausencia de links novos desde 2026-12-24 02:12 -03 NAO comprovada; Clay 23/12 sem atualizacao 24/12 localizada; alegacao != verificacao formal Lean relatada != revisao por pares (nao localizada) != reconhecimento oficial Clay (inexistente; so Poincare oficial)",
-    "resultado": "cron radar-x-noticias-15min: radar.py 98 itens (Bing News 53, Hacker News 27, GitHub openai/math 10, arXiv 8), sem erros; mais recentes MSN 24/12 04:30Z recap Riemann/Alpoge e arXiv 23/12, ja registrados; busca noticias 24/12 so recaps BSD 19/12; nenhuma novidade relevante nova"
-  },
+  "ultima_verificacao": "2026-12-24T11:01:37-03:00",
   "ultimo_alerta": "2026-12-24T09:43:14-03:00 Thompson F nao automatico (arXiv:2612.37669, 22/12): preprint assistido por IA, Lean relatado pelos autores, sem revisao por pares/reconhecimento oficial; amenabilidade segue aberta"
 }
