@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-24T09:58:33-03:00",
+  "atualizado_em": "2026-12-24T10:46:31-03:00",
   "fonte_primordial": "X",
   "fontes_confirmacao": [
     "fontes oficiais",
@@ -343,6 +343,10 @@
   ],
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
   "tipo": "radar_tempo_real",
-  "ultima_verificacao": "2026-12-24T10:39:03-03:00",
+  "ultima_verificacao": {
+    "em": "2026-12-24T10:46:31-03:00",
+    "resultado": "evento hook count=100, 12 itens Bing News (2026-12-19 a 2026-12-22) deduplicado: alegacao OpenAI Birch e Swinnerton-Dyer forma de posto 19/12/2026 e sindicacao 19-22/12 (New Scientist, MSN, KuCoin, Phys.org, The Next Web, The Verge, Yahoo, Martin Cid; checagem MIT Lean relatada, revisao completa pendente); nenhum item 23-24/12; nenhuma novidade nova alem do ja registrado/transmitido e do comunicado Clay 23/12/2026 ja no espelho",
+    "observacao": "X primordial: busca publica site:x.com OpenAI Birch Swinnerton-Dyer proof December 2026 sem resultados nesta rodada; fonte oficial Clay 23/12/2026 https://www.claymath.org/news/millennium-prize-problems-update-2/ sem atualizacao 24/12 localizada; alegacao != verificacao formal Lean relatada (MIT/Sutherland) != revisao por pares (nao localizada) != reconhecimento oficial Clay (inexistente, CMI monitora, sem premio; coeficiente lider segue aberto em geral; so Poincare oficial)"
+  },
   "ultimo_alerta": "2026-12-24T09:43:14-03:00 Thompson F nao automatico (arXiv:2612.37669, 22/12): preprint assistido por IA, Lean relatado pelos autores, sem revisao por pares/reconhecimento oficial; amenabilidade segue aberta"
 }
