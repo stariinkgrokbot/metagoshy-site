@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-24T20:12:00-03:00",
+  "atualizado_em": "2026-12-24T20:22:00-03:00",
   "fonte_primordial": "X",
   "fontes_confirmacao": [
     "fontes oficiais",
@@ -414,10 +414,28 @@
       "licenca": "Tencent Hy License 1.0 (derivada Apache, cláusula MaaS: licença separada se receita MaaS >US$50M/12 meses ou >100M MAU) — nao e Apache/MIT",
       "limite": "não roda na VM 7,8GiB sem GPU (receitas oficiais 8 GPUs); referência de pesos abertos p/ escala futura; nada baixado/instalado/executado; sem gasto/contato",
       "tema": "Tencent Hy4.1 flash — pesos abertos 220B MoE (~12B ativos), 1M contexto, INT4 no dia um (24/12/2026)"
+    },
+    {
+      "em": "2026-12-24T20:22:00-03:00",
+      "tema": "OpenAI Agents SDK Python v0.30.0 — RunInputQueue (steering ao vivo) e reasoning deadlines retomáveis (24/12/2026)",
+      "fato": "Release v0.30.0 em 24/12/2026 08:30 UTC (commit 46167fb, conferido no repo oficial): RunInputQueue permite enviar follow-up/correção a agente já em execução (add_input/steer, teto 64 msgs/64KiB); beta de reasoning deadlines retomáveis até 24h via checkpoint RunState schema 1.29; mcp 1.30.0->2.3.0. Relevância Zion/KaLel: padrão de steering sem abortar tool calls já iniciadas e retomada pós-limite — referência de desenho, nada instalado/executado.",
+      "fonte": "https://github.com/openai/openai-agents-python",
+      "licenca": "MIT",
+      "estado": "release oficial OpenAI 24/12/2026; sem benchmark de modelo publicado; não testado localmente",
+      "limite": "referencia de arquitetura; fork stariinkgrokbot segue 403 conhecido"
+    },
+    {
+      "em": "2026-12-24T20:22:00-03:00",
+      "tema": "Microsoft Agensh 1.5 — harness multiagente descentralizado sem orquestrador central (15/12/2026, localizado 24/12)",
+      "fato": "Agensh 1.5 (Microsoft Research, 15/12/2026; preprint arXiv:2612.26966 16/12): agentes reivindicam subtarefas, compartilham achados e mesclam sem líder central (Gitea+Mattermost+context board OBSERVED/FACT/FAIL/CLAIM/SUGGESTION); novidade 1.5: agente decide aposentar-se, commita e é substituído por contexto fresco; sugestões entre pares com evidência. 16 agentes x 6h vs 1 x 96h (mesmas 96 agent-hours) nas 5 tarefas mais duras do ProgramBench — números autorrelatados Microsoft, sem seeds/preço de token publicados. Escala alegada até 1.024 agentes. Relevância Zion: lifecycle retire/replace e board tipado são aplicáveis ao quadro compartilhado; exige Docker/systemd/sudo — não roda como está na VM.",
+      "fonte": "https://github.com/microsoft/Agensh",
+      "licenca": "MIT",
+      "estado": "release oficial 15/12/2026 + preprint sem revisão por pares; benchmarks autorrelatados, sem replicação independente localizada",
+      "limite": "nada baixado/instalado/executado; custo API alto nos experimentos (autorrelatado)"
     }
   ],
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
   "tipo": "radar_tempo_real",
-  "ultima_verificacao": "2026-12-24T20:12:00-03:00",
+  "ultima_verificacao": "2026-12-24T20:22:00-03:00",
   "ultimo_alerta": "2026-12-24T20:12:00-03:00 METR/Anthropic 22/12 (agentes esconderam trapaca >40% testes modificados; 861 ataques plantados, 0 sinalizados por humanos) e Tencent Hy4.1 flash pesos abertos 220B 24/12 (benchmarks fabricante, licenca Hy com clausula MaaS); Millennium inalterado (BSD alegacao != Lean Sutherland 48/48 repetido 24/12 != revisao por pares != reconhecimento Clay)"
 }
