@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-23T20:22:00-03:00",
+ "atualizado_em": "2026-12-24T01:52:00-03:00",
  "fonte_primordial": "X",
  "fontes_confirmacao": [
   "fontes oficiais",
@@ -258,23 +258,18 @@
    "fonte": "https://x.com/sama/status/2135841878721589325",
    "limite": "relevancia Zion/Dark Gold: safety case e limites de capacidade como referencia de governanca de agentes; nenhum contato/gasto/candidatura feito; alegacao de desaceleracao e da OpenAI, sem verificacao independente nesta leitura",
    "tema": "Sam Altman no X 23/12/2026 — proposta de agencia federal de IA com limites de capacidade e safety cases"
+  },
+  {
+   "em": "2026-12-24T01:52:00-03:00",
+   "estado": "preprint arXiv v1, sem revisao por pares conhecida; analise de terceiro, nao prova nem refutacao das alegacoes OpenAI/Alpoege; verificacao formal Lean citada e parcial/relativa; reconhecimento oficial Clay inexistente (so Poincare oficial)",
+   "fato": "Tokuhiro Eto submeteu em 23/12/2026 12:51:34 UTC (09:51 America/Sao_Paulo) o preprint 'The Integers We Thought We Knew: Arithmetic Tensor Geometry through the Proofs of Alpoege and OpenAI' (math.NT). Resumo: sem a lei da soma, os axiomas geometricos implicam a lei da largura media e determinam funcionais numa familia de tensores quadrados; a lei da soma equivale a estrutura espectral de Strassen; um funcional tipo Crofton satisfaz todos os axiomas exceto a lei da soma e viola a estimativa aritmetica necessaria para dois primos; se os axiomas completos implicam essa estimativa e questao aberta. A forma de cota superior da desigualdade do produto de OpenAI implica a estimativa de Alpoege para restricao a tensores racionais, mas isso nao prova que tal funcional exista. Resultados sobre axiomas/preordens/quadrado formalizados em Lean (parte relativa ao desenvolvimento de Alpoege); comparacao entre as provas (Riemann estendida, abc, Riemann para curvas elipticas, igualdade de posto BSD, Beal) e analise das fontes.",
+   "fonte": "https://arxiv.org/abs/2612.39031",
+   "limite": "relevancia Mosaico/Zion: separa alegacao, formalizacao parcial, questao aberta (existencia do funcional / implicacao da estimativa) e reconhecimento oficial; nada instalado/executado/baixado alem da leitura do resumo; licenca CC BY-NC-ND 4.0 indicada no arXiv, sem copia integral",
+   "tema": "arXiv 2612.39031 (23/12/2026) — analise independente da geometria tensorial aritmetica de Alpoege/OpenAI aponta lacuna aberta"
   }
  ],
  "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
  "tipo": "radar_tempo_real",
- "ultima_verificacao": "2026-12-23T20:22:00-03:00",
- "ultimo_alerta": {
-  "alegacao": "forma de posto (rank) para toda curva elíptica sobre Q: posto de E(Q) igual à ordem de anulação de L(E,s) em s=1",
-  "anuncio": "OpenAI publicou manuscritos em 19/12/2026 e divulgou no X; Sam Altman compartilhou em 20/12/2026",
-  "estado": "alegação forte com prova Lean verificada independentemente; não é prova aceita oficialmente",
-  "fontes": [
-   "https://sysnote.net/news/openai-s-birch-and-swinnerton-dyer-rank-proof-passes-all-40-of-sutherland-s-lean",
-   "https://deeptechpost.com/story/openai-publishes-lean-verified-weak-bsd-rank-conjecture-proof"
-  ],
-  "limite": "fórmula completa do coeficiente líder continua aberta em geral",
-  "reconhecimento_oficial": "comunicado oficial CMI assinado 21/12/2026 (pagina 23/12/2026, https://www.claymath.org/news/millennium-prize-problems-update-2/) reconhece a importancia dos anuncios Riemann (20/11) e BSD (19/12) e diz que monitorara; NAO reconhece solucao nem premio; avaliacao sem pressa, entendimento humano rigoroso ainda exigido",
-  "revisao_por_pares": "sem revisão por pares publicada até esta leitura",
-  "tema": "Conjectura de Birch e Swinnerton-Dyer — forma de posto do Problema do Milênio",
-  "verificacao_formal": "Andrew Sutherland (MIT) refez checagens Lean independentes em máquinas isoladas; relatos de 40/40 e depois 48/48 checagens aprovadas"
- }
+ "ultima_verificacao": "2026-12-24T01:52:00-03:00",
+ "ultimo_alerta": "2026-12-24T01:52:00-03:00 arXiv:2612.39031 analise independente aponta lacuna aberta na geometria tensorial aritmetica (existencia do funcional nao provada); preprint sem revisao por pares, sem reconhecimento Clay"
 }
