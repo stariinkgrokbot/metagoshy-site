@@ -335,6 +335,6 @@
   ],
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
   "tipo": "radar_tempo_real",
-  "ultima_verificacao": "2026-12-24T07:39:24-03:00",
+  "ultima_verificacao": "2026-12-24T08:01:03-03:00",
   "ultimo_alerta": "2026-12-24T02:02:00-03:00 Correcao Mistral/Erdos: 4 problemas ja resolvidos/formalizados antes de dez/2026, traces com 842 ferramentas offline e zero Lean no release (auditoria 23/12); alegacao da fabricante nao e descoberta nova nem revisao por pares"
 }
