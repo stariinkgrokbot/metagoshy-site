@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-24T16:58:35-03:00",
+  "atualizado_em": "2026-12-24T17:22:04-03:00",
   "fonte_primordial": "X",
   "fontes_confirmacao": [
     "fontes oficiais",
@@ -371,10 +371,34 @@
       "fonte": "https://arxiv.org/abs/2612.39742v1",
       "limite": "alegacao de preprint != revisao por pares != reconhecimento oficial; nada instalado/executado nesta rodada",
       "tema": "Contraexemplo suave a conjectura de Seifert hamiltoniana em dimensao 4 (arXiv:2612.39742, 23/12/2026)"
+    },
+    {
+      "em": "2026-12-24T17:02:00-03:00",
+      "estado": "verificacao formal Lean independente repetida e aprovada; revisao humana por pares do manuscrito de 896 paginas nao localizada; reconhecimento oficial Clay de solucao ausente (comunicado CMI 21/12, pagina 23/12, sem reconhecer solucao; so Poincare e oficial)",
+      "fato": "Andrew Sutherland (MIT) atualizou em 24/12/2026 04:33 UTC (01:33 America/Sao_Paulo) sua pagina de verificacao: os 48 checks Lean dos seis desafios (BSD fraco/posto, Sha finito curvas e variedades abelianas, BSD completo em corpos de funcoes, Tate divisores, RH eliptica extraida) foram repetidos em 24/12 sob protocolo mais rigoroso — maquinas de checagem novas criadas so apos deletar todas as de build, em zonas AWS diferentes — e todos os 48 passaram de novo, mesmos exports de solucao e desafios byte a byte; resultados de 20/12 inalterados",
+      "fonte": "https://math.mit.edu/~drew/openai-bsd/",
+      "limite": "fortalece a verificacao formal do enunciado Lean (forma de posto; coeficiente lider em geral indeterminado); nao prova que o enunciado formal captura tudo que matematicos entendem, nao substitui leitura/revisao humana do manuscrito nem reconhecimento Clay (publicacao qualificada + 2 anos + aceitacao geral)",
+      "tema": "BSD OpenAI — Sutherland/MIT repete 48/48 checks Lean em 24/12 sob protocolo mais rigoroso"
+    },
+    {
+      "em": "2026-12-24T17:12:00-03:00",
+      "estado": "anuncio oficial das empresas 23/12/2026, corroborado por cobertura Canadian Press/Dealroom 23/12; integracao de modelos/produtos ainda nao demonstrada",
+      "fato": "Cohere anunciou em 23/12/2026 que a combinacao de negocios com a Aleph Alpha foi oficialmente concluida apos aprovacoes regulatorias; empresa unica sob a marca Cohere, ancorada em Canada e Alemanha, foco governos/industrias reguladas, deploy cloud/VPC/on-premises/air-gapped. Ilhan Scheer vira COO e Samuel Weinbach Chief Research Officer; termos financeiros nao divulgados. Plano anunciado em abril e acordo definitivo em setembro/2026.",
+      "fonte": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+      "limite": "referencia de estrategia IA soberana/deploy air-gapped para Zion/Dark Gold; nenhum contato/gasto/cadastro feito",
+      "tema": "Cohere + Aleph Alpha — combinacao concluida 23/12/2026 (IA soberana transatlantica)"
+    },
+    {
+      "em": "2026-12-24T17:12:00-03:00",
+      "estado": "documentacao oficial OpenAI lida via busca 24/12; nenhuma metrica de acuracia/falso positivo publicada; qualidade nao verificada independentemente",
+      "fato": "OpenAI adicionou em 23/12/2026 a Agents API beta tres templates dos agentes internos de engenharia: openai-code-review-v1 (compara head vs merge-base, rastreia regressoes, achados ranqueados com citacao), openai-ci-v1 (diagnostico de falhas GitHub Actions) e openai-security-v1 (regressoes de seguranca). Todos somente leitura no GitHub (token fine-grained em vault, escopos minimos Contents/Pull requests/Actions), sem sandbox por padrao, nao aprovam/mergeiam/corrigem; code review para se base/head/arquivos mudarem durante a revisao.",
+      "fonte": "https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/code-review",
+      "limite": "padrao aplicavel a Zion: revisor read-only com commits fixados e decisao humana; nada instalado/executado, nenhuma chave/token usado, sem gasto",
+      "tema": "OpenAI Agents API — tres agentes prebuilt read-only (code review, CI, seguranca) 23/12/2026"
     }
   ],
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
   "tipo": "radar_tempo_real",
-  "ultima_verificacao": "2026-12-24T16:58:35-03:00",
-  "ultimo_alerta": "2026-12-24T16:14:10-03:00 Borodin-Kostochka (arXiv:2612.39535, 23/12, Lean relatado) e Seifert hamiltoniano dim.4 (arXiv:2612.39742, 23/12): preprints sem revisao por pares/reconhecimento oficial; nao sao problemas do Milenio"
+  "ultima_verificacao": "2026-12-24T17:22:04-03:00",
+  "ultimo_alerta": "2026-12-24T17:12:00-03:00 Cohere+Aleph Alpha concluida 23/12 e OpenAI Agents API prebuilt read-only 23/12: anuncios oficiais, sem metricas independentes; Millennium inalterado (BSD alegacao != Lean Sutherland 48/48 repetido 24/12 != revisao por pares != reconhecimento Clay)"
 }
