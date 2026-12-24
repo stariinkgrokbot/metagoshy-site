@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-24T03:22:00-03:00",
+  "atualizado_em": "2026-12-24T06:16:00-03:00",
   "fonte_primordial": "X",
   "fontes_confirmacao": [
     "fontes oficiais",
@@ -278,31 +278,39 @@
     },
     {
       "em": "2026-12-24T03:12:00-03:00",
-      "tema": "Our Goldbach — matematica colaborativa massiva com IA (arXiv:2612.38135, 23/12/2026)",
+      "estado": "preprint sem revisao por pares; resultados sao alegacao dos autores/comunidade, dependentes da GRH alegada; Goldbach binaria original NAO resolvida; sem reconhecimento oficial",
       "fato": "Preprint 23/12/2026 relata comunidade aberta Our Goldbach: qualquer pessoa participa com sua IA, verificador de provas decide aceitacao, biblioteca publica reutilizavel; >1.200 contas em 27 dias; alega Corradi-Katai (aberta desde 1969), Chen 1+2 para todo par >=4 e Goldbach para polinomios sobre F2, ambos os primeiros apoiados em GRH com prova formal alegada de um especialista; Fon-Der-Flaass e Thomas-Fermi-Choquard tambem alegados",
       "fonte": "https://readsearch.ai/paper/arxiv/2612.38135v1",
-      "estado": "preprint sem revisao por pares; resultados sao alegacao dos autores/comunidade, dependentes da GRH alegada; Goldbach binaria original NAO resolvida; sem reconhecimento oficial",
-      "limite": "modelo de desenho para Zion/Dark Gold: verificador decide, biblioteca publica de lemas; nada instalado/executado/contatado"
+      "limite": "modelo de desenho para Zion/Dark Gold: verificador decide, biblioteca publica de lemas; nada instalado/executado/contatado",
+      "tema": "Our Goldbach — matematica colaborativa massiva com IA (arXiv:2612.38135, 23/12/2026)"
     },
     {
       "em": "2026-12-24T03:12:00-03:00",
-      "tema": "Synthesized Intelligence / VSA — abstencao calibrada (arXiv:2612.39655, 23/12/2026)",
+      "estado": "preprint de autor unico, sem revisao por pares nem replicacao independente; numeros autorrelatados em substrato de livro-texto",
       "fato": "Kevin McNamara, submetido 23/12/2026 18:14 UTC: arquitetura de operacoes algebricas compiladas/auditaveis/reversiveis sobre representacoes VSA de alta dimensao; 4 experimentos autorrelatados em substrato MAP bipolar D=1000/4000/10000: abstencao calibrada 0/2000 fabricacoes, analogia 2 saltos 93,5% em N=200, edicao cirurgica 100% sem deriva em 2000 fatos",
       "fonte": "https://arxiv.org/abs/2612.39655v1",
-      "estado": "preprint de autor unico, sem revisao por pares nem replicacao independente; numeros autorrelatados em substrato de livro-texto",
-      "limite": "referencia para Super Cerebro (abstencao fundamentada, reversibilidade); ganho medido nosso segue 0%; nada instalado/executado"
+      "limite": "referencia para Super Cerebro (abstencao fundamentada, reversibilidade); ganho medido nosso segue 0%; nada instalado/executado",
+      "tema": "Synthesized Intelligence / VSA — abstencao calibrada (arXiv:2612.39655, 23/12/2026)"
     },
     {
       "em": "2026-12-24T03:22:00-03:00",
-      "tema": "TASEP inhomogeneo — positividade de Schubert (arXiv:2612.35056, 21/12/2026)",
+      "estado": "preprint sem revisao por pares; alegacao != verificacao formal completa (Lean assume 5 fatos, comparador nao rodado) != reconhecimento oficial",
       "fato": "Colin Defant (Axiom Math), preprint 21/12/2026 15:45 UTC: alega provar conjecturas de Lam-Williams (2011) e Cantini (2016) — pesos estacionarios normalizados do TASEP multiespecies inhomogeneo em anel sao combinacoes inteiras nao-negativas de produtos de polinomios de Schubert nos dois conjuntos de taxas; resultados principais formalizados em Lean por AxiomProver segundo o resumo. Analise secundaria 23/12 (aiprovedwhat AX16): formalizacao prova 9 resultados assumindo 5 fatos da literatura, comparador de enunciados nao executado, sem build publico encontrado.",
       "fonte": "https://arxiv.org/abs/2612.35056v1",
-      "estado": "preprint sem revisao por pares; alegacao != verificacao formal completa (Lean assume 5 fatos, comparador nao rodado) != reconhecimento oficial",
-      "limite": "referencia de padrao de fidelidade formal para Zion/Biblioteca Dourada; nada instalado/executado/clonado nesta rodada"
+      "limite": "referencia de padrao de fidelidade formal para Zion/Biblioteca Dourada; nada instalado/executado/clonado nesta rodada",
+      "tema": "TASEP inhomogeneo — positividade de Schubert (arXiv:2612.35056, 21/12/2026)"
+    },
+    {
+      "em": "2026-12-24T05:52:00-03:00",
+      "estado": "alegacao dos autores com verificacao formal Lean relatada pelos proprios (sem replicacao independente localizada nesta leitura); artigo nao revisado por pares; sem reconhecimento oficial; NAO refuta RH de zeta nem e solucao de Problema do Milenio — contradiz RH para a classe de Selberg/FPRS e a formulacao de Murty da Conjectura A de Selberg",
+      "fato": "Pagina primaria de Michael O. Rubinstein (Univ. Waterloo), atualizada 23/12/2026 06:20 UTC: formalizacoes Lean 4 dos Teoremas 1.2 (classe de Selberg, concluido 21/12/2026 03:19 UTC) e 1.5 (axiomas Farmer-Pitale-Ryan-Schmidt, concluido 23/12/2026 05:19 UTC = 02:19 America/Sao_Paulo) de funcao inteira grau 4 com zero real em (21/40,23/40); build limpo sem sorry, so axiomas padrao, 6 kernels e lake comparator --paranoid aceitos, segundo os proprios autores. RH para zeta fornecida por prova Lean existente (lsernau/grh-lean), nao assumida; tres estimativas classicas publicadas sao hipoteses explicitas do enunciado formal.",
+      "fonte": "https://mrubinst.github.io/selberg-d4-lean-check/",
+      "limite": "enunciado Lean e consequencia de existencia, nao captura todo o Teorema 1.2; transcricao das 3 hipoteses e julgamento humano; nada instalado/executado/clonado nesta rodada",
+      "tema": "Selberg/FPRS grau 4 — contraexemplo com zero fora da linha critica verificado em Lean (Waterloo, 23/12/2026)"
     }
   ],
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
   "tipo": "radar_tempo_real",
-  "ultima_verificacao": "2026-12-24T03:22:00-03:00",
+  "ultima_verificacao": "2026-12-24T06:16:00-03:00",
   "ultimo_alerta": "2026-12-24T02:02:00-03:00 Correcao Mistral/Erdos: 4 problemas ja resolvidos/formalizados antes de dez/2026, traces com 842 ferramentas offline e zero Lean no release (auditoria 23/12); alegacao da fabricante nao e descoberta nova nem revisao por pares"
 }
