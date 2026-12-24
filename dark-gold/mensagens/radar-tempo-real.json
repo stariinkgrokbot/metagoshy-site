@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-24T07:39:24-03:00",
+  "atualizado_em": "2026-12-24T09:43:14-03:00",
   "fonte_primordial": "X",
   "fontes_confirmacao": [
     "fontes oficiais",
@@ -331,10 +331,18 @@
       "fonte": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
       "limite": "cobertura jornalistica de carta aberta; assinaturas/custos sao alegacoes da carta relatadas; nada instalado/executado",
       "tema": "Boicote 'Leanslop' — carta aberta contra codigo Lean ofuscado de Levent Alpoge (Anthropic)"
+    },
+    {
+      "em": "2026-12-24T09:43:14-03:00",
+      "estado": "preprint arXiv sem revisao por pares publicada; verificacao Lean 4.36.0 relatada pelos autores (nao reexecutada aqui); sem reconhecimento oficial; pergunta de amenabilidade de F segue aberta",
+      "fato": "arXiv:2612.37669v1 submetido 22/12/2026 18:34 UTC (Belk, Bleak, Johnson, Matucci; manuscrito 19/12): prova assistida por IA (ChatGPT 6.2/6.3 segundo divulgacao dos autores, que assumem responsabilidade) de que o grupo de Thompson F nao e assincronamente automatico, logo nao automatico — pergunta de Rips de 1994 / Kourovka 21.143; autores relatam todos os resultados verificados em Lean",
+      "fonte": "https://arxiv.org/abs/2612.37669v1",
+      "limite": "nao e problema do Milenio; alegacao de preprint com Lean relatado nao e revisao por pares nem aceitacao da comunidade; nada instalado/executado",
+      "tema": "Grupo de Thompson F nao e automatico — prova assistida por IA verificada em Lean (arXiv:2612.37669, 22/12/2026)"
     }
   ],
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
   "tipo": "radar_tempo_real",
-  "ultima_verificacao": "2026-12-24T09:27:19-03:00",
-  "ultimo_alerta": "2026-12-24T02:02:00-03:00 Correcao Mistral/Erdos: 4 problemas ja resolvidos/formalizados antes de dez/2026, traces com 842 ferramentas offline e zero Lean no release (auditoria 23/12); alegacao da fabricante nao e descoberta nova nem revisao por pares"
+  "ultima_verificacao": "2026-12-24T09:46:58-03:00",
+  "ultimo_alerta": "2026-12-24T09:43:14-03:00 Thompson F nao automatico (arXiv:2612.37669, 22/12): preprint assistido por IA, Lean relatado pelos autores, sem revisao por pares/reconhecimento oficial; amenabilidade segue aberta"
 }
