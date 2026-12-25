@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-24T20:22:00-03:00",
+  "atualizado_em": "2026-12-25T09:22:00-03:00",
   "fonte_primordial": "X",
   "fontes_confirmacao": [
     "fontes oficiais",
@@ -432,6 +432,30 @@
       "licenca": "MIT",
       "estado": "release oficial 15/12/2026 + preprint sem revisão por pares; benchmarks autorrelatados, sem replicação independente localizada",
       "limite": "nada baixado/instalado/executado; custo API alto nos experimentos (autorrelatado)"
+    },
+    {
+      "em": "2026-12-25T09:22:00-03:00",
+      "tema": "Looped Weight-Space Programming — LLM escreve pesos de transformer em loop (arXiv:2612.41432, 24/12/2026)",
+      "fato": "Preprint submetido 24/12/2026 18:56 UTC (Elsayed et al., MBZUAI): LLM escreve por formulas fechadas os pesos de um bloco transformer unico repetido em loop (um passo do algoritmo por volta), sem treino por gradiente; autores relatam 100% em Maze-Hard com ~20 mil pesos contra 0% de gradient descent na mesma arquitetura (mesmo 16x mais larga) e generalizacao ate labirinto 100.000x100.000; oito outros benchmarks a 100% por US$1-37 em tokens cada (autorrelatado). Codigo/pesos citados no resumo em repositorio GitHub dos autores; licenca nao verificada nesta rodada.",
+      "fonte": "https://arxiv.org/abs/2612.41432v1",
+      "estado": "preprint sem revisao por pares; resultados dos autores, sem replicacao independente localizada nesta rodada; nao e ganho de inteligencia medido do Super Cerebro (segue 0%)",
+      "limite": "referencia direta para pesos proprios/KaLel Local/Zion: escrever pesos algoritmicos pequenos verificaveis em vez de treinar; nada baixado/instalado/executado, sem gasto"
+    },
+    {
+      "em": "2026-12-25T09:22:00-03:00",
+      "tema": "OpenProblemBench: Counterexample — benchmark de refutacao de conjecturas abertas (arXiv:2612.38824, 23/12/2026)",
+      "fato": "Preprint submetido 23/12/2026 (Xiao et al.): benchmark OPB-CE avalia LLMs construindo contraexemplos para conjecturas matematicas abertas (testemunha + prova; checagem de especificacao/admissibilidade/violacao); 86 conjecturas ligadas a medalhistas Fields + 100 amostradas; autores relatam GPT-6.1 Sol com 12 contraexemplos aceitos (14,0%) no conjunto Fields e 31/100 no amostrado, acima dos demais modelos testados; rejection fine-tuning em trajetorias verificadas gerou Gewu-W com ganhos autorrelatados.",
+      "fonte": "https://arxiv.org/abs/2612.38824v1",
+      "estado": "preprint sem revisao por pares; contagens dependem do procedimento de aceitacao dos autores, sem verificacao independente nesta rodada; refutar conjectura nao e provar problema do Milenio",
+      "limite": "referencia para Mosaico/Zion: avaliacao barata por contraexemplo verificavel e trajetorias verificadas como treino; nada baixado/executado, sem gasto"
+    },
+    {
+      "em": "2026-12-25T09:22:00-03:00",
+      "tema": "Transformers de atencao linear sao Turing-completos — prova Lean 4 (arXiv:2612.39772, 22/12/2026)",
+      "fato": "Preprint submetido 22/12/2026 (Shaotong Sun): prova formalizada em Lean 4 de que transformer de uma camada com atencao linear (vanilla, normalizada ou delta rule), decodificacao greedy chain-of-thought e aritmetica racional exata simula maquinas de contadores de Minsky e computa qualquer funcao parcial recursiva, com parada indecidivel; formalizacao usa apenas axiomas padrao do Lean segundo o autor. Limite explicito: com precisao fixa os mesmos modelos aceitam apenas linguagens regulares; precisao precisa crescer (O(log t) bits vanilla/normalizada, O(t) delta).",
+      "fonte": "https://arxiv.org/abs/2612.39772v1",
+      "estado": "preprint sem revisao por pares localizada; verificacao formal alegada pelo autor (kernel Lean), nao reexecutada nesta rodada; idealizacao de precisao ilimitada nao vale para hardware de precisao fixa",
+      "limite": "referencia para arquitetura KaLel Local/Zion e custo de precisao; nada baixado/executado, sem gasto"
     }
   ],
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
