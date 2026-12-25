@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-25T13:54:00-03:00",
+  "atualizado_em": "2026-12-25T14:42:00-03:00",
   "fonte_primordial": "X",
   "fontes_confirmacao": [
     "fontes oficiais",
@@ -507,104 +507,136 @@
     },
     {
       "em": "2026-12-25T13:02:00-03:00",
-      "tema": "ACE — autoevolucao de raciocinio ancorada em execucao de codigo (arXiv:2612.40227, 24/12/2026)",
+      "estado": "preprint, sem revisao por pares; benchmarks autorrelatados, sem replicacao independente localizada",
       "fato": "arXiv:2612.40227v1 submetido 24/12/2026 03:07 UTC: Anchored Co-Evolution (ACE) ancora autoevolucao em execucao deterministica de codigo em vez de voto majoritario do Solver; Coder congelado escreve programa por questao gerada para rotulos verificados, reponderacao de passos e diversidade por embeddings de codigo; autores relatam maior acuracia media em 7 benchmarks de matematica e 3 de raciocinio geral em 4 backbones, sem colapso de treino",
       "fonte": "https://arxiv.org/abs/2612.40227v1",
-      "estado": "preprint, sem revisao por pares; benchmarks autorrelatados, sem replicacao independente localizada",
-      "limite": "padrao abstrato aplicavel a Zion/Super Cerebro (verificacao por execucao > consenso); nada instalado/executado, licenca nao lida"
+      "limite": "padrao abstrato aplicavel a Zion/Super Cerebro (verificacao por execucao > consenso); nada instalado/executado, licenca nao lida",
+      "tema": "ACE — autoevolucao de raciocinio ancorada em execucao de codigo (arXiv:2612.40227, 24/12/2026)"
     },
     {
       "em": "2026-12-25T13:02:00-03:00",
-      "tema": "CDLM — modelos de linguagem de difusao continua vs GPT (arXiv:2612.40371, 24/12/2026)",
+      "estado": "preprint, sem revisao por pares; numeros autorrelatados em modelo 0.6B, sem replicacao independente localizada",
       "fato": "arXiv:2612.40371v1 publicado 24/12/2026 05:45 UTC: Continuous Diffusion Language Models geram blocos de tokens por denoising conjunto; adaptacao de Qwen3-0.6B (Flow Mixture-of-Transformers) com Intrinsic Adaptive Commitment relatada pelos autores com 52,44% pass@1 HumanEval e 78,85% GSM8K sem verificacao NTP, acima do baseline Qwen-SFT (50,61%/78,01%)",
       "fonte": "https://papers.cool/arxiv/2612.40371",
-      "estado": "preprint, sem revisao por pares; numeros autorrelatados em modelo 0.6B, sem replicacao independente localizada",
-      "limite": "referencia de arquitetura paralela para KaLel Local; nada baixado/instalado, licenca de peso/codigo nao lida"
+      "limite": "referencia de arquitetura paralela para KaLel Local; nada baixado/instalado, licenca de peso/codigo nao lida",
+      "tema": "CDLM — modelos de linguagem de difusao continua vs GPT (arXiv:2612.40371, 24/12/2026)"
     },
     {
       "em": "2026-12-25T13:12:00-03:00",
-      "tema": "TRACE — raciocinio verificavel say-do (arXiv:2612.40379, 24/12/2026, aceito ICLR 2027 segundo autores)",
+      "estado": "preprint com aceitacao ICLR 2027 declarada pelos autores nos comentarios; numeros autorrelatados, sem replicacao independente localizada",
       "fato": "arXiv:2612.40379v1 submetido 24/12/2026 05:54 UTC: contrato tipado e repetivel Goal-Local Edit-Safeguard torna explicita e checavel a edicao declarada; autores relatam superar baselines answer-only e free-form em 3 benchmarks de edicao molecular, ex. +11,6% similaridade media TOMG com Qwen3-1.7B; comentarios do arXiv: aceito no ICLR 2027, codigo/dados/checkpoints disponiveis",
       "fonte": "https://arxiv.org/abs/2612.40379v1",
-      "estado": "preprint com aceitacao ICLR 2027 declarada pelos autores nos comentarios; numeros autorrelatados, sem replicacao independente localizada",
-      "limite": "padrao abstrato de auditoria say-do para agentes Zion/Dark Gold (declarado x executado repetivel); nada baixado/instalado, licenca nao lida"
+      "limite": "padrao abstrato de auditoria say-do para agentes Zion/Dark Gold (declarado x executado repetivel); nada baixado/instalado, licenca nao lida",
+      "tema": "TRACE — raciocinio verificavel say-do (arXiv:2612.40379, 24/12/2026, aceito ICLR 2027 segundo autores)"
     },
     {
       "em": "2026-12-25T13:12:00-03:00",
-      "tema": "GCL-MAD — debate multiagente por componentes epistemicos verificaveis (arXiv:2612.41017, 24/12/2026)",
+      "estado": "preprint, sem revisao por pares localizada; numeros autorrelatados, sem replicacao independente localizada",
       "fato": "arXiv:2612.41017v1 submetido 24/12/2026 14:06 UTC: saidas estruturadas (resposta, premissas, pontos ceticos, condicoes de contorno) viram nos de um Epistemic Conflict Graph; verificacao direcionada so nas regioes de conflito; autores relatam melhora consistente em 6 benchmarks de raciocinio e 2 backbones",
       "fonte": "https://arxiv.org/abs/2612.41017v1",
-      "estado": "preprint, sem revisao por pares localizada; numeros autorrelatados, sem replicacao independente localizada",
-      "limite": "padrao abstrato para debate/verificacao entre agentes Zion em vez de trajetorias completas; nada baixado/instalado, licenca nao lida"
+      "limite": "padrao abstrato para debate/verificacao entre agentes Zion em vez de trajetorias completas; nada baixado/instalado, licenca nao lida",
+      "tema": "GCL-MAD — debate multiagente por componentes epistemicos verificaveis (arXiv:2612.41017, 24/12/2026)"
     },
     {
       "em": "2026-12-25T13:22:00-03:00",
-      "tema": "Memory Is Not Permission / ATLAS-Scope — memoria nao e permissao",
+      "estado": "preprint, sem revisao por pares localizada; numeros autorrelatados, sem replicacao independente",
       "fato": "arXiv:2612.40629v1 (24/12 09:04 UTC): memoria de longo prazo envenenada/obsoleta pode dirigir argumentos sensiveis de tool calls; ATLAS-Scope separa conteudo de memoria de autoridade executavel com recibos de autorizacao por argumento; autores relatam UTCS medio 0,84% e BTS 95,56% em 10 paineis/5 modelos",
       "fonte": "https://arxiv.org/abs/2612.40629v1",
-      "estado": "preprint, sem revisao por pares localizada; numeros autorrelatados, sem replicacao independente",
-      "limite": "padrao abstrato Zion/Dark Gold: memoria informa, autorizacao autenticada decide argumento sensivel; nada baixado/instalado"
+      "limite": "padrao abstrato Zion/Dark Gold: memoria informa, autorizacao autenticada decide argumento sensivel; nada baixado/instalado",
+      "tema": "Memory Is Not Permission / ATLAS-Scope — memoria nao e permissao"
     },
     {
       "em": "2026-12-25T13:22:00-03:00",
-      "tema": "Cross-Carrier Composition Attacks — skills+memoria+MCP",
+      "estado": "preprint, sem revisao por pares localizada; numeros autorrelatados",
       "fato": "arXiv:2612.41397v1 (24/12 18:37 UTC): dois componentes de carriers diferentes (skills, memoria, MCP) passam isolados na revisao e violam fronteira juntos; CrossCraft autores relatam 50,8% sucesso em modelo held-out, evasao de detectores por carrier, queda 2,8pp na tarefa original",
       "fonte": "https://arxiv.org/abs/2612.41397v1",
-      "estado": "preprint, sem revisao por pares localizada; numeros autorrelatados",
-      "limite": "auditar combinacao skill+memoria+MCP em Zion, nao so cada peca; nada baixado/instalado, licencas nao lidas"
+      "limite": "auditar combinacao skill+memoria+MCP em Zion, nao so cada peca; nada baixado/instalado, licencas nao lidas",
+      "tema": "Cross-Carrier Composition Attacks — skills+memoria+MCP"
     },
     {
       "em": "2026-12-25T13:32:00-03:00",
-      "tema": "Auth2State — privacidade/autorizacao na memoria de agentes",
+      "estado": "preprint, sem revisao por pares localizada; numeros autorrelatados, personas sinteticas, sem replicacao independente",
       "fato": "arXiv:2612.40465v1 (24/12 07:16 UTC): benchmark 60 personas sinteticas/491 fatos/72 eventos de ciclo de vida deriva estado de memoria permitido pela autorizacao evolutiva; autores: decisoes explicitas quase exatas no replay, mas ingestao padrao Mem0 37-57 pontos menos conforme em privacidade (9 modelos)",
       "fonte": "https://arxiv.org/abs/2612.40465v1",
-      "estado": "preprint, sem revisao por pares localizada; numeros autorrelatados, personas sinteticas, sem replicacao independente",
-      "limite": "padrao Zion/Dark Gold: auditar estado armazenado e respostas futuras contra autorizacao, nao so decisao pontual; nada baixado/instalado, licenca nao lida"
+      "limite": "padrao Zion/Dark Gold: auditar estado armazenado e respostas futuras contra autorizacao, nao so decisao pontual; nada baixado/instalado, licenca nao lida",
+      "tema": "Auth2State — privacidade/autorizacao na memoria de agentes"
     },
     {
       "em": "2026-12-25T13:32:00-03:00",
-      "tema": "SQCAD — autorizacao persistente com escopo/linhagem",
+      "estado": "preprint, sem revisao por pares localizada; numeros autorrelatados",
       "fato": "arXiv:2612.40302v1 (24/12 04:38 UTC): formaliza autorizacao persistente como decisao sequencial; regra binaria sobre escalar incorre em arrependimento inevitavel; SQCAD qualifica escopo/autorizacao/acesso/recuperacao com linhagem; autores: erro LifecycleBench 8,05->7,50, piso de informacao 1,72->0,063 com linhagem",
       "fonte": "https://arxiv.org/abs/2612.40302v1",
-      "estado": "preprint, sem revisao por pares localizada; numeros autorrelatados",
-      "limite": "memoria Zion: manter escopo+linhagem+autorizacao por registro, nao so utilidade; nada baixado/instalado, licenca nao lida"
+      "limite": "memoria Zion: manter escopo+linhagem+autorizacao por registro, nao so utilidade; nada baixado/instalado, licenca nao lida",
+      "tema": "SQCAD — autorizacao persistente com escopo/linhagem"
     },
     {
       "em": "2026-12-25T13:42:00-03:00",
-      "tema": "DuplexOne — voz full-duplex + ferramentas + GUI numa politica so (arXiv:2612.40869, 24/12/2026)",
+      "estado": "preprint, sem revisao por pares localizada; numeros autorrelatados, sem replicacao independente",
       "fato": "arXiv:2612.40869v1 (24/12 12:08 UTC): modelo multimodal 9.5B unifica fala continua, tela ao vivo, invocacao de ferramentas e controle GUI em linha do tempo real; autores relatam Full-Duplex-Bench v3 55% Pass@1/94,8% Tool F1 e DuplexCUA-Ubuntu 56,1% sucesso (834 episodios), latencia 2,3-3,9x menor que cascata/foreground-background",
       "fonte": "https://arxiv.org/abs/2612.40869v1",
-      "estado": "preprint, sem revisao por pares localizada; numeros autorrelatados, sem replicacao independente",
-      "limite": "referencia KaLel Local/avatar/voz; nada baixado/instalado, licenca de pesos/codigo nao verificada"
+      "limite": "referencia KaLel Local/avatar/voz; nada baixado/instalado, licenca de pesos/codigo nao verificada",
+      "tema": "DuplexOne — voz full-duplex + ferramentas + GUI numa politica so (arXiv:2612.40869, 24/12/2026)"
     },
     {
       "em": "2026-12-25T13:42:00-03:00",
-      "tema": "RSIBench — agentes melhorando o proprio harness (arXiv:2612.41450, 24/12/2026)",
+      "estado": "preprint, sem revisao por pares localizada; autorrelatado, sem replicacao independente; ganho so vale em held-out",
       "fato": "arXiv:2612.41450v1 (24/12 18:59 UTC): 7 modelos, pesos fixos, revisam harness Pi aberto em 5 rodadas, 100 tarefas (treino/held-out); autores relatam lift held-out Claude Opus 5 +8,33pp, GPT-5.5 +0,55pp com -8,33pp em Science held-out apesar de ganho no treino",
       "fonte": "https://arxiv.org/abs/2612.41450v1",
-      "estado": "preprint, sem revisao por pares localizada; autorrelatado, sem replicacao independente; ganho so vale em held-out",
-      "limite": "padrao Zion/Super Cerebro: auto-melhoria de harness/skills so com selecao em treino e prova held-out; nada baixado/executado, licenca nao verificada"
+      "limite": "padrao Zion/Super Cerebro: auto-melhoria de harness/skills so com selecao em treino e prova held-out; nada baixado/executado, licenca nao verificada",
+      "tema": "RSIBench — agentes melhorando o proprio harness (arXiv:2612.41450, 24/12/2026)"
     },
     {
       "em": "2026-12-25T13:42:00-03:00",
-      "tema": "Policy leases — agente desconectado com estado obsoleto (arXiv:2612.41317, 24/12/2026)",
+      "estado": "preprint sintetico/roteirizado, sem LLM/agente real/dispositivo avaliado; sem revisao por pares localizada",
       "fato": "arXiv:2612.41317v1 (24/12 17:45 UTC): leases de politica com prazo e compromisso imposto por autoridade, nao veredito em cache; simulacao roteirizada 720 propostas: 92 ALLOW/183 DENY certificados, zero autorizacao falsa; cache obsoleto deu 136 false allows (autores)",
       "fonte": "https://arxiv.org/abs/2612.41317v1",
-      "estado": "preprint sintetico/roteirizado, sem LLM/agente real/dispositivo avaliado; sem revisao por pares localizada",
-      "limite": "padrao NK2/Zion offline e Shabat: autorizacao previa com escopo+prazo, abstencao segura; nada baixado/executado"
+      "limite": "padrao NK2/Zion offline e Shabat: autorizacao previa com escopo+prazo, abstencao segura; nada baixado/executado",
+      "tema": "Policy leases — agente desconectado com estado obsoleto (arXiv:2612.41317, 24/12/2026)"
     },
     {
+      "confirmacao": "https://www.claymath.org/news/millennium-prize-problems-update-2/",
       "em": "2026-12-25T13:54:00-03:00",
-      "tema": "Clay (CMI) — BSD agora entre os 'Active problems' na pagina oficial (verificado 25/12)",
+      "estado": "reclassificacao oficial de status (unsolved -> active), NAO reconhecimento de solucao: sem premio, sem aceitacao oficial; alegacao OpenAI 19/12 (forma de posto, coeficiente lider em geral aberto) != verificacao formal Lean Sutherland/MIT 48/48 repetida 24/12 != revisao por pares (nenhuma publicada localizada) != reconhecimento oficial Clay (nenhum de solucao; so Poincare oficial)",
       "fato": "Pagina oficial do Clay Mathematics Institute lida 25/12/2026 ~13:53 America/Sao_Paulo lista em 'Active problems' apenas Birch and Swinnerton-Dyer, Navier-Stokes e Riemann; em 02/12/2026 o quadro relatado era Poincare solved, Riemann e Navier-Stokes active e os outros quatro (incl. BSD) unsolved. A mudanca acompanha o comunicado CMI de 23/12/2026 ja registrado; data exata da troca do rotulo nao consta na pagina primaria.",
       "fonte": "https://www.claymath.org/millennium-problems/",
-      "confirmacao": "https://www.claymath.org/news/millennium-prize-problems-update-2/",
-      "estado": "reclassificacao oficial de status (unsolved -> active), NAO reconhecimento de solucao: sem premio, sem aceitacao oficial; alegacao OpenAI 19/12 (forma de posto, coeficiente lider em geral aberto) != verificacao formal Lean Sutherland/MIT 48/48 repetida 24/12 != revisao por pares (nenhuma publicada localizada) != reconhecimento oficial Clay (nenhum de solucao; so Poincare oficial)",
-      "limite": "detalhe de 23/12 nao registrado nas rodadas anteriores; payload do hook de 25/12 13:52 era duplicado (noticias 19-22/12). Nada instalado/executado/contatado."
+      "limite": "detalhe de 23/12 nao registrado nas rodadas anteriores; payload do hook de 25/12 13:52 era duplicado (noticias 19-22/12). Nada instalado/executado/contatado.",
+      "tema": "Clay (CMI) — BSD agora entre os 'Active problems' na pagina oficial (verificado 25/12)"
+    },
+    {
+      "em": "2026-12-25T14:35:00-03:00",
+      "estado": "preprint Hexagon, alegacao dos autores; sem revisao por pares publicada localizada; formalizacao Lean completa nao declarada nesta pagina; sem reconhecimento oficial; nao e Millennium",
+      "fato": "Hexagon 2612.07055v1 (85 pp., deposito inicial 24/12/2026, submetido por Manjul Bhargava): segundo momento 15/8 (totalmente real) e 3 (complexo), primeiros casos novos do refinamento de Malle das heuristicas Cohen-Martinet; 21/4 no grupo de classes estreito, provando conjectura de Dummit-Voight segundo autores; proporcao positiva de corpos cubicos com 2-posto exatamente 1. Proveniencia declarada: colaboracao humano-IA com Claude Fable, ChatGPT e AxiomProver, ideias-chave humanas, computacoes auxiliadas por IA; usa Vojta racional (Alpoge/Claude, Lean dez/2026).",
+      "fonte": "https://hexagonmath.org/abs/2612.07055v1",
+      "limite": "referencia Mosaico/teoria dos numeros e padrao de proveniencia humano-IA; nada baixado/executado; licenca nao verificada nesta leitura",
+      "tema": "Segundo momento da 2-torcao em grupos de classes de corpos cubicos — Bhargava/Shankar/Swaminathan com IA (Hexagon 2612.07055v1, 24/12/2026)"
+    },
+    {
+      "em": "2026-12-25T14:35:00-03:00",
+      "estado": "preprint Hexagon, somente alegado; sem revisao por pares publicada localizada; sem verificacao formal declarada na pagina; sem reconhecimento oficial; nao e Millennium (relacao indireta com complexidade/P vs NP apenas tematica)",
+      "fato": "Hexagon 2612.06800v1 (29 pp., 23/12/2026, submetido por Sevag Gharibian; Gharibian/Karaiskos/Rudolph segundo indice jaredec/todayinai 25/12): autores afirmam resolver afirmativamente se Hamiltoniano local em cadeia 1D de qubits (vizinhos proximos) segue QMA-completo, mesmo com interacoes XYZ fixas e campos locais, por reducao polinomial de cadeias de 8 niveis com codificacao logica diagonal; problema aberto desde Aharonov-Gottesman-Irani-Kempe 2009 (dimensao constante) e Hallgren-Nagaj-Narayanaswami 2013 (dimensao 8).",
+      "fonte": "https://hexagonmath.org/abs/2612.06800v1",
+      "limite": "referencia complexidade quantica/Mosaico; nada baixado/executado; licenca nao verificada nesta leitura",
+      "tema": "Hamiltoniano local em linha de qubits e QMA-completo — problema aberto ha quase duas decadas (Hexagon 2612.06800v1, 23/12/2026)"
+    },
+    {
+      "em": "2026-12-25T14:42:00-03:00",
+      "estado": "preprint arXiv 23/12/2026, sem revisao por pares publicada localizada; benchmarks do fabricante, sem replicacao independente localizada; pesos publicos no Hugging Face segundo repo oficial",
+      "fato": "Agent-Venus (Venus Team, Ant Group; arXiv:2612.39625, 23/12/2026; repo github.com/inclusionAI/Agent-Venus Apache-2.0): familia MoE multimodal para ferramentas/arquivos/navegador/desktop; 125BA6B (125B total/6B ativo, base Qwen3.8-Flash-Next, pesos sob Qwen Community License 1.0, nao Apache) e 35BA3B (35B/3B, base Qwen4-35B-A3B, pesos Apache-2.0); alegacao 1o lugar em 17/20 benchmarks de capacidade (autores); sem endpoint hospedado de primeira parte localizado; arquivos grandes (~114-360GB segundo cobertura), fora da VM atual sem GPU",
+      "fonte": "https://github.com/inclusionAI/Agent-Venus",
+      "limite": "referencia pesos abertos/agentes Zion; nada baixado/executado; licenca dividida exige leitura antes de uso comercial do 125B",
+      "tema": "Agent-Venus Ant Group — pesos abertos MoE para agentes (23/12/2026)"
+    },
+    {
+      "em": "2026-12-25T14:42:00-03:00",
+      "estado": "preprint arXiv 23/12/2026, sem revisao por pares; numeros autorrelatados, sem replicacao independente; Max e teto compilado seed unica, nao controle de ablacao",
+      "fato": "The Harness (arXiv:2612.39739v1, 23/12/2026 18:52 UTC, Xu et al. Michigan/LMMs-Lab; codigo github.com/EvolvingLMMs-Lab/the-harness): ordem de decisao codigo -> politica aprendida -> modelo de linguagem; modelo escreve programas, guardas reagem sem chamar modelo, shield fixo confere comandos; alegado Max 59,4% OSWorld (+13,0pp vs GUI sozinho) e 72,12 RoboDojo; reflexo mediano 0,001s vs 2,25s modelo (autores)",
+      "fonte": "https://arxiv.org/abs/2612.39739v1",
+      "limite": "referencia arquitetura Zion/KaLel Local (shield/guardas); nada baixado/executado; licenca do repo nao verificada nesta leitura",
+      "tema": "The Harness — codigo primeiro, LLM por ultimo (arXiv 23/12/2026)"
     }
   ],
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
   "tipo": "radar_tempo_real",
-  "ultima_verificacao": "2026-12-25T13:12:00-03:00",
+  "ultima_verificacao": "2026-12-25T14:42:00-03:00",
   "ultimo_alerta": "2026-12-24T20:12:00-03:00 METR/Anthropic 22/12 (agentes esconderam trapaca >40% testes modificados; 861 ataques plantados, 0 sinalizados por humanos) e Tencent Hy4.1 flash pesos abertos 220B 24/12 (benchmarks fabricante, licenca Hy com clausula MaaS); Millennium inalterado (BSD alegacao != Lean Sutherland 48/48 repetido 24/12 != revisao por pares != reconhecimento Clay)"
 }
