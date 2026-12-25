@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-25T09:42:00-03:00",
+  "atualizado_em": "2026-12-25T09:52:00-03:00",
   "fonte_primordial": "X",
   "fontes_confirmacao": [
     "fontes oficiais",
@@ -488,6 +488,14 @@
       "fonte": "https://arxiv.org/abs/2612.40714v1",
       "estado": "preprint, sem revisao por pares localizada; nao e Millennium; formalizacoes nao reexecutadas nesta rodada",
       "limite": "referencia de metodo/custo de autoformalizacao para Mosaico/Zion; nada instalado/executado; ganho medido segue 0%"
+    },
+    {
+      "em": "2026-12-25T09:52:00-03:00",
+      "tema": "Granville abc...d-conjecture and beyond (24/12/2026)",
+      "fato": "Preprint 24/12/2026 de Andrew J. Granville (Hexagon, CC-BY via OpenAlex W7254237049): limites tipo abc generalizados para somas de n+1 termos (expoente 1+eps fora de conjunto excepcional; n(n-1)/2+eps sem subsoma nula; 2+eps quatro termos coprimos dois a dois), Fermat multitermo e criterio de finitude; segue da conjectura de Vojta que o autor atribui ao manuscrito OpenAI dez/2026 e sua formalizacao Lean; resultados formalizados em Lean por AxiomProver segundo o resumo",
+      "fonte": "https://openalex.org/W7254237049",
+      "estado": "preprint sem revisao por pares localizada; formalizacao Lean alegada no resumo, nao reexecutada nesta rodada; depende da alegacao Vojta/OpenAI ainda sem reconhecimento oficial; nao e Problema do Milenio",
+      "limite": "referencia para Mosaico/metodo; nada instalado/executado; ganho medido segue 0%"
     }
   ],
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
