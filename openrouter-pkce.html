@@ -1,0 +1,38 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OpenRouter — autorizar e testar</title>
+<body style="font-family:system-ui;max-width:640px;margin:40px auto;padding:20px;line-height:1.5">
+<h1>OpenRouter</h1>
+<p>Um toque: autorizar no OpenRouter. A chave nasce e fica só nesta aba (sessionStorage), nunca é mostrada, copiada ou enviada ao chat. Depois a página testa o DeepSeek R1 gratuito com pergunta pública.</p>
+<button id="go" style="font-size:20px;padding:14px 22px">Autorizar e testar</button>
+<pre id="out" style="white-space:pre-wrap"></pre>
+<script>
+const out=document.getElementById('out');
+const b64u=b=>btoa(String.fromCharCode(...new Uint8Array(b))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+async function start(){
+  const verifier=b64u(crypto.getRandomValues(new Uint8Array(32)).buffer);
+  sessionStorage.setItem('or_verifier',verifier);
+  const challenge=b64u(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(verifier)));
+  const cb=location.origin+location.pathname;
+  location.href='https://openrouter.ai/auth?callback_url='+encodeURIComponent(cb)+'&code_challenge='+challenge+'&code_challenge_method=S256';
+}
+document.getElementById('go').onclick=start;
+(async()=>{
+  const code=new URLSearchParams(location.search).get('code');
+  if(!code) return;
+  history.replaceState({},'',location.pathname);
+  const verifier=sessionStorage.getItem('or_verifier');
+  if(!verifier){out.textContent='Sessão expirada. Toque em Autorizar e testar de novo.';return;}
+  out.textContent='Autorizado. Trocando código e testando DeepSeek gratuito…';
+  try{
+    const r=await fetch('https://openrouter.ai/api/v1/auth/keys',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({code,code_verifier:verifier,code_challenge_method:'S256'})});
+    const j=await r.json();
+    if(!r.ok||!j.key) throw new Error('troca falhou HTTP '+r.status);
+    sessionStorage.removeItem('or_verifier');
+    const c=await fetch('https://openrouter.ai/api/v1/chat/completions',{method:'POST',headers:{'Content-Type':'application/json','Authorization':'Bearer '+j.key},body:JSON.stringify({model:'deepseek/deepseek-r1-0528:free',messages:[{role:'user',content:'Responda só: Brasília'}],max_tokens:16})});
+    const cj=await c.json();
+    if(!c.ok) throw new Error('chat falhou HTTP '+c.status+' '+JSON.stringify(cj).slice(0,300));
+    out.textContent='PRONTO ✅\nModelo: '+(cj.model||'deepseek/deepseek-r1-0528:free')+'\nResposta: '+(cj.choices?.[0]?.message?.content||'(vazia)')+'\nTokens: '+JSON.stringify(cj.usage||{});
+  }catch(e){out.textContent='Bloqueio: '+e.message;}
+})();
+</script></body></html>
