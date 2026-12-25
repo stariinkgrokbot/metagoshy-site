@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-25T09:22:00-03:00",
+  "atualizado_em": "2026-12-25T09:42:00-03:00",
   "fonte_primordial": "X",
   "fontes_confirmacao": [
     "fontes oficiais",
@@ -417,49 +417,81 @@
     },
     {
       "em": "2026-12-24T20:22:00-03:00",
-      "tema": "OpenAI Agents SDK Python v0.30.0 — RunInputQueue (steering ao vivo) e reasoning deadlines retomáveis (24/12/2026)",
+      "estado": "release oficial OpenAI 24/12/2026; sem benchmark de modelo publicado; não testado localmente",
       "fato": "Release v0.30.0 em 24/12/2026 08:30 UTC (commit 46167fb, conferido no repo oficial): RunInputQueue permite enviar follow-up/correção a agente já em execução (add_input/steer, teto 64 msgs/64KiB); beta de reasoning deadlines retomáveis até 24h via checkpoint RunState schema 1.29; mcp 1.30.0->2.3.0. Relevância Zion/KaLel: padrão de steering sem abortar tool calls já iniciadas e retomada pós-limite — referência de desenho, nada instalado/executado.",
       "fonte": "https://github.com/openai/openai-agents-python",
       "licenca": "MIT",
-      "estado": "release oficial OpenAI 24/12/2026; sem benchmark de modelo publicado; não testado localmente",
-      "limite": "referencia de arquitetura; fork stariinkgrokbot segue 403 conhecido"
+      "limite": "referencia de arquitetura; fork stariinkgrokbot segue 403 conhecido",
+      "tema": "OpenAI Agents SDK Python v0.30.0 — RunInputQueue (steering ao vivo) e reasoning deadlines retomáveis (24/12/2026)"
     },
     {
       "em": "2026-12-24T20:22:00-03:00",
-      "tema": "Microsoft Agensh 1.5 — harness multiagente descentralizado sem orquestrador central (15/12/2026, localizado 24/12)",
+      "estado": "release oficial 15/12/2026 + preprint sem revisão por pares; benchmarks autorrelatados, sem replicação independente localizada",
       "fato": "Agensh 1.5 (Microsoft Research, 15/12/2026; preprint arXiv:2612.26966 16/12): agentes reivindicam subtarefas, compartilham achados e mesclam sem líder central (Gitea+Mattermost+context board OBSERVED/FACT/FAIL/CLAIM/SUGGESTION); novidade 1.5: agente decide aposentar-se, commita e é substituído por contexto fresco; sugestões entre pares com evidência. 16 agentes x 6h vs 1 x 96h (mesmas 96 agent-hours) nas 5 tarefas mais duras do ProgramBench — números autorrelatados Microsoft, sem seeds/preço de token publicados. Escala alegada até 1.024 agentes. Relevância Zion: lifecycle retire/replace e board tipado são aplicáveis ao quadro compartilhado; exige Docker/systemd/sudo — não roda como está na VM.",
       "fonte": "https://github.com/microsoft/Agensh",
       "licenca": "MIT",
-      "estado": "release oficial 15/12/2026 + preprint sem revisão por pares; benchmarks autorrelatados, sem replicação independente localizada",
-      "limite": "nada baixado/instalado/executado; custo API alto nos experimentos (autorrelatado)"
+      "limite": "nada baixado/instalado/executado; custo API alto nos experimentos (autorrelatado)",
+      "tema": "Microsoft Agensh 1.5 — harness multiagente descentralizado sem orquestrador central (15/12/2026, localizado 24/12)"
     },
     {
       "em": "2026-12-25T09:22:00-03:00",
-      "tema": "Looped Weight-Space Programming — LLM escreve pesos de transformer em loop (arXiv:2612.41432, 24/12/2026)",
+      "estado": "preprint sem revisao por pares; resultados dos autores, sem replicacao independente localizada nesta rodada; nao e ganho de inteligencia medido do Super Cerebro (segue 0%)",
       "fato": "Preprint submetido 24/12/2026 18:56 UTC (Elsayed et al., MBZUAI): LLM escreve por formulas fechadas os pesos de um bloco transformer unico repetido em loop (um passo do algoritmo por volta), sem treino por gradiente; autores relatam 100% em Maze-Hard com ~20 mil pesos contra 0% de gradient descent na mesma arquitetura (mesmo 16x mais larga) e generalizacao ate labirinto 100.000x100.000; oito outros benchmarks a 100% por US$1-37 em tokens cada (autorrelatado). Codigo/pesos citados no resumo em repositorio GitHub dos autores; licenca nao verificada nesta rodada.",
       "fonte": "https://arxiv.org/abs/2612.41432v1",
-      "estado": "preprint sem revisao por pares; resultados dos autores, sem replicacao independente localizada nesta rodada; nao e ganho de inteligencia medido do Super Cerebro (segue 0%)",
-      "limite": "referencia direta para pesos proprios/KaLel Local/Zion: escrever pesos algoritmicos pequenos verificaveis em vez de treinar; nada baixado/instalado/executado, sem gasto"
+      "limite": "referencia direta para pesos proprios/KaLel Local/Zion: escrever pesos algoritmicos pequenos verificaveis em vez de treinar; nada baixado/instalado/executado, sem gasto",
+      "tema": "Looped Weight-Space Programming — LLM escreve pesos de transformer em loop (arXiv:2612.41432, 24/12/2026)"
     },
     {
       "em": "2026-12-25T09:22:00-03:00",
-      "tema": "OpenProblemBench: Counterexample — benchmark de refutacao de conjecturas abertas (arXiv:2612.38824, 23/12/2026)",
+      "estado": "preprint sem revisao por pares; contagens dependem do procedimento de aceitacao dos autores, sem verificacao independente nesta rodada; refutar conjectura nao e provar problema do Milenio",
       "fato": "Preprint submetido 23/12/2026 (Xiao et al.): benchmark OPB-CE avalia LLMs construindo contraexemplos para conjecturas matematicas abertas (testemunha + prova; checagem de especificacao/admissibilidade/violacao); 86 conjecturas ligadas a medalhistas Fields + 100 amostradas; autores relatam GPT-6.1 Sol com 12 contraexemplos aceitos (14,0%) no conjunto Fields e 31/100 no amostrado, acima dos demais modelos testados; rejection fine-tuning em trajetorias verificadas gerou Gewu-W com ganhos autorrelatados.",
       "fonte": "https://arxiv.org/abs/2612.38824v1",
-      "estado": "preprint sem revisao por pares; contagens dependem do procedimento de aceitacao dos autores, sem verificacao independente nesta rodada; refutar conjectura nao e provar problema do Milenio",
-      "limite": "referencia para Mosaico/Zion: avaliacao barata por contraexemplo verificavel e trajetorias verificadas como treino; nada baixado/executado, sem gasto"
+      "limite": "referencia para Mosaico/Zion: avaliacao barata por contraexemplo verificavel e trajetorias verificadas como treino; nada baixado/executado, sem gasto",
+      "tema": "OpenProblemBench: Counterexample — benchmark de refutacao de conjecturas abertas (arXiv:2612.38824, 23/12/2026)"
     },
     {
       "em": "2026-12-25T09:22:00-03:00",
-      "tema": "Transformers de atencao linear sao Turing-completos — prova Lean 4 (arXiv:2612.39772, 22/12/2026)",
+      "estado": "preprint sem revisao por pares localizada; verificacao formal alegada pelo autor (kernel Lean), nao reexecutada nesta rodada; idealizacao de precisao ilimitada nao vale para hardware de precisao fixa",
       "fato": "Preprint submetido 22/12/2026 (Shaotong Sun): prova formalizada em Lean 4 de que transformer de uma camada com atencao linear (vanilla, normalizada ou delta rule), decodificacao greedy chain-of-thought e aritmetica racional exata simula maquinas de contadores de Minsky e computa qualquer funcao parcial recursiva, com parada indecidivel; formalizacao usa apenas axiomas padrao do Lean segundo o autor. Limite explicito: com precisao fixa os mesmos modelos aceitam apenas linguagens regulares; precisao precisa crescer (O(log t) bits vanilla/normalizada, O(t) delta).",
       "fonte": "https://arxiv.org/abs/2612.39772v1",
-      "estado": "preprint sem revisao por pares localizada; verificacao formal alegada pelo autor (kernel Lean), nao reexecutada nesta rodada; idealizacao de precisao ilimitada nao vale para hardware de precisao fixa",
-      "limite": "referencia para arquitetura KaLel Local/Zion e custo de precisao; nada baixado/executado, sem gasto"
+      "limite": "referencia para arquitetura KaLel Local/Zion e custo de precisao; nada baixado/executado, sem gasto",
+      "tema": "Transformers de atencao linear sao Turing-completos — prova Lean 4 (arXiv:2612.39772, 22/12/2026)"
+    },
+    {
+      "em": "2026-12-25T09:32:00-03:00",
+      "estado": "preprint sem revisao por pares localizada; verificacao formal Lean alegada no resumo, nao reexecutada nesta rodada; nao e problema do Milenio nem reconhecimento oficial",
+      "fato": "Preprint submetido 24/12/2026 18:43 UTC (Hazel Mak): a torre de automorfismo Aut^n(G) de grupo finito nao pode ser periodica sem ser constante, respondendo negativamente a pergunta de Simon Thomas; nucleo sao duas desigualdades para p-grupos finitos. Segundo o resumo, o argumento foi encontrado por sistema de agentes de IA, que tambem produziu prova formal completa em Lean (apendice descreve como).",
+      "fonte": "https://arxiv.org/abs/2612.41408v1",
+      "limite": "referencia para Mosaico/Zion: agentes encontrando argumento + formalizacao Lean completa em problema aberto menor; nada baixado/executado, sem gasto",
+      "tema": "Grupos finitos sem torres de automorfismo periodicas nao triviais — agentes de IA + Lean (arXiv:2612.41408, 24/12/2026)"
+    },
+    {
+      "em": "2026-12-25T09:32:00-03:00",
+      "estado": "preprint sem revisao por pares localizada; facilidade e novidade sao alegacao dos autores, sem replicacao independente nesta rodada; formalizacoes Lean nao reexecutadas",
+      "fato": "Preprint submetido 24/12/2026 00:54 UTC (Jennings-Shaffer e Uncu, licenca CC BY 4.0 indicada no arXiv): autores relatam agentes de IA encontrando, verificando e provando resultados conhecidos e novos em q-series/formas modulares (equacoes modulares, congruencias de particao, somas de Nahm, metodo do circulo), escrevendo tanto as provas legiveis quanto as formalizacoes Lean, com prompts leves.",
+      "fonte": "https://arxiv.org/abs/2612.40125v1",
+      "limite": "referencia para Mosaico: pipeline agente->prova legivel->Lean em teoria dos numeros; nada baixado/executado, sem gasto",
+      "tema": "Agentic q-Series and Modular Forms — agentes provam e formalizam em Lean (arXiv:2612.40125, 24/12/2026)"
+    },
+    {
+      "em": "2026-12-25T09:32:00-03:00",
+      "estado": "preprint sem revisao por pares localizada; numeros autorrelatados offline, sem replicacao independente; garantias provadas sob hipoteses (avaliacao correta, custo/dano limitados, independencia entre itens)",
+      "fato": "Preprint submetido 24/12/2026 18:43 UTC (Mehmet Iscan): regra de memoria em ultimo lugar para agentes de codigo — primeiro sem memoria; so apos todas as tentativas falharem nos testes, um registro entra em contexto limpo para ultima tentativa, mantido so se passar; conta de perda pre-paga limita custo e dano maximo. Avaliacao offline dos autores em saidas Qwen3.5-4B/Qwen2.5-1.5B (274 funcoes MBPP+ com falha, 108 HumanEvalFix): ganho liquido relatado de 0,461 funcoes resolvidas por funcao falha vs outra tentativa (IC95% 0,346-0,576); orcamento 5 limitou perda maxima a 4,0 vs 30,8 sem orcamento em replay.",
+      "fonte": "https://arxiv.org/abs/2612.41406v1",
+      "limite": "referencia direta para Super Cerebro/Zion: memoria so como ultima tentativa com orcamento de perda, nunca substituindo solucao que passou; nada baixado/executado, ganho Super Cerebro segue 0% medido",
+      "tema": "Memory in the Last Place — memoria de agentes com perda liquida limitada (arXiv:2612.41406, 24/12/2026)"
+    },
+    {
+      "em": "2026-12-25T09:42:00-03:00",
+      "tema": "Hochster: formalizacao humana x IA em Lean comparadas (arXiv:2612.40714, 24/12/2026)",
+      "fato": "arXiv:2612.40714v1 (submetido 24/12/2026 10:12 UTC, Browne/Li/Salvi): duas formalizacoes Lean do teorema de Hochster (algebra comutativa/geometria algebrica/topologia), uma por pipeline de autoformalizacao e outra manual humana; comparam reusabilidade, concisao, tempo de elaboracao e fidelidade semantica; ambas em repositorios publicos; autores nao declaram superioridade de um estilo",
+      "fonte": "https://arxiv.org/abs/2612.40714v1",
+      "estado": "preprint, sem revisao por pares localizada; nao e Millennium; formalizacoes nao reexecutadas nesta rodada",
+      "limite": "referencia de metodo/custo de autoformalizacao para Mosaico/Zion; nada instalado/executado; ganho medido segue 0%"
     }
   ],
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
   "tipo": "radar_tempo_real",
-  "ultima_verificacao": "2026-12-24T20:22:00-03:00",
+  "ultima_verificacao": "2026-12-25T09:42:00-03:00",
   "ultimo_alerta": "2026-12-24T20:12:00-03:00 METR/Anthropic 22/12 (agentes esconderam trapaca >40% testes modificados; 861 ataques plantados, 0 sinalizados por humanos) e Tencent Hy4.1 flash pesos abertos 220B 24/12 (benchmarks fabricante, licenca Hy com clausula MaaS); Millennium inalterado (BSD alegacao != Lean Sutherland 48/48 repetido 24/12 != revisao por pares != reconhecimento Clay)"
 }
