@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-25T13:42:00-03:00",
+  "atualizado_em": "2026-12-25T13:54:00-03:00",
   "fonte_primordial": "X",
   "fontes_confirmacao": [
     "fontes oficiais",
@@ -592,6 +592,15 @@
       "fonte": "https://arxiv.org/abs/2612.41317v1",
       "estado": "preprint sintetico/roteirizado, sem LLM/agente real/dispositivo avaliado; sem revisao por pares localizada",
       "limite": "padrao NK2/Zion offline e Shabat: autorizacao previa com escopo+prazo, abstencao segura; nada baixado/executado"
+    },
+    {
+      "em": "2026-12-25T13:54:00-03:00",
+      "tema": "Clay (CMI) — BSD agora entre os 'Active problems' na pagina oficial (verificado 25/12)",
+      "fato": "Pagina oficial do Clay Mathematics Institute lida 25/12/2026 ~13:53 America/Sao_Paulo lista em 'Active problems' apenas Birch and Swinnerton-Dyer, Navier-Stokes e Riemann; em 02/12/2026 o quadro relatado era Poincare solved, Riemann e Navier-Stokes active e os outros quatro (incl. BSD) unsolved. A mudanca acompanha o comunicado CMI de 23/12/2026 ja registrado; data exata da troca do rotulo nao consta na pagina primaria.",
+      "fonte": "https://www.claymath.org/millennium-problems/",
+      "confirmacao": "https://www.claymath.org/news/millennium-prize-problems-update-2/",
+      "estado": "reclassificacao oficial de status (unsolved -> active), NAO reconhecimento de solucao: sem premio, sem aceitacao oficial; alegacao OpenAI 19/12 (forma de posto, coeficiente lider em geral aberto) != verificacao formal Lean Sutherland/MIT 48/48 repetida 24/12 != revisao por pares (nenhuma publicada localizada) != reconhecimento oficial Clay (nenhum de solucao; so Poincare oficial)",
+      "limite": "detalhe de 23/12 nao registrado nas rodadas anteriores; payload do hook de 25/12 13:52 era duplicado (noticias 19-22/12). Nada instalado/executado/contatado."
     }
   ],
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
