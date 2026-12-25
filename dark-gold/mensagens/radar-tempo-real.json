@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-25T13:12:00-03:00",
+  "atualizado_em": "2026-12-25T13:42:00-03:00",
   "fonte_primordial": "X",
   "fontes_confirmacao": [
     "fontes oficiais",
@@ -536,6 +536,62 @@
       "fonte": "https://arxiv.org/abs/2612.41017v1",
       "estado": "preprint, sem revisao por pares localizada; numeros autorrelatados, sem replicacao independente localizada",
       "limite": "padrao abstrato para debate/verificacao entre agentes Zion em vez de trajetorias completas; nada baixado/instalado, licenca nao lida"
+    },
+    {
+      "em": "2026-12-25T13:22:00-03:00",
+      "tema": "Memory Is Not Permission / ATLAS-Scope — memoria nao e permissao",
+      "fato": "arXiv:2612.40629v1 (24/12 09:04 UTC): memoria de longo prazo envenenada/obsoleta pode dirigir argumentos sensiveis de tool calls; ATLAS-Scope separa conteudo de memoria de autoridade executavel com recibos de autorizacao por argumento; autores relatam UTCS medio 0,84% e BTS 95,56% em 10 paineis/5 modelos",
+      "fonte": "https://arxiv.org/abs/2612.40629v1",
+      "estado": "preprint, sem revisao por pares localizada; numeros autorrelatados, sem replicacao independente",
+      "limite": "padrao abstrato Zion/Dark Gold: memoria informa, autorizacao autenticada decide argumento sensivel; nada baixado/instalado"
+    },
+    {
+      "em": "2026-12-25T13:22:00-03:00",
+      "tema": "Cross-Carrier Composition Attacks — skills+memoria+MCP",
+      "fato": "arXiv:2612.41397v1 (24/12 18:37 UTC): dois componentes de carriers diferentes (skills, memoria, MCP) passam isolados na revisao e violam fronteira juntos; CrossCraft autores relatam 50,8% sucesso em modelo held-out, evasao de detectores por carrier, queda 2,8pp na tarefa original",
+      "fonte": "https://arxiv.org/abs/2612.41397v1",
+      "estado": "preprint, sem revisao por pares localizada; numeros autorrelatados",
+      "limite": "auditar combinacao skill+memoria+MCP em Zion, nao so cada peca; nada baixado/instalado, licencas nao lidas"
+    },
+    {
+      "em": "2026-12-25T13:32:00-03:00",
+      "tema": "Auth2State — privacidade/autorizacao na memoria de agentes",
+      "fato": "arXiv:2612.40465v1 (24/12 07:16 UTC): benchmark 60 personas sinteticas/491 fatos/72 eventos de ciclo de vida deriva estado de memoria permitido pela autorizacao evolutiva; autores: decisoes explicitas quase exatas no replay, mas ingestao padrao Mem0 37-57 pontos menos conforme em privacidade (9 modelos)",
+      "fonte": "https://arxiv.org/abs/2612.40465v1",
+      "estado": "preprint, sem revisao por pares localizada; numeros autorrelatados, personas sinteticas, sem replicacao independente",
+      "limite": "padrao Zion/Dark Gold: auditar estado armazenado e respostas futuras contra autorizacao, nao so decisao pontual; nada baixado/instalado, licenca nao lida"
+    },
+    {
+      "em": "2026-12-25T13:32:00-03:00",
+      "tema": "SQCAD — autorizacao persistente com escopo/linhagem",
+      "fato": "arXiv:2612.40302v1 (24/12 04:38 UTC): formaliza autorizacao persistente como decisao sequencial; regra binaria sobre escalar incorre em arrependimento inevitavel; SQCAD qualifica escopo/autorizacao/acesso/recuperacao com linhagem; autores: erro LifecycleBench 8,05->7,50, piso de informacao 1,72->0,063 com linhagem",
+      "fonte": "https://arxiv.org/abs/2612.40302v1",
+      "estado": "preprint, sem revisao por pares localizada; numeros autorrelatados",
+      "limite": "memoria Zion: manter escopo+linhagem+autorizacao por registro, nao so utilidade; nada baixado/instalado, licenca nao lida"
+    },
+    {
+      "em": "2026-12-25T13:42:00-03:00",
+      "tema": "DuplexOne — voz full-duplex + ferramentas + GUI numa politica so (arXiv:2612.40869, 24/12/2026)",
+      "fato": "arXiv:2612.40869v1 (24/12 12:08 UTC): modelo multimodal 9.5B unifica fala continua, tela ao vivo, invocacao de ferramentas e controle GUI em linha do tempo real; autores relatam Full-Duplex-Bench v3 55% Pass@1/94,8% Tool F1 e DuplexCUA-Ubuntu 56,1% sucesso (834 episodios), latencia 2,3-3,9x menor que cascata/foreground-background",
+      "fonte": "https://arxiv.org/abs/2612.40869v1",
+      "estado": "preprint, sem revisao por pares localizada; numeros autorrelatados, sem replicacao independente",
+      "limite": "referencia KaLel Local/avatar/voz; nada baixado/instalado, licenca de pesos/codigo nao verificada"
+    },
+    {
+      "em": "2026-12-25T13:42:00-03:00",
+      "tema": "RSIBench — agentes melhorando o proprio harness (arXiv:2612.41450, 24/12/2026)",
+      "fato": "arXiv:2612.41450v1 (24/12 18:59 UTC): 7 modelos, pesos fixos, revisam harness Pi aberto em 5 rodadas, 100 tarefas (treino/held-out); autores relatam lift held-out Claude Opus 5 +8,33pp, GPT-5.5 +0,55pp com -8,33pp em Science held-out apesar de ganho no treino",
+      "fonte": "https://arxiv.org/abs/2612.41450v1",
+      "estado": "preprint, sem revisao por pares localizada; autorrelatado, sem replicacao independente; ganho so vale em held-out",
+      "limite": "padrao Zion/Super Cerebro: auto-melhoria de harness/skills so com selecao em treino e prova held-out; nada baixado/executado, licenca nao verificada"
+    },
+    {
+      "em": "2026-12-25T13:42:00-03:00",
+      "tema": "Policy leases — agente desconectado com estado obsoleto (arXiv:2612.41317, 24/12/2026)",
+      "fato": "arXiv:2612.41317v1 (24/12 17:45 UTC): leases de politica com prazo e compromisso imposto por autoridade, nao veredito em cache; simulacao roteirizada 720 propostas: 92 ALLOW/183 DENY certificados, zero autorizacao falsa; cache obsoleto deu 136 false allows (autores)",
+      "fonte": "https://arxiv.org/abs/2612.41317v1",
+      "estado": "preprint sintetico/roteirizado, sem LLM/agente real/dispositivo avaliado; sem revisao por pares localizada",
+      "limite": "padrao NK2/Zion offline e Shabat: autorizacao previa com escopo+prazo, abstencao segura; nada baixado/executado"
     }
   ],
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
