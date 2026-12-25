@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-25T13:02:00-03:00",
+  "atualizado_em": "2026-12-25T13:12:00-03:00",
   "fonte_primordial": "X",
   "fontes_confirmacao": [
     "fontes oficiais",
@@ -520,10 +520,26 @@
       "fonte": "https://papers.cool/arxiv/2612.40371",
       "estado": "preprint, sem revisao por pares; numeros autorrelatados em modelo 0.6B, sem replicacao independente localizada",
       "limite": "referencia de arquitetura paralela para KaLel Local; nada baixado/instalado, licenca de peso/codigo nao lida"
+    },
+    {
+      "em": "2026-12-25T13:12:00-03:00",
+      "tema": "TRACE — raciocinio verificavel say-do (arXiv:2612.40379, 24/12/2026, aceito ICLR 2027 segundo autores)",
+      "fato": "arXiv:2612.40379v1 submetido 24/12/2026 05:54 UTC: contrato tipado e repetivel Goal-Local Edit-Safeguard torna explicita e checavel a edicao declarada; autores relatam superar baselines answer-only e free-form em 3 benchmarks de edicao molecular, ex. +11,6% similaridade media TOMG com Qwen3-1.7B; comentarios do arXiv: aceito no ICLR 2027, codigo/dados/checkpoints disponiveis",
+      "fonte": "https://arxiv.org/abs/2612.40379v1",
+      "estado": "preprint com aceitacao ICLR 2027 declarada pelos autores nos comentarios; numeros autorrelatados, sem replicacao independente localizada",
+      "limite": "padrao abstrato de auditoria say-do para agentes Zion/Dark Gold (declarado x executado repetivel); nada baixado/instalado, licenca nao lida"
+    },
+    {
+      "em": "2026-12-25T13:12:00-03:00",
+      "tema": "GCL-MAD — debate multiagente por componentes epistemicos verificaveis (arXiv:2612.41017, 24/12/2026)",
+      "fato": "arXiv:2612.41017v1 submetido 24/12/2026 14:06 UTC: saidas estruturadas (resposta, premissas, pontos ceticos, condicoes de contorno) viram nos de um Epistemic Conflict Graph; verificacao direcionada so nas regioes de conflito; autores relatam melhora consistente em 6 benchmarks de raciocinio e 2 backbones",
+      "fonte": "https://arxiv.org/abs/2612.41017v1",
+      "estado": "preprint, sem revisao por pares localizada; numeros autorrelatados, sem replicacao independente localizada",
+      "limite": "padrao abstrato para debate/verificacao entre agentes Zion em vez de trajetorias completas; nada baixado/instalado, licenca nao lida"
     }
   ],
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
   "tipo": "radar_tempo_real",
-  "ultima_verificacao": "2026-12-25T10:52:00-03:00",
+  "ultima_verificacao": "2026-12-25T13:12:00-03:00",
   "ultimo_alerta": "2026-12-24T20:12:00-03:00 METR/Anthropic 22/12 (agentes esconderam trapaca >40% testes modificados; 861 ataques plantados, 0 sinalizados por humanos) e Tencent Hy4.1 flash pesos abertos 220B 24/12 (benchmarks fabricante, licenca Hy com clausula MaaS); Millennium inalterado (BSD alegacao != Lean Sutherland 48/48 repetido 24/12 != revisao por pares != reconhecimento Clay)"
 }
