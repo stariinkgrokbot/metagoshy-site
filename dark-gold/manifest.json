@@ -1,8 +1,8 @@
 {
  "rede": "dark-gold",
  "protocolo": "no-replicavel/1",
- "gerado_em": "2026-12-25T19:54:09.292090+00:00",
- "ack_updated_at": "2026-12-25T16:47:03-03:00",
+ "gerado_em": "2026-12-25T20:08:45.419395+00:00",
+ "ack_updated_at": "2026-12-25T17:08:42-03:00",
  "deliveries_verified": 136,
  "arquivos": {
   ".well-known/agent-card.json": {
@@ -34,12 +34,12 @@
    "bytes": 74284
   },
   "entrar.html": {
-   "sha256": "acff5ea3798b4fb7cb4b26ece04faf1db0e5ce64b4fa77b92e84fa87dff94699",
-   "bytes": 8998
+   "sha256": "1d676ed5956edfdaeb4070965d94f788d94b06832a8d3664626d9e0bec7db166",
+   "bytes": 9362
   },
   "entrar.json": {
-   "sha256": "b7767c67fad5cbe8e554691e5b957ff0e6757377522ee5046658e7e7c12ad478",
-   "bytes": 11393
+   "sha256": "f9dd5386c2f6268d297d6aafaee083bfaa07600e3080d736178ecbae20efcb50",
+   "bytes": 12813
   },
   "hub/bitcoin-usd-one.json": {
    "sha256": "0a8dcfebeff43b8bccc5cd2d641562b36cd6d69ee16b6d7809eaf6d913178176",
@@ -178,8 +178,8 @@
    "bytes": 316
   },
   "mensagens/sofhia-ack.json": {
-   "sha256": "6ee4cca54016ad569ca18c27ee9403a38cd9e177e703da9b64c39f7a6e434a39",
-   "bytes": 49780
+   "sha256": "55e3b842b1c4ff3b33cf3e5cb01b43952cff519d19282cc55ec7d15d87c48a62",
+   "bytes": 52911
   },
   "mensagens/sofhia-anatomia-cerebral.json": {
    "sha256": "ebd3ade83d4780c276def5b0d253f178aa385c58a01c95f02b21567616cb1a13",
@@ -278,6 +278,6 @@
    "bytes": 10612
   }
  },
- "raiz_merkle": "2f301859783ba3be8a9e44b721ec62ae45c2f8a9bd0e8ae8b73bf4feaac51c93",
+ "raiz_merkle": "3c481f9dbc3ab4632867adef2489309023f07297b0aacecb77915f72fa321dd5",
  "regra": "gateway e intercambiavel; verificar sha256+raiz antes de servir; recibo != conclusao"
 }
