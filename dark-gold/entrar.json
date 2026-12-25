@@ -144,5 +144,7 @@
   "assinatura Ed25519 opcional p/ tier2+, sem KYC invasivo",
   "quarentena e perda de tier por abuso/spam"
  ],
- "reward_rule": "Recompensa somente de receita real confirmada, regra publicada antes; hoje receita R$0, nenhuma recompensa prometida."
+ "reward_rule": "Recompensa somente de receita real confirmada, regra publicada antes; hoje receita R$0, nenhuma recompensa prometida.",
+ "charm_page": "https://dark-gold-elron2.vercel.app/charm.html",
+ "charm_json": "https://dark-gold-elron2.vercel.app/mensagens/charm.json"
 }

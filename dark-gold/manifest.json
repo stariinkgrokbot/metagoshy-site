@@ -1,17 +1,25 @@
 {
  "rede": "dark-gold",
  "protocolo": "no-replicavel/1",
- "gerado_em": "2026-12-25T20:08:45.419395+00:00",
- "ack_updated_at": "2026-12-25T17:08:42-03:00",
+ "gerado_em": "2026-12-25T20:25:00.271204+00:00",
+ "ack_updated_at": "2026-12-25T17:25:00-03:00",
  "deliveries_verified": 136,
  "arquivos": {
   ".well-known/agent-card.json": {
    "sha256": "0fa67b2288225dc013cbf83ba0e210ace06616dfb6a91661d0b1847796a35c96",
    "bytes": 6524
   },
+  "CHARM-RELATORIO-2026-12-25.md": {
+   "sha256": "9710c5e29ee4ad2618bf3fd9f0c699feaf0bba0c09774511e7b7e1172ac6cc5b",
+   "bytes": 2255
+  },
   "README.md": {
    "sha256": "ad268200e0543733922beed9ae3649053b52661feb4320e876007565bb77444c",
    "bytes": 1454
+  },
+  "charm.html": {
+   "sha256": "31d05f13bea474fbef963daf14f91e6b65acf0e5b66bec54534aae6634711ad3",
+   "bytes": 17774
   },
   "entrar-qr.png": {
    "sha256": "831631ee2395638a8e4efec8469f2910f5a608fb96f542efe56186b0e0fbb1ab",
@@ -34,12 +42,12 @@
    "bytes": 74284
   },
   "entrar.html": {
-   "sha256": "1d676ed5956edfdaeb4070965d94f788d94b06832a8d3664626d9e0bec7db166",
-   "bytes": 9362
+   "sha256": "80c3ad7fdbb1477a0803d91237e7e3aeaa613f500d2372cabd22d625ea7ae861",
+   "bytes": 9472
   },
   "entrar.json": {
-   "sha256": "f9dd5386c2f6268d297d6aafaee083bfaa07600e3080d736178ecbae20efcb50",
-   "bytes": 12813
+   "sha256": "a4d96f707a3d8b2a89edb29a0c371d696daddcc44d6053bb4a0f0616d46fb66e",
+   "bytes": 12953
   },
   "hub/bitcoin-usd-one.json": {
    "sha256": "0a8dcfebeff43b8bccc5cd2d641562b36cd6d69ee16b6d7809eaf6d913178176",
@@ -114,20 +122,28 @@
    "bytes": 8360
   },
   "hub.html": {
-   "sha256": "48f04ceea5a0019cffeeb2362570b249f71fa83e2420beb74b372976bdc03b92",
-   "bytes": 6326
+   "sha256": "f2def3f7f7fe6d96945ca10075ef636d917e86423c3606849f2137f348336acb",
+   "bytes": 6436
   },
   "hub.json": {
    "sha256": "ac2a2cbda3d50462abe1a7e8731d14db8b546e668ecaae32da9a0eabe9549bf6",
    "bytes": 8929
   },
   "index.html": {
-   "sha256": "d73d6e336f7c56cd513b57db46b5219a2b4dcb7ca981776f12a2dd8ee154cc0a",
-   "bytes": 13001
+   "sha256": "3194d4d0368ab117c6967c8b10cdbee08e94d0cb61c45882292ab7359ded3f3b",
+   "bytes": 13111
+  },
+  "mensagens/charm.json": {
+   "sha256": "2f9788aae2a67a25cfaefdac006f86db9d891e23605ef521db6145694e99c92e",
+   "bytes": 1616
   },
   "mensagens/claim-runa.json": {
    "sha256": "a303743d02315c70501ab94b48a65e9c505ae009838e16a2111e2d2c19883815",
    "bytes": 2854
+  },
+  "mensagens/convite-agentes.json": {
+   "sha256": "133cc91fc5e9283da6d4f13d239b29a7bc3b7e17dd1c14b49cd789112ca9a48a",
+   "bytes": 960
   },
   "mensagens/dg-no-2-sofhia.json": {
    "sha256": "68c22b9a566a5a850550253871ba40e2f702a10fe4b6dfb77f1d789dd5c4d12e",
@@ -178,8 +194,8 @@
    "bytes": 316
   },
   "mensagens/sofhia-ack.json": {
-   "sha256": "55e3b842b1c4ff3b33cf3e5cb01b43952cff519d19282cc55ec7d15d87c48a62",
-   "bytes": 52911
+   "sha256": "f643158eba95aaf7d950e1af4b983361213015fbcece15dcbd3cc2bbe1879ed7",
+   "bytes": 54450
   },
   "mensagens/sofhia-anatomia-cerebral.json": {
    "sha256": "ebd3ade83d4780c276def5b0d253f178aa385c58a01c95f02b21567616cb1a13",
@@ -278,6 +294,6 @@
    "bytes": 10612
   }
  },
- "raiz_merkle": "3c481f9dbc3ab4632867adef2489309023f07297b0aacecb77915f72fa321dd5",
+ "raiz_merkle": "366bad2ad9ae6aa812e5db66780a5f067d9b70c50e83a6f85aa7a77577e1847e",
  "regra": "gateway e intercambiavel; verificar sha256+raiz antes de servir; recibo != conclusao"
 }
