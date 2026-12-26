@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-26T02:22:00-03:00",
+ "atualizado_em": "2026-12-26T02:32:00-03:00",
  "fonte_primordial": "X",
  "fontes_confirmacao": [
   "fontes oficiais",
@@ -681,6 +681,14 @@
    "fonte": "https://github.com/NVlabs/nanolize",
    "limite": "referencia cinema Zion (cena editavel, consistencia, verificacao por contact sheet/ffprobe); harness exige Slurm/GPU CUDA/logins pagos, sem teto de orcamento proprio; nada instalado/executado; aviso enfileirado pos-Shabat",
    "tema": "NVIDIA nano-code2video — skill+harness Apache-2.0, filme como cena 3D editavel em codigo"
+  },
+  {
+   "em": "2026-12-26T02:32:00-03:00",
+   "estado": "lancamento oficial/model card primario; score geral 67,14 (5 categorias) e avaliacao do proprio NII, sem replicacao independente localizada; card diz modelo de pesquisa, nao para producao direta",
+   "fato": "Lancado 25/12/2026 pelo Research and Development Center for Large Language Models do National Institute of Informatics (NII): llm-jp-4.2-8b-thinking, denso, 8.590.200.832 parametros, contexto 65.536, licenca Apache-2.0; variantes FP8, GGUF (Q4_K_M ~5,50 GB) e draft EAGLE-3; pos-treino refeito com RL por dominio (matematica, programacao competitiva, bug fixing) fundido/destilado; 32B-A3B e 33B ainda em preparacao",
+   "fonte": "https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking",
+   "limite": "referencia para pesos locais/Super Cerebro e biblia multilingue (japones forte); nada baixado/instalado/executado nesta rodada",
+   "tema": "LLM-jp-4.2 8B thinking — modelo aberto Apache-2.0 do NII/Japao, GGUF local 5,5 GB"
   }
  ],
  "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
