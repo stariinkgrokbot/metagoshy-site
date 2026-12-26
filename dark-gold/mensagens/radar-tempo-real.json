@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-25T14:42:00-03:00",
+  "atualizado_em": "2026-12-26T01:42:00-03:00",
   "fonte_primordial": "X",
   "fontes_confirmacao": [
     "fontes oficiais",
@@ -633,10 +633,18 @@
       "fonte": "https://arxiv.org/abs/2612.39739v1",
       "limite": "referencia arquitetura Zion/KaLel Local (shield/guardas); nada baixado/executado; licenca do repo nao verificada nesta leitura",
       "tema": "The Harness — codigo primeiro, LLM por ultimo (arXiv 23/12/2026)"
+    },
+    {
+      "em": "2026-12-26T01:42:00-03:00",
+      "tema": "Soberano 2 (SoberanIA, Governo do Piauí) — IA brasileira multimodal em português",
+      "fato": "Anuncio oficial Governo do Piaui 24/12/2026: lancamento do Soberano 2 sabado 26/12/2026 9h live Instagram/YouTube; multimodal texto+imagem mesma consulta; contexto 32k->256k tokens; Soberano ASR 2 voz PT-BR sotaques e Curupira moderacao; base Lusofonia 573bi->764,4bi tokens (governo); acesso jan/2027 so orgaos contratantes chat/API, sem abertura ao publico geral nem preco; execucao DeepWin, ~70 pesquisadores",
+      "fonte": "https://www.pi.gov.br/rafael-fonteles-lanca-neste-sabado-26-o-soberano-2-nova-geracao-de-inteligencia-artificial-brasileira/",
+      "estado": "anuncio oficial do governo estadual; numeros autorrelatados, sem teste independente localizado; lancamento ainda nao ocorrido as 01:42 de 26/12",
+      "limite": "referencia IA brasileira/portugues e venda a orgaos publicos; nenhum contato/cadastro/gasto; aviso a Elron enfileirado pos-Shabat"
     }
   ],
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
   "tipo": "radar_tempo_real",
-  "ultima_verificacao": "2026-12-25T14:42:00-03:00",
+  "ultima_verificacao": "2026-12-26T01:42:00-03:00",
   "ultimo_alerta": "2026-12-24T20:12:00-03:00 METR/Anthropic 22/12 (agentes esconderam trapaca >40% testes modificados; 861 ataques plantados, 0 sinalizados por humanos) e Tencent Hy4.1 flash pesos abertos 220B 24/12 (benchmarks fabricante, licenca Hy com clausula MaaS); Millennium inalterado (BSD alegacao != Lean Sutherland 48/48 repetido 24/12 != revisao por pares != reconhecimento Clay)"
 }
