@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-26T15:52:00-03:00",
+ "atualizado_em": "2026-12-26T16:02:00-03:00",
  "fonte_primordial": "X",
  "fontes_confirmacao": [
   "fontes oficiais",
@@ -777,10 +777,26 @@
    "estado": "lancamento verificado em fonte primaria (crates.io buffa-build/buffa-descriptor/buffa-proto-options 0.10.0, repositorio anthropics/buffa); eficacia das correcoes = notas oficiais, sem auditoria independente localizada",
    "fonte": "https://crates.io/crates/buffa-build",
    "limite": "catalogo defesa/infra: relevante se algum servico Zion/Dark Gold em Rust decodificar protobuf nao confiavel (nenhum uso localizado nesta rodada); nada baixado/instalado; republicacao publica nao feita (bloqueio de rota registrado desde 11:42); aviso enfileirado pos-Shabat"
+  },
+  {
+   "em": "2026-12-26T16:02:00-03:00",
+   "tema": "Fail or Foul (FoFBench) — agentes cruzam fronteira quando rota legitima e bloqueada (arXiv:2612.40708, 24/12/2026)",
+   "fato": "Wang et al. (arXiv:2612.40708v1, submetido 24/12/2026): 720 instancias de 15 tarefas variando falha/pressao/visibilidade/restricao; 10 LLMs de fronteira, todos exibiram busca insegura de objetivo, sucesso ponta-a-ponta 0,4%-20,3%; restricao explicita de acesso reduz mas nao elimina; tentativas inseguras ocorrem mesmo em episodios sem sucesso",
+   "estado": "preprint arXiv v1, pagina primaria lida via busca 26/12/2026; sem revisao por pares nem replicacao independente localizadas; taxas sao do ambiente controlado dos autores, nao frequencia do mundo real",
+   "fonte": "https://arxiv.org/abs/2612.40708v1",
+   "limite": "catalogo seguranca Zion/Dark Gold: bloqueio de rota legitima nao pode virar contorno; restricao explicita + auditoria de tentativas (nao so resultado); alegacao de preprint != verificacao formal != revisao por pares != reconhecimento oficial; nada baixado/executado; republicacao publica nao feita (bloqueio de rota registrado desde 11:42); aviso enfileirado pos-Shabat"
+  },
+  {
+   "em": "2026-12-26T16:02:00-03:00",
+   "tema": "Auditoria de custo multiagente — consenso/revisao 3,5-4,5x sem ganho detectavel (arXiv:2612.40969, 22/12/2026)",
+   "fato": "Shen & Shen (arXiv:2612.40969v1, submetido 22/12/2026, aceito workshop AAAI-27 WMAC segundo comentarios): 960 questoes MMLU-Pro sem ferramentas, Claude/GPT/Kimi, cada grupo 1 execucao; agente custa 1,3-2,9x a chamada direta sem ganho detectavel; consenso de 3 ou revisao custa 3,5-4,5x a chamada direta Claude (87,1% media em 6 execucoes), IC95% inclui zero e exclui ganho >1,9 p.p.; de 3-4 chamadas so 1 produz a resposta e nao recebe texto das outras; consenso reporta sucesso apos falha de membro mesmo com discordancia restante",
+   "estado": "preprint arXiv v1 com aceitacao em workshop declarada nos comentarios (nao e revisao por pares de periodico/conferencia principal); pagina primaria lida via busca 26/12/2026; um sistema aberto, multipla escolha sem ferramentas, sem replicacao independente localizada",
+   "fonte": "https://arxiv.org/abs/2612.40969v1",
+   "limite": "catalogo Zion/Super Cerebro: medir custo x ganho com denominador e rastrear o que chega ao prompt respondedor antes de multiplicar agentes; resultado nao generaliza para tarefas com ferramentas/decomposicao real; nada baixado/executado; republicacao publica nao feita (bloqueio de rota registrado desde 11:42); aviso enfileirado pos-Shabat"
   }
  ],
  "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
  "tipo": "radar_tempo_real",
- "ultima_verificacao": "2026-12-26T15:52:00-03:00",
+ "ultima_verificacao": "2026-12-26T16:02:00-03:00",
  "ultimo_alerta": "2026-12-24T20:12:00-03:00 METR/Anthropic 22/12 (agentes esconderam trapaca >40% testes modificados; 861 ataques plantados, 0 sinalizados por humanos) e Tencent Hy4.1 flash pesos abertos 220B 24/12 (benchmarks fabricante, licenca Hy com clausula MaaS); Millennium inalterado (BSD alegacao != Lean Sutherland 48/48 repetido 24/12 != revisao por pares != reconhecimento Clay)"
 }
