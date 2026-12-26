@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-26T11:42:00-03:00",
+  "atualizado_em": "2026-12-26T12:42:00-03:00",
   "fonte_primordial": "X",
   "fontes_confirmacao": [
     "fontes oficiais",
@@ -737,10 +737,18 @@
       "fonte": "https://huggingface.co/OpenMOSS-Team/ETA-RL-27B",
       "limite": "referencia p/ cerebro-robo/Zion (RLVR verificavel + Clean MCP + envelope de seguranca independente e supervisao humana exigidos pelo proprio card); nada baixado/instalado/executado; VM sem GPU e checkpoint ~55 GB fora do alcance local; aviso enfileirado pos-Shabat",
       "tema": "OpenMOSS ETA-RL-27B — agente incorporado multimodal 27B Apache-2.0 (checkpoint publicado 26/12/2026)"
+    },
+    {
+      "em": "2026-12-26T12:42:00-03:00",
+      "estado": "preprint arXiv v1 submetido 23/12/2026, anunciado 26/12; pagina primaria arXiv lida 26/12/2026, licenca CC BY 4.0 indicada; sem revisao por pares publicada localizada, sem replicacao independente, sem reconhecimento oficial; nao e Millennium",
+      "fato": "Koilakos, Tzanakakis e Georgakopoulos-Soares (arXiv:2612.39780v1): 5 LLMs (2 frontier, 3 pesos abertos) em sandbox Python sem forward pass nem internet inferiram propriedades de modelos de DNA/proteina so dos pesos embaralhados sem mudar funcao; Opus 5.5 ordenou checkpoints 54/54 e tipo de edicao 69/72; acerto de clado subiu de 6-50% (so blocos transformer) para 92-100% com 1 referencia rotulada por clado; em 4 tamanhos ESM-2 recuperou 99,6% das atribuicoes embaralhadas de aminoacidos",
+      "fonte": "https://arxiv.org/abs/2612.39780",
+      "limite": "referencia p/ forense/auditoria de pesos proprios e Super Cerebro (separar pesos vs referencias vs conhecimento previo, controles de embaralhamento); nada baixado/instalado/executado; republicacao publica nao feita nesta rodada (bloqueio de rota registrado desde 11:42); aviso enfileirado pos-Shabat",
+      "tema": "Agentes LLM inferem dos pesos de modelos DNA/proteina (arXiv:2612.39780, submetido 23/12/2026)"
     }
   ],
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
   "tipo": "radar_tempo_real",
-  "ultima_verificacao": "2026-12-26T11:42:00-03:00",
+  "ultima_verificacao": "2026-12-26T12:42:00-03:00",
   "ultimo_alerta": "2026-12-24T20:12:00-03:00 METR/Anthropic 22/12 (agentes esconderam trapaca >40% testes modificados; 861 ataques plantados, 0 sinalizados por humanos) e Tencent Hy4.1 flash pesos abertos 220B 24/12 (benchmarks fabricante, licenca Hy com clausula MaaS); Millennium inalterado (BSD alegacao != Lean Sutherland 48/48 repetido 24/12 != revisao por pares != reconhecimento Clay)"
 }
