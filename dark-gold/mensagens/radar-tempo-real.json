@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-26T12:42:00-03:00",
+  "atualizado_em": "2026-12-26T15:42:00-03:00",
   "fonte_primordial": "X",
   "fontes_confirmacao": [
     "fontes oficiais",
@@ -745,10 +745,26 @@
       "fonte": "https://arxiv.org/abs/2612.39780",
       "limite": "referencia p/ forense/auditoria de pesos proprios e Super Cerebro (separar pesos vs referencias vs conhecimento previo, controles de embaralhamento); nada baixado/instalado/executado; republicacao publica nao feita nesta rodada (bloqueio de rota registrado desde 11:42); aviso enfileirado pos-Shabat",
       "tema": "Agentes LLM inferem dos pesos de modelos DNA/proteina (arXiv:2612.39780, submetido 23/12/2026)"
+    },
+    {
+      "em": "2026-12-26T15:42:00-03:00",
+      "estado": "preprint arXiv v1 submetido 24/12/2026 18:21 UTC, pagina primaria arXiv lida via busca 26/12/2026; benchmarks sao alegacao dos autores (KlingAI Research), sem revisao por pares publicada localizada, sem replicacao independente, sem codigo/pesos publicos localizados; nao e Millennium",
+      "fato": "RSI-Galaxy (arXiv:2612.41368v1, Yingxin Li e 10 outros): Evolve/Scale/Internalize de harness de agente; agrega 1.000+ servicos MCP open-source em 10.000+ tarefas verificaveis; internalizado em Qwen3.6-27B alega media 64,93 vs 56,55 Static Pass@4 em MCPMark Verified/AutomationBench/SkillsBench (79,53/52,33/62,92)",
+      "fonte": "https://arxiv.org/abs/2612.41368v1",
+      "limite": "referencia de padrao p/ Zion/Super Cerebro (harness por tarefa + destilacao de traces verificados, denominador sempre); comparacao nao igualada em checkpoint/compute segundo revisao adversarial secundaria 26/12; nada baixado/instalado/executado; republicacao publica nao feita nesta rodada (bloqueio de rota registrado desde 11:42); aviso enfileirado pos-Shabat",
+      "tema": "RSI-Galaxy — harness de agentes sobre 1.000+ MCP destilado em Qwen3.6-27B (arXiv:2612.41368, 24/12/2026)"
+    },
+    {
+      "em": "2026-12-26T15:42:00-03:00",
+      "estado": "preprint arXiv v1 submetido 20/12/2026 21:05 UTC, pagina primaria arXiv lida via busca 26/12/2026; sem revisao por pares, sem prova Lean, sem reacao de especialista localizada ate 26/12; nao e Millennium",
+      "fato": "Fischer, Jin, Polak e Uznanski (arXiv:2612.33667v1): algoritmo deterministico O(n^(3/2-epsilon)) p/ Text-to-Pattern Hamming Distances, quebrando barreira n^1,5 de Abrahamson-Kosaraju 1987; autores declaram resultado principal obtido com ChatGPT Astra 6 (3 consultas independentes, provas diferentes) e assumem responsabilidade; epsilon sem valor, ganho teorico pequeno",
+      "fonte": "https://arxiv.org/abs/2612.33667v1",
+      "limite": "catalogo matematica/IA: alegacao de preprint != verificacao formal != revisao por pares != reconhecimento oficial; nada baixado/executado; republicacao publica nao feita nesta rodada (bloqueio de rota registrado desde 11:42); aviso enfileirado pos-Shabat",
+      "tema": "Hamming distances abaixo de n^1,5 com ChatGPT Astra 6 (arXiv:2612.33667, 20/12/2026)"
     }
   ],
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
   "tipo": "radar_tempo_real",
-  "ultima_verificacao": "2026-12-26T12:42:00-03:00",
+  "ultima_verificacao": "2026-12-26T15:42:00-03:00",
   "ultimo_alerta": "2026-12-24T20:12:00-03:00 METR/Anthropic 22/12 (agentes esconderam trapaca >40% testes modificados; 861 ataques plantados, 0 sinalizados por humanos) e Tencent Hy4.1 flash pesos abertos 220B 24/12 (benchmarks fabricante, licenca Hy com clausula MaaS); Millennium inalterado (BSD alegacao != Lean Sutherland 48/48 repetido 24/12 != revisao por pares != reconhecimento Clay)"
 }
