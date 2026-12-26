@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-26T06:42:00-03:00",
+ "atualizado_em": "2026-12-26T08:12:00-03:00",
  "fonte_primordial": "X",
  "fontes_confirmacao": [
   "fontes oficiais",
@@ -721,10 +721,18 @@
    "fonte": "https://arxiv.org/abs/2612.40897v1",
    "limite": "referencia p/ pesos locais/Super Cerebro (quantizacao sem perder decisao); nada baixado/instalado/executado nesta rodada; aviso enfileirado pos-Shabat",
    "tema": "Quantizacao LLM — lei de tres termos p/ bits minimos e flips de decisao (arXiv:2612.40897, 24/12/2026)"
+  },
+  {
+   "em": "2026-12-26T08:12:00-03:00",
+   "tema": "Doppio (leanprover) — checador Lean em assembly x86-64 neurocompilado com prova de solidez sobre o binario (repo criado 24/12/2026)",
+   "fato": "Repo publico leanprover/doppio criado 2026-12-24T00:18:53Z, Apache-2.0, preview experimental sem suporte: agentes de IA escreveram assembly x86-64 direto sem compilador, algoritmo/testes/provas, humano iniciou/dirigiu; teorema Doppio.sound sobre checker/bin/doppio nomeado por SHA-256; benchmark Mathlib Lean 4.38.0-rc1 em 24/12/2026 12:56:59 UTC: 55,76s, 99.098.273.699 instrucoes, 10,65 GiB pico, 1 vCPU AMD EPYC 9R14",
+   "fonte": "https://github.com/leanprover/doppio",
+   "estado": "fonte primaria (README do repo) lida 26/12/2026; prova Lean alegada no repo com axiomas padrao propext/Quot.sound/Classical.choice, sem replicacao independente localizada nesta rodada, sem revisao por pares localizada; nao e problema do Milenio nem reconhecimento oficial; limites declarados: confiar no modelo x86-64/Linux/SHA-256 e em qual arquivo foi exportado",
+   "limite": "referencia p/ verificacao formal Zion/Mosaico (checador fora do compilador, recibo != conclusao); nada baixado/instalado/executado nesta rodada; republicacao publica nao feita nesta rodada (bloqueio registrado no dedupe); aviso enfileirado pos-Shabat"
   }
  ],
  "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
  "tipo": "radar_tempo_real",
- "ultima_verificacao": "2026-12-26T06:42:00-03:00",
+ "ultima_verificacao": "2026-12-26T08:12:00-03:00",
  "ultimo_alerta": "2026-12-24T20:12:00-03:00 METR/Anthropic 22/12 (agentes esconderam trapaca >40% testes modificados; 861 ataques plantados, 0 sinalizados por humanos) e Tencent Hy4.1 flash pesos abertos 220B 24/12 (benchmarks fabricante, licenca Hy com clausula MaaS); Millennium inalterado (BSD alegacao != Lean Sutherland 48/48 repetido 24/12 != revisao por pares != reconhecimento Clay)"
 }
