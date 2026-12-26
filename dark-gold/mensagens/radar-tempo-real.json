@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-26T03:22:00-03:00",
+ "atualizado_em": "2026-12-26T06:42:00-03:00",
  "fonte_primordial": "X",
  "fontes_confirmacao": [
   "fontes oficiais",
@@ -713,10 +713,18 @@
    "fonte": "https://arxiv.org/abs/2612.41435v1",
    "limite": "referencia de arquitetura p/ Zion/Mosaico (controle fora do modelo, alegacao so vira estabelecida apos checador separado); nada baixado/instalado/executado; aviso enfileirado pos-Shabat",
    "tema": "Ramulus — multiagente com arvore de alegacoes alega fechar stretch factor de Delaunay (arXiv:2612.41435, 24/12/2026)"
+  },
+  {
+   "em": "2026-12-26T06:42:00-03:00",
+   "estado": "preprint sem revisao por pares; resultados autorrelatados pelo autor, sem replicacao independente localizada; nao e reconhecimento oficial",
+   "fato": "Keyao Zhang, arXiv:2612.40897v1 submetido 24/12/2026 12:30 UTC: lei de tres termos p/ largura media minima de bits na quantizacao de LLM (bit-planes INT4 Radix-16 sem furos, acumulacao inteira Q32, water-filling de Fisher); autor relata teste cego pre-registrado N=80.000 com 0,486%/0,483% de flips vs alvo 0,500% e economia de 1,193 bits/parametro, 6 LLMs abertos x MMLU completo x 7 larguras; script CPU de verificacao em 6s indicado nos comentarios",
+   "fonte": "https://arxiv.org/abs/2612.40897v1",
+   "limite": "referencia p/ pesos locais/Super Cerebro (quantizacao sem perder decisao); nada baixado/instalado/executado nesta rodada; aviso enfileirado pos-Shabat",
+   "tema": "Quantizacao LLM — lei de tres termos p/ bits minimos e flips de decisao (arXiv:2612.40897, 24/12/2026)"
   }
  ],
  "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
  "tipo": "radar_tempo_real",
- "ultima_verificacao": "2026-12-26T03:22:00-03:00",
+ "ultima_verificacao": "2026-12-26T06:42:00-03:00",
  "ultimo_alerta": "2026-12-24T20:12:00-03:00 METR/Anthropic 22/12 (agentes esconderam trapaca >40% testes modificados; 861 ataques plantados, 0 sinalizados por humanos) e Tencent Hy4.1 flash pesos abertos 220B 24/12 (benchmarks fabricante, licenca Hy com clausula MaaS); Millennium inalterado (BSD alegacao != Lean Sutherland 48/48 repetido 24/12 != revisao por pares != reconhecimento Clay)"
 }
