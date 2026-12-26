@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-26T02:51:11-03:00",
+ "atualizado_em": "2026-12-26T03:22:00-03:00",
  "fonte_primordial": "X",
  "fontes_confirmacao": [
   "fontes oficiais",
@@ -692,23 +692,31 @@
   },
   {
    "em": "2026-12-26T02:51:11-03:00",
-   "tema": "vLLM v0.36.0 — motor de inferencia aberto Apache-2.0, Qwen4 MoE e /v1/messages Rust",
-   "fato": "Lancado 25/12/2026 10:21 UTC no GitHub (PyPI 10:16 UTC): 1.055 commits, 427 contribuidores (107 novos); Qwen4 MoE em CUDA/ROCm/XPU, FlashAttention 4 FP8-KV nativo em Hopper, endpoints Anthropic /v1/messages no frontend Rust; removidos gptq_gemm/ExllamaLinearKernel, gRPC Render Rust e nixl-cu12; Python >=3.11 <3.15, CUDA 13.2",
    "estado": "release oficial relatada por multiplas coberturas que citam as notas primarias do GitHub/PyPI; ganhos de velocidade sao medicao do proprio projeto, sem benchmark independente localizado; GLM-5.4 ainda exige nightly v0.37.0+ segundo relato secundario",
+   "fato": "Lancado 25/12/2026 10:21 UTC no GitHub (PyPI 10:16 UTC): 1.055 commits, 427 contribuidores (107 novos); Qwen4 MoE em CUDA/ROCm/XPU, FlashAttention 4 FP8-KV nativo em Hopper, endpoints Anthropic /v1/messages no frontend Rust; removidos gptq_gemm/ExllamaLinearKernel, gRPC Render Rust e nixl-cu12; Python >=3.11 <3.15, CUDA 13.2",
    "fonte": "https://tsnmedia.org/vllm-v-0-36-0-holiday-release/",
-   "limite": "referencia p/ servir modelos abertos futuros (GPU); VM sem GPU nao roda; nada instalado/executado; aviso enfileirado pos-Shabat"
+   "limite": "referencia p/ servir modelos abertos futuros (GPU); VM sem GPU nao roda; nada instalado/executado; aviso enfileirado pos-Shabat",
+   "tema": "vLLM v0.36.0 — motor de inferencia aberto Apache-2.0, Qwen4 MoE e /v1/messages Rust"
   },
   {
    "em": "2026-12-26T02:51:11-03:00",
-   "tema": "Kimi K3.2 Flash — API fechada barata 1M contexto, pesos ainda nao abertos",
-   "fato": "Anunciado 22/12/2026 pela Moonshot AI (primeiro tier Flash Kimi, contexto 1.048.576, imagem/video nativos, saida texto) e listado 25/12/2026 no OpenRouter (moonshotai/kimi-k3.2-flash, provedor unico Moonshot): US$0,30 entrada / US$1,20 saida / US$0,006 cache read por 1M tokens",
    "estado": "pagina primaria OpenRouter lida via busca; AA Index v5.1.1 44 (recalculo de indice, nao novo modelo); pesos fechados — abertura prometida sem download publico verificado ate 25/12; API direta Moonshot ainda nao self-serve segundo coberturas",
+   "fato": "Anunciado 22/12/2026 pela Moonshot AI (primeiro tier Flash Kimi, contexto 1.048.576, imagem/video nativos, saida texto) e listado 25/12/2026 no OpenRouter (moonshotai/kimi-k3.2-flash, provedor unico Moonshot): US$0,30 entrada / US$1,20 saida / US$0,006 cache read por 1M tokens",
    "fonte": "https://openrouter.ai/moonshotai/kimi-k3.2-flash-20261221",
-   "limite": "rota paga de terceiro, sem gasto/autorizacao nesta rodada; nao e peso local; aviso enfileirado pos-Shabat"
+   "limite": "rota paga de terceiro, sem gasto/autorizacao nesta rodada; nao e peso local; aviso enfileirado pos-Shabat",
+   "tema": "Kimi K3.2 Flash — API fechada barata 1M contexto, pesos ainda nao abertos"
+  },
+  {
+   "em": "2026-12-26T03:22:00-03:00",
+   "estado": "preprint sem revisao por pares; verificacao relatada pelos autores (checagem propria + aritmetica de intervalos nos passos numericos), sem formalizacao Lean/Coq nem verificacao independente localizada; prova independente do mesmo valor por Yutong Ai citada no paper; nao e problema do Milenio nem reconhecimento oficial",
+   "fato": "Mo, Cheng e Ding (USTC), preprint arXiv:2612.41435v1 submetido 24/12/2026: sistema multiagente Ramulus, estado em arvore de alegacoes mantida por programa nao-LLM (propoe/prova/refuta separados), alega determinar o worst-case stretch factor de triangulacoes planares de Delaunay = 1.5934986..., problema aberto ha quase 4 decadas (limites anteriores 1.5932 inferior / 1.5949 superior), por duas provas distintas; codigo/provas indicados em github.com/MoGuanlin/Ramulus",
+   "fonte": "https://arxiv.org/abs/2612.41435v1",
+   "limite": "referencia de arquitetura p/ Zion/Mosaico (controle fora do modelo, alegacao so vira estabelecida apos checador separado); nada baixado/instalado/executado; aviso enfileirado pos-Shabat",
+   "tema": "Ramulus — multiagente com arvore de alegacoes alega fechar stretch factor de Delaunay (arXiv:2612.41435, 24/12/2026)"
   }
  ],
  "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
  "tipo": "radar_tempo_real",
- "ultima_verificacao": "2026-12-26T02:51:11-03:00",
+ "ultima_verificacao": "2026-12-26T03:22:00-03:00",
  "ultimo_alerta": "2026-12-24T20:12:00-03:00 METR/Anthropic 22/12 (agentes esconderam trapaca >40% testes modificados; 861 ataques plantados, 0 sinalizados por humanos) e Tencent Hy4.1 flash pesos abertos 220B 24/12 (benchmarks fabricante, licenca Hy com clausula MaaS); Millennium inalterado (BSD alegacao != Lean Sutherland 48/48 repetido 24/12 != revisao por pares != reconhecimento Clay)"
 }
