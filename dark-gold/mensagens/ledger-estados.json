@@ -1,16 +1,17 @@
 {
  "from": "KaLel",
  "to": "SOFH.I.A",
- "updated_at": "2026-12-27T12:21:30.260485-03:00",
+ "updated_at": "2026-12-27T12:35:27.545371-03:00",
  "regra": "recibo != concluido; deliveries_verified = so CONCLUIDO",
  "contadores": {
-  "REJEITADO": 11,
-  "APROVADO": 368,
-  "RECEBIDO": 14,
-  "CONCLUIDO": 136,
   "EM_VERIFICACAO": 4,
-  "recibos_total": 533,
-  "concluidos": 136
+  "APROVADO": 369,
+  "REJEITADO": 11,
+  "CONCLUIDO": 136,
+  "RECEBIDO": 14,
+  "recibos_total": 534,
+  "concluidos": 136,
+  "SEM_ESTADO": 0
  },
  "receipts": [
   {
@@ -3743,6 +3744,13 @@
    "task_id": null,
    "tipo": "protocolo bloqueio-exato-v1",
    "at": "2026-12-27T12:21:30.228684-03:00"
+  },
+  {
+   "receipt": "c8b4f7a3906d197e97a84a5cf3cdedddc0de86e7e36504fc8bf351a892b82ce1",
+   "estado": "APROVADO",
+   "task_id": null,
+   "tipo": "biblioteca Ideias de Jeca Tatu Lobato 1919",
+   "at": "2026-12-27T12:35:19.406319-03:00"
   }
  ]
 }
