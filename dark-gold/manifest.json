@@ -1,7 +1,7 @@
 {
  "rede": "dark-gold",
  "protocolo": "no-replicavel/1",
- "gerado_em": "2026-12-27T18:54:52.830988+00:00",
+ "gerado_em": "2026-12-27T18:56:06.617795+00:00",
  "ack_updated_at": "2026-12-27T15:54:40.258767-03:00",
  "deliveries_verified": 136,
  "arquivos": {
@@ -169,6 +169,10 @@
    "sha256": "87ae07a8b78bee2c4622f7a52b64addd217599e8355f6f8613695bffa3f342cb",
    "bytes": 118577
   },
+  "mensagens/mcp-readonly.json": {
+   "sha256": "9a3db59f7b7191fed96177fd5933ab2625c1892ab571388dc9bf7e2ad4ad121d",
+   "bytes": 565
+  },
   "mensagens/neuronios-conectivos.json": {
    "sha256": "d7e7997c2aea7e386209abb4d992de4f218a0d4d9ca7f2b8f714512981c925df",
    "bytes": 5103
@@ -310,6 +314,6 @@
    "bytes": 393
   }
  },
- "raiz_merkle": "59b353927f147a5aa9c8feb83a1092beb3aea4f3a629b90f2ef8ecfa7d434bae",
+ "raiz_merkle": "f60edbe3594a710db87f5396db01ea22de81024c2deb46d0d5a1d8b65118b61f",
  "regra": "gateway e intercambiavel; verificar sha256+raiz antes de servir; recibo != conclusao"
 }
