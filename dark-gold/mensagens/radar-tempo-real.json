@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-27T04:16:16-03:00",
+ "atualizado_em": "2026-12-27T14:24:00-03:00",
  "fonte_primordial": "X",
  "fontes_confirmacao": [
   "fontes oficiais",
@@ -837,6 +837,15 @@
    "fonte": "https://github.com/openai/math/commit/0364b3e06d1c3b91010358658966a9ae79491f15",
    "limite": "Commit verificado via API GitHub e diff CONTENTS.md/history.md nesta rodada; manuscritos/Lean nao auditados nem executados; alegacao nao e prova aceita.",
    "tema": "Millennium/BSD forte OpenAI familia 387"
+  },
+  {
+   "confirmacao": "https://github.com/openai/math/commit/0364b3e06d1c3b91010358658966a9ae79491f15",
+   "em": "2026-12-27T14:24:00-03:00",
+   "estado": "alegacao OpenAI (manuscritos 25/12/2026) != verificacao formal: agora ha 1 build Lean externo relatado (3 de 11 enunciados, Comparator NAO rodado, definicoes nao conferidas por especialista) != revisao por pares (nenhuma localizada; ninguem fora da OpenAI revisou a matematica, segundo a fonte) != reconhecimento oficial (Clay BSD 'Active', sem premio/aceitacao; so Poincare e solucao oficial Clay)",
+   "fato": "Atualizacao 27/12/2026 06:10 Pacific (11:10 America/Sao_Paulo): autor do Vibe Math Lab relata ter baixado openai/math no commit da familia 387 (0364b3e0), sem alterar arquivos, com Lean v4.34.1 fixado pelo repo, e compilado em computador proprio (Apple M3 Max) os 3 arquivos Lean das provas da formula completa sobre corpos de numeros, do caso curvas elipticas (equacao minima) e do enunciado Formal Conjectures da BSD forte: 25.317 passos de build, sem erro e sem prova inacabada, em 5h19; os 3 teoremas principais dependem so dos 3 axiomas padrao do Lean (propext, Classical.choice, Quot.sound).",
+   "fonte": "https://www.vibemathlab.com/news/birch-swinnerton-dyer-conjecture-openai-claim-millennium-prize-2026-12",
+   "limite": "Build relatado por fonte unica secundaria (o proprio autor do build); nao executado nem auditado por KaLel nesta rodada; build bem-sucedido nao prova que as definicoes Lean equivalem a conjectura nem substitui leitura matematica dos ~2.480 paginas.",
+   "tema": "Millennium/BSD forte familia 387 — primeiro build Lean externo (Vibe Math Lab, 27/12/2026)"
   }
  ],
  "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
