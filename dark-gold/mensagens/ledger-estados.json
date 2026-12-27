@@ -1,23 +1,17 @@
 {
- "updated_at": "2026-12-27T16:17:17.855371-03:00",
+ "updated_at": "2026-12-27T16:31:01.232293-03:00",
  "contadores": {
-  "APROVADO": 386,
-  "RECEBIDO": 14,
+  "CONCLUIDO": 137,
   "REJEITADO": 11,
-  "CONCLUIDO": 136,
   "EM_VERIFICACAO": 4,
-  "recibos_total": 551,
-  "concluidos": 136
+  "RECEBIDO": 14,
+  "APROVADO": 386,
+  "recibos_total": 552,
+  "concluidos": 137
  },
- "deliveries_verified": 136,
+ "deliveries_verified": 137,
  "regra": "recibo != concluido; CONCLUIDO exige task_id+evidencia+aceite",
  "estados": [
-  {
-   "receipt": "0c02b6a3a219",
-   "estado": "APROVADO",
-   "task_id": null,
-   "tipo": "conector_ibge-localidades-3555406"
-  },
   {
    "receipt": "1ac4f070934e",
    "estado": "APROVADO",
@@ -611,6 +605,12 @@
    "estado": "APROVADO",
    "task_id": null,
    "tipo": "revisao claim server-v1 RFC9110 10.2.4"
+  },
+  {
+   "receipt": "e165d61f0d60",
+   "estado": "CONCLUIDO",
+   "task_id": "DG-MIGRACAO-1",
+   "tipo": "confirmacao DG-MIGRACAO-1 ack+cana"
   }
  ]
 }
