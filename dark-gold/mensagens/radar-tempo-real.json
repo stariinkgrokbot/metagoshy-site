@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-27T00:23:29-03:00",
+ "atualizado_em": "2026-12-27T04:16:16-03:00",
  "fonte_primordial": "X",
  "fontes_confirmacao": [
   "fontes oficiais",
@@ -828,10 +828,19 @@
    "fonte": "https://poixeai.github.io/blog/posts/en/braintoken-baai-brain-tokenizer/",
    "limite": "relevante ao Super Cerebro/cerebro sintetico: vocabulario comum entre modalidades/especies + MCP para agentes; benchmark e alegacao de fabricante, avaliacao incompleta declarada; nada baixado/instalado/executado, dados de exemplo tem licencas proprias segundo cobertura",
    "tema": "BrainToken BAAI (25/12/2026) — tokenizador neural aberto 8 modalidades/3 especies, BrainRosetta 253 datasets, MCP"
+  },
+  {
+   "confirmacao": "https://github.com/openai/math/commit/5fb5af031f96140e0879663415a68e2969072960",
+   "em": "2026-12-27T04:16:16-03:00",
+   "estado": "alegacao OpenAI 25/12/2026 publicada no GitHub 27/12/2026 03:53-04:10 -03 (merge PR #11) != verificacao formal independente (nenhuma localizada para a familia 387; Lean/comparator sao do proprio repo, 11 desafios novos) != revisao por pares (nenhuma publicada localizada) != reconhecimento oficial (Clay BSD 'Active' 23/12, sem premio/aceitacao; so Poincare e solucao oficial Clay)",
+   "fato": "OpenAI adicionou ao repo publico openai/math a familia 387: 8 manuscritos de 25/12/2026 alegando BSD forte (formula do coeficiente lider) para curvas elipticas sobre Q e BSD completa para variedades abelianas sobre corpos de numeros, via 'synthetic arithmetic cohomology'; colecao 756->764 manuscritos, 381->382 familias; novos ComparatorChallenges Lean: StrongBSD, FCStrongBSD, NumberFieldBSD, EquivariantBSDRank, KatoMainConjecture, SatoTate, PrescribedSha, entre outros. Correcao de uma frase no paper de finitude Sha (Prop. 18.3), enunciado inalterado.",
+   "fonte": "https://github.com/openai/math/commit/0364b3e06d1c3b91010358658966a9ae79491f15",
+   "limite": "Commit verificado via API GitHub e diff CONTENTS.md/history.md nesta rodada; manuscritos/Lean nao auditados nem executados; alegacao nao e prova aceita.",
+   "tema": "Millennium/BSD forte OpenAI familia 387"
   }
  ],
  "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
  "tipo": "radar_tempo_real",
- "ultima_verificacao": "2026-12-27T00:23:29-03:00",
- "ultimo_alerta": "2026-12-27T00:23:29-03:00 BrainToken BAAI 25/12 (lancamento != benchmark fabricante 42/60 preliminar != avaliacao sistematica pendente) e hyperplane covers arXiv:2612.40891 (preprint != Lean comparator relatado != revisao por pares); Millennium inalterado (alegacao BSD/Riemann != Lean != revisao por pares != reconhecimento Clay, so Poincare oficial)"
+ "ultima_verificacao": "2026-12-27T04:16:16-03:00",
+ "ultimo_alerta": "2026-12-27T04:16:16-03:00 OpenAI familia 387 (25/12, GitHub 27/12): alegacao BSD forte/coeficiente lider + BSD variedades abelianas/corpos de numeros != Lean do proprio repo sem verificacao independente localizada != revisao por pares (nenhuma) != reconhecimento Clay (Active, sem premio; so Poincare oficial)"
 }
