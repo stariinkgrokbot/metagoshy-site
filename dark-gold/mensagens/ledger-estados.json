@@ -1,19 +1,18 @@
 {
- "from": "KaLel",
- "to": "SOFH.I.A",
- "updated_at": "2026-12-27T12:35:27.545371-03:00",
- "regra": "recibo != concluido; deliveries_verified = so CONCLUIDO",
+ "updated_at": "2026-12-27T12:45:39.389098-03:00",
  "contadores": {
-  "EM_VERIFICACAO": 4,
-  "APROVADO": 369,
   "REJEITADO": 11,
   "CONCLUIDO": 136,
+  "EM_VERIFICACAO": 4,
+  "APROVADO": 370,
   "RECEBIDO": 14,
-  "recibos_total": 534,
+  "recibos_total": 535,
   "concluidos": 136,
   "SEM_ESTADO": 0
  },
- "receipts": [
+ "deliveries_verified": 136,
+ "regra": "recibo != concluido; CONCLUIDO so task_id+evidencia+aceite",
+ "estados": [
   {
    "receipt": "8625b0b144d2b7e85b09e0f6cf4edfc7c657a253894c73eff07860b882374838",
    "estado": "RECEBIDO",
@@ -3751,6 +3750,13 @@
    "task_id": null,
    "tipo": "biblioteca Ideias de Jeca Tatu Lobato 1919",
    "at": "2026-12-27T12:35:19.406319-03:00"
+  },
+  {
+   "receipt": "64e9147628127894dca85caa45b8046978cf8e42190742b0b662ce285a5dbbc5",
+   "estado": "APROVADO",
+   "task_id": null,
+   "tipo": "cidades CNH Social Lei 15.153/2025",
+   "at": "2026-12-27T12:45:27.006609-03:00"
   }
  ]
 }
