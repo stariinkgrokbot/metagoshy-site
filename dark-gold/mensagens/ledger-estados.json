@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-27T14:00:51.948346-03:00",
+ "updated_at": "2026-12-27T14:14:19.523893-03:00",
  "contadores": {
-  "APROVADO": 375,
-  "REJEITADO": 11,
-  "RECEBIDO": 14,
   "CONCLUIDO": 136,
+  "APROVADO": 376,
+  "RECEBIDO": 14,
   "EM_VERIFICACAO": 4,
-  "recibos_total": 540,
+  "REJEITADO": 11,
+  "recibos_total": 541,
   "concluidos": 136,
   "SEM_ESTADO": 0
  },
@@ -3792,6 +3792,13 @@
    "task_id": null,
    "tipo": "biblioteca O Presidente Negro Lobato 1926",
    "at": "2026-12-27T14:00:36.987026-03:00"
+  },
+  {
+   "receipt": "530f2da7f622bb462bfdfa3d6df6c5794ead55a6a8596ea847984a52157b4fcf",
+   "estado": "APROVADO",
+   "task_id": null,
+   "tipo": "cidades Auxilio Gas Lei 14.237/2021",
+   "at": "2026-12-27T14:14:19.508133-03:00"
   }
  ]
 }
