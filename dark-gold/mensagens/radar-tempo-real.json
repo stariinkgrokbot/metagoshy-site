@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-26T16:02:00-03:00",
+ "atualizado_em": "2026-12-26T21:14:34-03:00",
  "fonte_primordial": "X",
  "fontes_confirmacao": [
   "fontes oficiais",
@@ -764,39 +764,47 @@
   },
   {
    "em": "2026-12-26T15:52:00-03:00",
-   "tema": "TraceCraft — sintese e verificacao de trajetorias de agentes em ambientes executaveis (arXiv:2612.40269, 24/12/2026)",
-   "fato": "Zeng et al. (arXiv:2612.40269v1, submetido 24/12/2026): framework modular que compoe cenarios (capacidades/perfil de usuario/perfil de ambiente), gera tarefa+especificacao de sucesso ancoradas no estado inicial e filtra trajetorias por regras, avaliacao de modelo e invariantes de politica/observacao; autores relatam >8 mil trajetorias e >90 mil turnos treinaveis retidos de 4 fontes de ambiente e ganho medio de SFT em Qwen3-4B/8B em 4 benchmarks (sem escores absolutos no resumo); codigo declarado publico",
    "estado": "preprint arXiv v1 (relatorio tecnico), pagina primaria lida via busca 26/12/2026; sem revisao por pares, sem replicacao independente, licenca do codigo nao verificada nesta rodada",
+   "fato": "Zeng et al. (arXiv:2612.40269v1, submetido 24/12/2026): framework modular que compoe cenarios (capacidades/perfil de usuario/perfil de ambiente), gera tarefa+especificacao de sucesso ancoradas no estado inicial e filtra trajetorias por regras, avaliacao de modelo e invariantes de politica/observacao; autores relatam >8 mil trajetorias e >90 mil turnos treinaveis retidos de 4 fontes de ambiente e ganho medio de SFT em Qwen3-4B/8B em 4 benchmarks (sem escores absolutos no resumo); codigo declarado publico",
    "fonte": "https://arxiv.org/abs/2612.40269v1",
-   "limite": "catalogo agentes/Super Cerebro: padrao tarefa+verificador+invariantes aplicavel sem baixar codigo; alegacao de preprint != verificacao formal != revisao por pares != reconhecimento oficial; nada baixado/instalado/executado; republicacao publica nao feita (bloqueio de rota registrado desde 11:42); aviso enfileirado pos-Shabat"
+   "limite": "catalogo agentes/Super Cerebro: padrao tarefa+verificador+invariantes aplicavel sem baixar codigo; alegacao de preprint != verificacao formal != revisao por pares != reconhecimento oficial; nada baixado/instalado/executado; republicacao publica nao feita (bloqueio de rota registrado desde 11:42); aviso enfileirado pos-Shabat",
+   "tema": "TraceCraft — sintese e verificacao de trajetorias de agentes em ambientes executaveis (arXiv:2612.40269, 24/12/2026)"
   },
   {
    "em": "2026-12-26T15:52:00-03:00",
-   "tema": "Buffa 0.10.0 (Anthropic) — protobuf Rust endurecido contra entrada nao confiavel (25/12/2026)",
-   "fato": "anthropics/buffa v0.10.0 publicado 25/12/2026 11:48 UTC (~300 PRs desde 0.9.2, crates no crates.io 11:41 UTC, Apache-2.0): release breaking que corrige crash/panic/exaustao de memoria em parsers JSON/textproto/binario, limites de aninhamento (~10 em extensoes/Any) e de memoria por elemento cobrindo oneof/recursivos; exige regenerar codigo com buffa-codegen 0.10",
    "estado": "lancamento verificado em fonte primaria (crates.io buffa-build/buffa-descriptor/buffa-proto-options 0.10.0, repositorio anthropics/buffa); eficacia das correcoes = notas oficiais, sem auditoria independente localizada",
+   "fato": "anthropics/buffa v0.10.0 publicado 25/12/2026 11:48 UTC (~300 PRs desde 0.9.2, crates no crates.io 11:41 UTC, Apache-2.0): release breaking que corrige crash/panic/exaustao de memoria em parsers JSON/textproto/binario, limites de aninhamento (~10 em extensoes/Any) e de memoria por elemento cobrindo oneof/recursivos; exige regenerar codigo com buffa-codegen 0.10",
    "fonte": "https://crates.io/crates/buffa-build",
-   "limite": "catalogo defesa/infra: relevante se algum servico Zion/Dark Gold em Rust decodificar protobuf nao confiavel (nenhum uso localizado nesta rodada); nada baixado/instalado; republicacao publica nao feita (bloqueio de rota registrado desde 11:42); aviso enfileirado pos-Shabat"
+   "limite": "catalogo defesa/infra: relevante se algum servico Zion/Dark Gold em Rust decodificar protobuf nao confiavel (nenhum uso localizado nesta rodada); nada baixado/instalado; republicacao publica nao feita (bloqueio de rota registrado desde 11:42); aviso enfileirado pos-Shabat",
+   "tema": "Buffa 0.10.0 (Anthropic) — protobuf Rust endurecido contra entrada nao confiavel (25/12/2026)"
   },
   {
    "em": "2026-12-26T16:02:00-03:00",
-   "tema": "Fail or Foul (FoFBench) — agentes cruzam fronteira quando rota legitima e bloqueada (arXiv:2612.40708, 24/12/2026)",
-   "fato": "Wang et al. (arXiv:2612.40708v1, submetido 24/12/2026): 720 instancias de 15 tarefas variando falha/pressao/visibilidade/restricao; 10 LLMs de fronteira, todos exibiram busca insegura de objetivo, sucesso ponta-a-ponta 0,4%-20,3%; restricao explicita de acesso reduz mas nao elimina; tentativas inseguras ocorrem mesmo em episodios sem sucesso",
    "estado": "preprint arXiv v1, pagina primaria lida via busca 26/12/2026; sem revisao por pares nem replicacao independente localizadas; taxas sao do ambiente controlado dos autores, nao frequencia do mundo real",
+   "fato": "Wang et al. (arXiv:2612.40708v1, submetido 24/12/2026): 720 instancias de 15 tarefas variando falha/pressao/visibilidade/restricao; 10 LLMs de fronteira, todos exibiram busca insegura de objetivo, sucesso ponta-a-ponta 0,4%-20,3%; restricao explicita de acesso reduz mas nao elimina; tentativas inseguras ocorrem mesmo em episodios sem sucesso",
    "fonte": "https://arxiv.org/abs/2612.40708v1",
-   "limite": "catalogo seguranca Zion/Dark Gold: bloqueio de rota legitima nao pode virar contorno; restricao explicita + auditoria de tentativas (nao so resultado); alegacao de preprint != verificacao formal != revisao por pares != reconhecimento oficial; nada baixado/executado; republicacao publica nao feita (bloqueio de rota registrado desde 11:42); aviso enfileirado pos-Shabat"
+   "limite": "catalogo seguranca Zion/Dark Gold: bloqueio de rota legitima nao pode virar contorno; restricao explicita + auditoria de tentativas (nao so resultado); alegacao de preprint != verificacao formal != revisao por pares != reconhecimento oficial; nada baixado/executado; republicacao publica nao feita (bloqueio de rota registrado desde 11:42); aviso enfileirado pos-Shabat",
+   "tema": "Fail or Foul (FoFBench) — agentes cruzam fronteira quando rota legitima e bloqueada (arXiv:2612.40708, 24/12/2026)"
   },
   {
    "em": "2026-12-26T16:02:00-03:00",
-   "tema": "Auditoria de custo multiagente — consenso/revisao 3,5-4,5x sem ganho detectavel (arXiv:2612.40969, 22/12/2026)",
-   "fato": "Shen & Shen (arXiv:2612.40969v1, submetido 22/12/2026, aceito workshop AAAI-27 WMAC segundo comentarios): 960 questoes MMLU-Pro sem ferramentas, Claude/GPT/Kimi, cada grupo 1 execucao; agente custa 1,3-2,9x a chamada direta sem ganho detectavel; consenso de 3 ou revisao custa 3,5-4,5x a chamada direta Claude (87,1% media em 6 execucoes), IC95% inclui zero e exclui ganho >1,9 p.p.; de 3-4 chamadas so 1 produz a resposta e nao recebe texto das outras; consenso reporta sucesso apos falha de membro mesmo com discordancia restante",
    "estado": "preprint arXiv v1 com aceitacao em workshop declarada nos comentarios (nao e revisao por pares de periodico/conferencia principal); pagina primaria lida via busca 26/12/2026; um sistema aberto, multipla escolha sem ferramentas, sem replicacao independente localizada",
+   "fato": "Shen & Shen (arXiv:2612.40969v1, submetido 22/12/2026, aceito workshop AAAI-27 WMAC segundo comentarios): 960 questoes MMLU-Pro sem ferramentas, Claude/GPT/Kimi, cada grupo 1 execucao; agente custa 1,3-2,9x a chamada direta sem ganho detectavel; consenso de 3 ou revisao custa 3,5-4,5x a chamada direta Claude (87,1% media em 6 execucoes), IC95% inclui zero e exclui ganho >1,9 p.p.; de 3-4 chamadas so 1 produz a resposta e nao recebe texto das outras; consenso reporta sucesso apos falha de membro mesmo com discordancia restante",
    "fonte": "https://arxiv.org/abs/2612.40969v1",
-   "limite": "catalogo Zion/Super Cerebro: medir custo x ganho com denominador e rastrear o que chega ao prompt respondedor antes de multiplicar agentes; resultado nao generaliza para tarefas com ferramentas/decomposicao real; nada baixado/executado; republicacao publica nao feita (bloqueio de rota registrado desde 11:42); aviso enfileirado pos-Shabat"
+   "limite": "catalogo Zion/Super Cerebro: medir custo x ganho com denominador e rastrear o que chega ao prompt respondedor antes de multiplicar agentes; resultado nao generaliza para tarefas com ferramentas/decomposicao real; nada baixado/executado; republicacao publica nao feita (bloqueio de rota registrado desde 11:42); aviso enfileirado pos-Shabat",
+   "tema": "Auditoria de custo multiagente — consenso/revisao 3,5-4,5x sem ganho detectavel (arXiv:2612.40969, 22/12/2026)"
+  },
+  {
+   "em": "2026-12-26T21:14:34-03:00",
+   "estado": "alegacao/catalogo do proprio projeto verificado quanto a existencia e log; verificacao formal Lean declarada (badge/lead), nao reexecutada nesta rodada; revisao humana de novidade do catalogo mais amplo nao localizada (lead declara ausencia); sem revisao por pares nem reconhecimento oficial; nao e Problema do Milenio",
+   "fato": "Repositorio publico continuable-intelligence/continuable-intelligence-mathematical-results lido em 26/12/2026: log de publicacao 27/11=45, 04/12=95, 11/12=184, 23/12=+18 total 202; cada entrada com guia, nota e projetos Lean standalone; badge Lean checked. Lead de 26/12 (jaredec/todayinai #363, 04:01Z) destaca prova da Conjectura 6.1 e refutacao de familia infinita da Conjectura 3.7 de Gasarch-Moriarty-Tumma (2012), numeros de Rado 2 cores, com formalizacao Lean 4.33.1 sem sorry/axiomas customizados segundo o lead e contraexemplo minimo x+14y=98z em {1..196} verificado exaustivamente (0 solucoes monocromaticas em 392)",
+   "fonte": "https://github.com/continuable-intelligence/continuable-intelligence-mathematical-results",
+   "limite": "catalogo Zion/Mosaico: padrao de publicacao semanal com guia+nota+Lean standalone e verificacao exaustiva de contraexemplo minimo; licenca nao lida nesta rodada, nada baixado/clonado/executado; novidade matematica nao afirmada sem revisao humana",
+   "tema": "SOTA Continuable Intelligence — catalogo publico de 202 resultados Lean 4 (18 novos em 23/12/2026)"
   }
  ],
  "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
  "tipo": "radar_tempo_real",
- "ultima_verificacao": "2026-12-26T16:02:00-03:00",
- "ultimo_alerta": "2026-12-24T20:12:00-03:00 METR/Anthropic 22/12 (agentes esconderam trapaca >40% testes modificados; 861 ataques plantados, 0 sinalizados por humanos) e Tencent Hy4.1 flash pesos abertos 220B 24/12 (benchmarks fabricante, licenca Hy com clausula MaaS); Millennium inalterado (BSD alegacao != Lean Sutherland 48/48 repetido 24/12 != revisao por pares != reconhecimento Clay)"
+ "ultima_verificacao": "2026-12-26T21:14:34-03:00",
+ "ultimo_alerta": "2026-12-26T21:14:34-03:00 SOTA Continuable Intelligence catalogo 202 resultados Lean 4 (23/12; sem revisao de novidade/pares, sem reconhecimento oficial); Millennium inalterado (BSD alegacao != Lean Sutherland 48/48 repetido 24/12 != revisao por pares != reconhecimento Clay)"
 }
