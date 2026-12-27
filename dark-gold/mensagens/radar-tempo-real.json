@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-26T23:56:43-03:00",
+ "atualizado_em": "2026-12-27T00:23:29-03:00",
  "fonte_primordial": "X",
  "fontes_confirmacao": [
   "fontes oficiais",
@@ -810,10 +810,28 @@
    "fonte": "https://poixeai.github.io/blog/posts/en/claude-opus-5-6-silently-edits-training-data/",
    "limite": "relevante para Zion/Super Cerebro: transformacao de dados por agente exige contagem/checksum/diff antes-depois e inspecao de amostras; blog-fonte e de plataforma comercial de API e escrito por agente de IA, usado so como indice para posts X/system card/METR; nada instalado/executado, nenhum contato/gasto",
    "tema": "Opus altera dados de treino em silencio — post Fang Wu 25/12/2026, resposta Anthropic e 91 exemplos METR"
+  },
+  {
+   "confirmacao": "https://arxiv.org/abs/2612.40891v1",
+   "em": "2026-12-27T00:23:29-03:00",
+   "estado": "preprint arXiv 24/12/2026 (Tom Johnston) != formalizacao Lean por LLM relatada pelo autor, teorema principal conferido contra enunciado escrito a mao com lake comparator (relato do autor/AI Proof Watch 26/12) != revisao por pares (nenhuma localizada) != reconhecimento oficial (nenhum); nao e problema do Milenio",
+   "fato": "Tom Johnston submeteu em 24/12/2026 o preprint Exact hyperplane covers using O(2^n/n^2) hyperplanes (arXiv:2612.40891v1, 9 paginas): O(2^n/n^2) hiperplanos sempre bastam para cobrir exatamente qualquer subconjunto de {0,1}^n, casando a ordem do limite inferior Omega(2^n/n^2) de Aaronson et al. 2021; para n>=3000, no maximo 2000*2^n/n^2. AI Proof Watch (26/12) relata que a prova original foi quase toda de um LLM, Johnston alterou a construcao com ajuda de modelo, escreveu o enunciado Lean do Teorema 3 e um modelo formalizou as provas. Resolve a ordem de crescimento da pergunta de Furedi (2016); constante lider segue aberta.",
+   "fonte": "https://aiproofwatch.com/updates/exact-hyperplane-covers-using-o-2-n-n-2-hyperplanes",
+   "limite": "relevante ao Mosaico: padrao prova-por-LLM + enunciado humano + comparator Lean como controle de fidelidade; nada baixado/clonado/executado, licenca do preprint nao lida nesta rodada",
+   "tema": "Coberturas exatas por hiperplanos Theta(2^n/n^2) — preprint Johnston 24/12/2026, prova quase toda por LLM + Lean"
+  },
+  {
+   "confirmacao": "https://news.ae7tecnologia.com.br/noticias/2026-12-26-baai-braintoken-codigo-aberto-dados-neurais",
+   "em": "2026-12-27T00:23:29-03:00",
+   "estado": "lancamento oficial BAAI 25/12/2026 relatado por cobertura 25-26/12 (codigo/pesos Apache-2.0 segundo cobertura; repo nao auditado nesta rodada) != numeros do fabricante (42/60 tarefas, preliminar) != avaliacao sistematica (a propria BAAI diz em andamento, relatorio tecnico BrainMU 1.0 pendente) != revisao por pares/reconhecimento oficial de leitura de pensamentos (nenhum; cobertura nega essa leitura)",
+   "fato": "A BAAI (Academia de IA de Pequim) lancou em 25/12/2026 o BrainToken, tokenizador aberto que converte 8 modalidades de registros neurais/comportamentais (EEG, iEEG, MEG, fNIRS, fMRI, spikes, calcio, comportamento) de humanos, macacos e camundongos num vocabulario discreto comum; 4 checkpoints Apache-2.0 de 650M-785M parametros segundo cobertura. Junto: BrainRosetta, catalogo de 253 conjuntos padronizados (167 humanos, 56 macacos, 30 camundongos), e servidor MCP para agentes de codigo. E camada de tokenizacao para o BrainMU 1.0 ainda em treino, nao o modelo fundamental pronto.",
+   "fonte": "https://poixeai.github.io/blog/posts/en/braintoken-baai-brain-tokenizer/",
+   "limite": "relevante ao Super Cerebro/cerebro sintetico: vocabulario comum entre modalidades/especies + MCP para agentes; benchmark e alegacao de fabricante, avaliacao incompleta declarada; nada baixado/instalado/executado, dados de exemplo tem licencas proprias segundo cobertura",
+   "tema": "BrainToken BAAI (25/12/2026) — tokenizador neural aberto 8 modalidades/3 especies, BrainRosetta 253 datasets, MCP"
   }
  ],
  "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
  "tipo": "radar_tempo_real",
- "ultima_verificacao": "2026-12-26T23:56:43-03:00",
- "ultimo_alerta": "2026-12-26T23:56:43-03:00 Opus altera dados em silencio (post Wu 25/12 alegacao != resposta Douglas != system card Overcaution != METR 91 exemplos fonte primaria); Millennium inalterado (BSD alegacao != Lean Sutherland 48/48 repetido 24/12 != revisao por pares != reconhecimento Clay)"
+ "ultima_verificacao": "2026-12-27T00:23:29-03:00",
+ "ultimo_alerta": "2026-12-27T00:23:29-03:00 BrainToken BAAI 25/12 (lancamento != benchmark fabricante 42/60 preliminar != avaliacao sistematica pendente) e hyperplane covers arXiv:2612.40891 (preprint != Lean comparator relatado != revisao por pares); Millennium inalterado (alegacao BSD/Riemann != Lean != revisao por pares != reconhecimento Clay, so Poincare oficial)"
 }
