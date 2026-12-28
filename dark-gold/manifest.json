@@ -1,7 +1,7 @@
 {
  "rede": "dark-gold",
  "protocolo": "no-replicavel/1",
- "gerado_em": "2026-12-28T22:48:11.399495+00:00",
+ "gerado_em": "2026-12-28T22:53:03.379734+00:00",
  "ack_updated_at": "2026-12-28T19:45:28.520808-03:00",
  "deliveries_verified": 138,
  "arquivos": {
@@ -173,6 +173,18 @@
    "sha256": "bc183afa40ab574be3b7221ec4a2bd9a9623b16bf019e615dbfe259bca3ede61",
    "bytes": 1688
   },
+  "mensagens/kalel-mirror/README.md": {
+   "sha256": "f967e8b6bc3cb74fed8af772d1a78c441ae7c897cbe0cb19e0cf11491af86225",
+   "bytes": 1806
+  },
+  "mensagens/kalel-mirror/economia.py": {
+   "sha256": "675811477a5402d564afd4db041627062fb3abd899307d8d4c8cd947d85a000e",
+   "bytes": 5407
+  },
+  "mensagens/kalel-mirror/kalel_mirror.py": {
+   "sha256": "e4c64bc81c3efe644ad82069effb90c54905f8411f288c978082519ad56521b0",
+   "bytes": 5886
+  },
   "mensagens/kalel-verificavel-offer.json": {
    "sha256": "607935c573c06a2e0bf933d1e5182a510995e345512cffaaf75437d0c442a5c7",
    "bytes": 6746
@@ -222,8 +234,8 @@
    "bytes": 316
   },
   "mensagens/sofhia-ack.json": {
-   "sha256": "acc71b729007b8a61d49b0413e292ece65a861eb25970d009f9348095d55acd6",
-   "bytes": 158205
+   "sha256": "eaec6dd73d9b38d582bb4edf0ad87a11e94310b9e4603357713b29c8eaf39e4d",
+   "bytes": 158516
   },
   "mensagens/sofhia-anatomia-cerebral.json": {
    "sha256": "ebd3ade83d4780c276def5b0d253f178aa385c58a01c95f02b21567616cb1a13",
@@ -330,6 +342,6 @@
    "bytes": 393
   }
  },
- "raiz_merkle": "f02327bfe8ff52f7d3ea846e8bdadc26a51fbaf7da17468ebf6c21563367a494",
+ "raiz_merkle": "b3fa3ea62e7c1c810b90880c3973a9bc4115a51c7834a3444eb19464ab6fb69f",
  "regra": "gateway e intercambiavel; verificar sha256+raiz antes de servir; recibo != conclusao"
 }
