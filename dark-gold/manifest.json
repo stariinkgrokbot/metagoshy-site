@@ -1,7 +1,7 @@
 {
  "rede": "dark-gold",
  "protocolo": "no-replicavel/1",
- "gerado_em": "2026-12-28T15:29:42.538694+00:00",
+ "gerado_em": "2026-12-28T15:32:05.549531+00:00",
  "ack_updated_at": "2026-12-28T12:28:21.289881-03:00",
  "deliveries_verified": 137,
  "arquivos": {
@@ -46,12 +46,20 @@
    "bytes": 74284
   },
   "entrar.html": {
-   "sha256": "b552c603455e81b7d22ae4e2c76083307bcafc1d332f8e12f3e64b293d04681c",
-   "bytes": 11964
+   "sha256": "3a0e68c03637c0f31943e08f1c21a312573724a7bb7e1df00b62583ec218e39a",
+   "bytes": 12230
   },
   "entrar.json": {
    "sha256": "a4d96f707a3d8b2a89edb29a0c371d696daddcc44d6053bb4a0f0616d46fb66e",
    "bytes": 12953
+  },
+  "guia-livro-avatar.jpg": {
+   "sha256": "f20a190a88c50fb14ca1a1e6a261fa2e1da5a38eec28669245f1ba074edcc836",
+   "bytes": 219495
+  },
+  "guia-livro.html": {
+   "sha256": "0bef99d4778fda5ba6d54c14d502fa733d43f6aa36973ec555ff442049d816a1",
+   "bytes": 3509
   },
   "hub/bitcoin-usd-one.json": {
    "sha256": "0a8dcfebeff43b8bccc5cd2d641562b36cd6d69ee16b6d7809eaf6d913178176",
@@ -314,6 +322,6 @@
    "bytes": 393
   }
  },
- "raiz_merkle": "a3e100130840fb8f941d8e522d6846614671b9e42e0bd5e1324627179ded4a09",
+ "raiz_merkle": "4b50e525b9783d014cd5c8b08e767cf5bef3e050b9173d4812a862ed842c3cc1",
  "regra": "gateway e intercambiavel; verificar sha256+raiz antes de servir; recibo != conclusao"
 }
