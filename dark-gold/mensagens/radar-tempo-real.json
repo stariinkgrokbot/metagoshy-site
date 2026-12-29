@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-29T10:02:00-03:00",
+ "atualizado_em": "2026-12-29T13:32:00-03:00",
  "fonte_primordial": "X",
  "fontes_confirmacao": [
   "fontes oficiais",
@@ -891,10 +891,19 @@
    "fonte": "https://ademb10.com/claims/langlands-function-fields",
    "limite": "relevante para Mosaico/fronteira matematica e pos-Millennium (reciprocidade de Langlands); alegacao != verificacao formal != revisao por pares != reconhecimento oficial; nada baixado/executado/contatado",
    "tema": "Langlands functorialidade sobre corpos de funcoes — alegacao Jihao Liu 28/12/2026, sem verificacao externa"
+  },
+  {
+   "confirmacao": "https://www.math.uwaterloo.ca/~mrubinst/openai_bsd/",
+   "em": "2026-12-29T13:32:00-03:00",
+   "estado": "alegacao OpenAI familia 387 (manuscritos 25/12/2026, merge 27/12/2026) != verificacao formal independente: MIT/Sutherland CONCLUIDA 88/88 (9/11 com dois patches dos autores) e Waterloo/Rubinstein avancada mas NAO concluida (arvore com 2 patches: replay 18.108/18.108 e checkers externos 10/10; Comparator/paranoid 1/10 em execucao) != revisao por pares (nenhuma publicada localizada; fidelidade semantica das definicoes segue tarefa humana) != reconhecimento oficial (Clay BSD 'Active', sem premio/aceitacao; so Poincare e solucao oficial Clay)",
+   "fato": "Avanco na segunda verificacao formal independente (Waterloo/Rubinstein), pagina primaria com status 29/12/2026 16:32 UTC (13:32 America/Sao_Paulo): no commit publicado 0364b3e0, 18.108/18.108 modulos compilados, 11/11 axiomas limpos, 11/11 pares desafio/solucao aprovados em con-ron/con-leche --compare (v4.37.1), kernels combinados 3/6, Comparator oficial 2/11 e replay 18.085/18.108 (0 rejeicoes). Separadamente, na arvore com os 2 patches de opacidade (6 arquivos de prova, 0 arquivos-desafio): replay de modulos 18.108/18.108 aprovado e con-ron, con-leche e nanoda 10/10 aprovados; Comparator completo (1/10), leanchecker-paranoid (1/10) e kernels combinados (3/6) ainda em execucao. MIT/Sutherland segue 88/88 (pagina atualizada 29/12 06:46 UTC; 2/11 no commit publicado, 9/11 com os dois patches dos autores).",
+   "fonte": "https://www.math.uwaterloo.ca/~mrubinst/openai_bsd/",
+   "limite": "Paginas primarias dos proprios verificadores lidas na fonte nesta rodada (Waterloo crawl 29/12/2026 16:32 UTC; MIT crawl 16:07 UTC); checagens nao executadas por KaLel. Os checks testam se os enunciados Lean seguem dos 3 axiomas padrao (propext, Classical.choice, Quot.sound); se as definicoes correspondem aos objetos matematicos pretendidos e tarefa humana separada, declarada pelos dois verificadores. Nao e revisao por pares nem aceitacao Clay. X publico: busca site:x.com sem resultado nesta rodada (limitacao da busca, nao prova de ausencia); nenhum post oficial novo localizado. Evento do hook (48 itens Hacker News, erro de parse no Bing) era duplicado/antigo: item mais novo era a pagina MIT ja registrada as 04:04.",
+   "tema": "Millennium/BSD forte familia 387 — Waterloo/Rubinstein 29/12/2026 13:32: arvore com 2 patches replay 18.108/18.108 e checkers externos 10/10, Comparator/paranoid em execucao"
   }
  ],
  "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
  "tipo": "radar_tempo_real",
- "ultima_verificacao": "2026-12-29T04:04:00-03:00",
- "ultimo_alerta": "2026-12-29T04:04:00-03:00 BSD forte familia 387: MIT/Sutherland 88/88 checks aprovados (pagina 03:46 America/Sao_Paulo; 2/11 no commit publicado, 9/11 com dois patches dos autores de 28/12, enunciados inalterados); Waterloo ainda em andamento (compare 11/11, Comparator 2/11, kernels 3/6, replay 18.085/18.108). Verificacao formal MIT concluida != revisao por pares (nenhuma) != reconhecimento Clay (Active, sem premio; so Poincare e solucao oficial)."
+ "ultima_verificacao": "2026-12-29T13:32:00-03:00",
+ "ultimo_alerta": "2026-12-29T13:32:00-03:00 BSD forte familia 387: Waterloo/Rubinstein (segunda verificacao independente) avancou — arvore com 2 patches: replay 18.108/18.108 e con-ron/con-leche/nanoda 10/10 aprovados; Comparator/paranoid 1/10 ainda em execucao (nao concluida). MIT/Sutherland segue 88/88 (9/11 com patches). Verificacao formal != revisao por pares (nenhuma) != reconhecimento Clay (Active, sem premio; so Poincare e solucao oficial)."
 }
