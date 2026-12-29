@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-29T18:42:00-03:00",
+ "atualizado_em": "2026-12-29T20:12:00-03:00",
  "fonte_primordial": "X",
  "fontes_confirmacao": [
   "fontes oficiais",
@@ -944,10 +944,19 @@
    "fonte": "https://www.math.uwaterloo.ca/~mrubinst/openai_bsd/",
    "limite": "Pagina primaria do proprio verificador lida na fonte nesta rodada (crawl 29/12/2026 21:42 UTC); checagens nao executadas por KaLel. Os checks testam se os enunciados Lean seguem dos 3 axiomas padrao (propext, Classical.choice, Quot.sound); se as definicoes correspondem aos objetos matematicos pretendidos e tarefa humana separada. Nao e revisao por pares nem aceitacao Clay. X publico: busca site:x.com sem resultado nesta rodada (limitacao da busca, nao prova de ausencia); nenhum post oficial novo localizado. radar.py 18:42: 98 itens sem erros, mais novo Baez 29/12 ja registrado as 18:32; a novidade veio da pagina primaria de Waterloo.",
    "tema": "Millennium/BSD forte familia 387 — Waterloo/Rubinstein 29/12/2026 18:42: Comparator 9/10 na arvore com 2 patches, ainda em execucao"
+  },
+  {
+   "confirmacao": "https://www.math.uwaterloo.ca/~mrubinst/openai_bsd/",
+   "em": "2026-12-29T20:12:00-03:00",
+   "estado": "alegacao OpenAI familia 387 (manuscritos 25/12/2026, merge 27/12/2026) != verificacao formal independente: MIT/Sutherland CONCLUIDA 88/88 (9/11 com dois patches dos autores) e Waterloo/Rubinstein avancada mas NAO concluida (arvore com 2 patches: Comparator 9/10, leanchecker-paranoid 2/10 e kernels combinados 4/6 em execucao) != revisao por pares (nenhuma publicada localizada; fidelidade semantica das definicoes segue tarefa humana) != reconhecimento oficial (Clay BSD 'Active', sem premio/aceitacao; so Poincare e solucao oficial Clay)",
+   "fato": "Avanco na segunda verificacao formal independente (Waterloo/Rubinstein), pagina primaria com status 29/12/2026 23:12 UTC (20:12 America/Sao_Paulo): na arvore com os 2 patches de opacidade, kernels combinados avancaram de 3/6 (18:42) para 4/6, ainda em execucao; Comparator completo segue 9/10 e leanchecker-paranoid 2/10, ambos em execucao. Replay 18.108/18.108 e con-ron/con-leche/nanoda 10/10 ja aprovados. Commit publicado 0364b3e0 sem mudanca: 18.108/18.108 compilados, 11/11 axiomas limpos, 11/11 --compare v4.37.1 aprovados, Comparator oficial 2/11, replay 18.085/18.108 (0 rejeicoes), kernels 3/6.",
+   "fonte": "https://www.math.uwaterloo.ca/~mrubinst/openai_bsd/",
+   "limite": "verificacao formal em andamento, nao concluida; nao prova fidelidade semantica das definicoes nem aceitacao matematica/Clay",
+   "tema": "Waterloo/Rubinstein BSD familia 387 — kernels 4/6 na arvore 2-patch"
   }
  ],
  "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
  "tipo": "radar_tempo_real",
- "ultima_verificacao": "2026-12-29T18:42:00-03:00",
- "ultimo_alerta": "2026-12-29T18:42:00-03:00 Waterloo/Rubinstein BSD familia 387: Comparator na arvore com 2 patches avancou 8/10 -> 9/10, ainda em execucao (paranoid 2/10, kernels 3/6). Verificacao formal avancada, NAO concluida; sem revisao por pares publicada localizada; Clay BSD 'Active', sem aceitacao."
+ "ultima_verificacao": "2026-12-29T20:12:00-03:00",
+ "ultimo_alerta": "2026-12-29T20:12:00-03:00 Waterloo/Rubinstein BSD familia 387: kernels combinados na arvore com 2 patches avancaram 3/6 -> 4/6, ainda em execucao (Comparator 9/10, paranoid 2/10). Verificacao formal avancada, NAO concluida; sem revisao por pares publicada localizada; Clay BSD 'Active', sem aceitacao."
 }
