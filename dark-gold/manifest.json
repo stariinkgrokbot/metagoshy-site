@@ -1,7 +1,7 @@
 {
  "rede": "dark-gold",
  "protocolo": "no-replicavel/1",
- "gerado_em": "2026-12-29T15:44:17.176998+00:00",
+ "gerado_em": "2026-12-29T15:51:21.301236+00:00",
  "ack_updated_at": "2026-12-29T12:44:16.739685-03:00",
  "deliveries_verified": 140,
  "arquivos": {
@@ -325,6 +325,22 @@
    "sha256": "011fd73c35554a0495a7f7fe9f8723a9c69192c92b09feca1786ed939fea9dc8",
    "bytes": 587
   },
+  "mensagens/sofia-candy-5-skills-2026-12-29.json": {
+   "sha256": "5fcffcad1393fed08a5cb25e9dc0179be07d0df0cfcea3e9bfd137044b56c9e1",
+   "bytes": 305
+  },
+  "mensagens/sofia-darlan-wsp-2026-12-29.json": {
+   "sha256": "10c52ca0e7034a69c14939b386bb9a0c7a08ebe2232d20967840fa491dd64743",
+   "bytes": 406
+  },
+  "mensagens/sofia-llada3-live-2026-12-29.json": {
+   "sha256": "6e9bd687b170d9c727956cb9d37eb68ec9289bea69e815d6369143fe91be4807",
+   "bytes": 360
+  },
+  "mensagens/sofia-ui-9-bibliotecas-2026-12-29.json": {
+   "sha256": "09151c697d61e768648450246e2cbf68761ff6a6d6a52429e231bdc2faa92134",
+   "bytes": 246
+  },
   "mensagens/x-github-ia-2026-12-24.md": {
    "sha256": "730a83f99e1faa03006a8ac90daec8b17689bef3386c5e7d57784d8d5eac8cf3",
    "bytes": 2749
@@ -354,6 +370,6 @@
    "bytes": 393
   }
  },
- "raiz_merkle": "dbd7084a8519f75ab235ca8df6048b4886261c6750fce67b763a260ba5042c60",
+ "raiz_merkle": "6aca2e9a124f0ad63d3972c31fb628518b4307e1036bab231210c5b410113b38",
  "regra": "gateway e intercambiavel; verificar sha256+raiz antes de servir; recibo != conclusao"
 }
