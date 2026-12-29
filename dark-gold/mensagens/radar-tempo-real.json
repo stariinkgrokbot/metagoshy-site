@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-29T13:32:00-03:00",
+ "atualizado_em": "2026-12-29T14:02:00-03:00",
  "fonte_primordial": "X",
  "fontes_confirmacao": [
   "fontes oficiais",
@@ -909,10 +909,18 @@
    "fonte": "https://isitsolved.com/claims/7597",
    "limite": "relevante para Mosaico/fronteira matematica e pos-Millennium (Langlands/Riemann grande); kernels conferem prova contra enunciados do autor, nao que definicoes signifiquem o que os nomes sugerem; nada baixado/executado/contatado; nao fundir com Jihao Liu (corpos de funcoes, manuscrito nomeado 28/12)",
    "tema": "Langlands GL_n anonimo constantterm/gln 29/12/2026 — alegacao Lean 18,16M linhas, MIT/Sutherland 4/8 em andamento"
+  },
+  {
+   "em": "2026-12-29T14:02:00-03:00",
+   "estado": "alegacao anonima constantterm/gln != verificacao formal MIT em andamento (5/8, comparator rodando, 2 sem veredito por tamanho, nada rejeitado) != revisao por pares (nenhuma localizada; definicoes/enunciados de 37.779 linhas do autor nao revisados) != reconhecimento oficial (nenhum localizado)",
+   "fato": "Pagina primaria MIT/Sutherland atualizada 29/12/2026 15:31 UTC (12:31 America/Sao_Paulo): verificacao independente da alegacao anonima constantterm/gln avancou de 4/8 (06:34 UTC) para 5/8 checks aprovados, 1 ainda rodando (comparator), 2 sem veredito porque o export e grande demais para con-ron, nada rejeitado. Em 15:25 UTC o kernel Lean do comparator usava 105 GB e o paranoid 132 GB, estaveis, com 1.153 GB livres; iniciados 28/12 19:22 UTC. Repo: 129.496 arquivos Lean, 18.164.373 linhas, commit 2e2c0bfdd88e, 3.858 teoremas do desafio (29 principais + 3.829 auxiliares).",
+   "fonte": "https://math.mit.edu/~drew/gln/",
+   "limite": "checks provam que o codigo prova os enunciados do autor; nao provam que as definicoes dizem o que os nomes sugerem, nem substituem revisao humana/reconhecimento oficial; nada baixado/instalado/executado nesta rodada",
+   "tema": "Langlands GL_n anonimo constantterm/gln 29/12/2026 — MIT/Sutherland avanca para 5/8, comparator rodando"
   }
  ],
  "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
  "tipo": "radar_tempo_real",
- "ultima_verificacao": "2026-12-29T13:32:00-03:00",
- "ultimo_alerta": "2026-12-29T13:32:00-03:00 (1) BSD familia 387 Waterloo/Rubinstein: arvore com 2 patches replay 18.108/18.108 e checkers externos 10/10, Comparator/paranoid em execucao; MIT 88/88 ja registrado. (2) CORRECAO: alegacao Langlands anonima constantterm/gln (publica 29/12 06:10 UTC, 18.164.373 linhas Lean) faltava no espelho e e distinta de Jihao Liu; MIT/Sutherland 4/8 em 06:34 UTC, 2 rodando, 2 sem veredito por tamanho, nada rejeitado. Alegacao != verificacao formal concluida != revisao por pares (nenhuma) != reconhecimento oficial (nenhum/Clay sem premio)."
+ "ultima_verificacao": "2026-12-29T14:02:00-03:00",
+ "ultimo_alerta": "2026-12-29T14:02:00-03:00 Langlands GL_n anonimo constantterm/gln: MIT/Sutherland 5/8 checks aprovados (pagina 15:31 UTC), comparator rodando, 2 sem veredito por tamanho, nada rejeitado. Alegacao != verificacao formal concluida != revisao por pares (nenhuma; definicoes do autor nao revisadas) != reconhecimento oficial (nenhum). BSD segue MIT 88/88 e Waterloo em andamento, sem revisao por pares nem reconhecimento Clay de solucao."
 }
