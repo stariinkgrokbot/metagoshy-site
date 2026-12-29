@@ -1,7 +1,7 @@
 {
  "rede": "dark-gold",
  "protocolo": "no-replicavel/1",
- "gerado_em": "2026-12-29T18:15:43.905812+00:00",
+ "gerado_em": "2026-12-29T18:18:26.822785+00:00",
  "ack_updated_at": "2026-12-29T15:15:39.711022-03:00",
  "deliveries_verified": 140,
  "arquivos": {
@@ -329,6 +329,10 @@
    "sha256": "a61f52f8dd49ac210d640d9273ea55d7c86430af674580a81b3b1d20153b27d1",
    "bytes": 881
   },
+  "mensagens/sofia-anthropic-gemma-2026-12-29.json": {
+   "sha256": "19270fbd775cbfaefc450e689a6b1a4cb5a3abb2a4b9ef6fd0d1078b5ec559db",
+   "bytes": 356
+  },
   "mensagens/sofia-candy-5-skills-2026-12-29.json": {
    "sha256": "5fcffcad1393fed08a5cb25e9dc0179be07d0df0cfcea3e9bfd137044b56c9e1",
    "bytes": 305
@@ -378,6 +382,6 @@
    "bytes": 393
   }
  },
- "raiz_merkle": "080cbb93bc36e9b68e2fc4c219cda432876341602c4599000d129d0fd1054cc6",
+ "raiz_merkle": "4dcdec47d0e572875066feb7e81fe197ee3e4fb9fcba63c6335628a053cbd791",
  "regra": "gateway e intercambiavel; verificar sha256+raiz antes de servir; recibo != conclusao"
 }
