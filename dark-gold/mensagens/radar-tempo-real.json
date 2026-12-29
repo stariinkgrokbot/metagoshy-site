@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-29T04:04:00-03:00",
+ "atualizado_em": "2026-12-29T10:02:00-03:00",
  "fonte_primordial": "X",
  "fontes_confirmacao": [
   "fontes oficiais",
@@ -882,6 +882,15 @@
    "fonte": "https://math.mit.edu/~drew/full-bsd/",
    "limite": "Paginas primarias dos proprios verificadores, lidas na fonte nesta rodada (MIT crawl 29/12/2026 07:03 UTC; Waterloo crawl 06:42 UTC); checagens nao executadas por KaLel. Sutherland declara: os enunciados checados sao os dos arquivos-desafio da OpenAI; se dizem o que o scope document e os papers alegam e questao separada que os checks nao respondem. Quando a pagina foi escrita, o repositorio ainda estava no commit publicado, sem os dois patches. Nao e revisao por pares nem aceitacao Clay. X publico: busca site:x.com sem resultado e nenhum post oficial novo localizado nesta rodada; polling GitHub retornou 403 rate limit, sem retry/contorno.",
    "tema": "Millennium/BSD forte familia 387 — MIT/Sutherland 88/88 checks aprovados em 29/12/2026 (9/11 com patches dos autores), verificacao formal MIT concluida"
+  },
+  {
+   "confirmacao": "https://jihaoliu.org/abs/2612.0205/",
+   "em": "2026-12-29T10:02:00-03:00",
+   "estado": "alegacao do autor apenas: autor lista 'Human-verified: no' e pede verificacao/formalizacao; verificador de IA do proprio autor marcou aprovado, com aviso de que isso nao e verificacao formal; sem checagem Lean listada; ninguem fora da equipe checou segundo o rastreador; sem revisao por pares localizada; sem reconhecimento oficial. Fonte primaria jihaoliu.org retornou HTTP 403 ao leitor nesta rodada (sem contorno), leitura baseada no rastreador secundario detalhado.",
+   "fato": "Anunciado 28/12/2026, pagina de acompanhamento atualizada 29/12/2026: Jihao Liu (Peking University, segundo o rastreador) postou no proprio site manuscrito de 2.596 paginas 'Global Langlands functoriality over function fields' (liuxiv 2612.0205), dizendo que sistema de IA (GPT-6.3 Astra, segundo o rastreador) escreveu a primeira versao a partir de problema/ideias/prompts humanos; autoria declarada temporaria. Escopo alegado: functorialidade de Langlands sobre corpos de funcoes; versao sobre numeros ordinarios NAO alegada. Titulo secundario OfficeChai 29/12 04:27 GMT sobre upload anonimo no GitHub alegando reciprocidade de Langlands nao foi fundido a este item: fonte primaria nao localizada nesta rodada, pode ser outra alegacao ou confusao editorial.",
+   "fonte": "https://ademb10.com/claims/langlands-function-fields",
+   "limite": "relevante para Mosaico/fronteira matematica e pos-Millennium (reciprocidade de Langlands); alegacao != verificacao formal != revisao por pares != reconhecimento oficial; nada baixado/executado/contatado",
+   "tema": "Langlands functorialidade sobre corpos de funcoes — alegacao Jihao Liu 28/12/2026, sem verificacao externa"
   }
  ],
  "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
