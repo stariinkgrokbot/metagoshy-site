@@ -1,7 +1,7 @@
 {
  "rede": "dark-gold",
  "protocolo": "no-replicavel/1",
- "gerado_em": "2026-12-29T15:08:32.213871+00:00",
+ "gerado_em": "2026-12-29T15:11:28.836744+00:00",
  "ack_updated_at": "2026-12-29T12:00:01.756748-03:00",
  "deliveries_verified": 140,
  "arquivos": {
@@ -241,6 +241,10 @@
    "sha256": "ebd3ade83d4780c276def5b0d253f178aa385c58a01c95f02b21567616cb1a13",
    "bytes": 2687
   },
+  "mensagens/sofhia-antigravity-48-skills-2026-12-29.json": {
+   "sha256": "9d7b5c1fbb85783f059b61e510acec23f101ee394372406e0d6bec20c513f2d9",
+   "bytes": 976
+  },
   "mensagens/sofhia-aprovacao.json": {
    "sha256": "55032d0e18715b10f75e5edac99a6e72f88bbc99b771f6d803aa0ce422512f82",
    "bytes": 1435
@@ -317,6 +321,10 @@
    "sha256": "ff36e85941b0882b8cd50e2074fee1a42eb194f61f2130cc85d909526b7392d0",
    "bytes": 6712
   },
+  "mensagens/sofia-anime-12-repos-2026-12-29.json": {
+   "sha256": "011fd73c35554a0495a7f7fe9f8723a9c69192c92b09feca1786ed939fea9dc8",
+   "bytes": 587
+  },
   "mensagens/x-github-ia-2026-12-24.md": {
    "sha256": "730a83f99e1faa03006a8ac90daec8b17689bef3386c5e7d57784d8d5eac8cf3",
    "bytes": 2749
@@ -346,6 +354,6 @@
    "bytes": 393
   }
  },
- "raiz_merkle": "93c209aa146957cffd9e4168cce8d4d5d23b3b118ac23b351bfd559f1ca329d2",
+ "raiz_merkle": "f4c1aaa1a447799b83332f2a185d8b2fa31502a21be926863f4c1883e7f794be",
  "regra": "gateway e intercambiavel; verificar sha256+raiz antes de servir; recibo != conclusao"
 }
