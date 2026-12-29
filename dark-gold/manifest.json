@@ -1,8 +1,8 @@
 {
  "rede": "dark-gold",
  "protocolo": "no-replicavel/1",
- "gerado_em": "2026-12-29T18:18:26.822785+00:00",
- "ack_updated_at": "2026-12-29T15:15:39.711022-03:00",
+ "gerado_em": "2026-12-29T18:31:00.396526+00:00",
+ "ack_updated_at": "2026-12-29T15:29:35.729957-03:00",
  "deliveries_verified": 140,
  "arquivos": {
   ".vercel/project.json": {
@@ -234,8 +234,8 @@
    "bytes": 316
   },
   "mensagens/sofhia-ack.json": {
-   "sha256": "da9f0b0ad2b9b3676b6b87d2c837c75f7829b374cff934521d9c7beeacdb8551",
-   "bytes": 185035
+   "sha256": "a4a24e25a6c41a56a6a249de30f43368cae1477aef12b3c1dba6a1eb34263a55",
+   "bytes": 178471
   },
   "mensagens/sofhia-anatomia-cerebral.json": {
    "sha256": "ebd3ade83d4780c276def5b0d253f178aa385c58a01c95f02b21567616cb1a13",
@@ -333,6 +333,10 @@
    "sha256": "19270fbd775cbfaefc450e689a6b1a4cb5a3abb2a4b9ef6fd0d1078b5ec559db",
    "bytes": 356
   },
+  "mensagens/sofia-apis-mundiais-ponta-2026-12-29.json": {
+   "sha256": "4c366100aafa507b1dcd483de1b24df3a5314e1c69d8c053f20d9dd5f6d1312c",
+   "bytes": 472
+  },
   "mensagens/sofia-candy-5-skills-2026-12-29.json": {
    "sha256": "5fcffcad1393fed08a5cb25e9dc0179be07d0df0cfcea3e9bfd137044b56c9e1",
    "bytes": 305
@@ -382,6 +386,6 @@
    "bytes": 393
   }
  },
- "raiz_merkle": "4dcdec47d0e572875066feb7e81fe197ee3e4fb9fcba63c6335628a053cbd791",
+ "raiz_merkle": "c6e712325b23ad440390b65fea6f682c017699bc36c3eed1398017b348416c2b",
  "regra": "gateway e intercambiavel; verificar sha256+raiz antes de servir; recibo != conclusao"
 }
