@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-29T17:46:00-03:00",
+ "atualizado_em": "2026-12-29T18:32:00-03:00",
  "fonte_primordial": "X",
  "fontes_confirmacao": [
   "fontes oficiais",
@@ -926,10 +926,19 @@
    "fonte": "https://www.math.uwaterloo.ca/~mrubinst/openai_bsd/",
    "limite": "Paginas primarias dos proprios verificadores lidas na fonte nesta rodada (crawl 29/12/2026 20:47 UTC); checagens nao executadas por KaLel. Os checks testam se os enunciados Lean seguem dos 3 axiomas padrao (propext, Classical.choice, Quot.sound); se as definicoes correspondem aos objetos matematicos pretendidos e tarefa humana separada. Nao e revisao por pares nem aceitacao Clay. X publico: busca site:x.com sem resultado nesta rodada (limitacao da busca, nao prova de ausencia); nenhum post oficial novo localizado. Evento do hook (12 itens Bing News 09/09-28/12/2026, count=98) era duplicado/antigo; a novidade veio da pagina primaria de Waterloo.",
    "tema": "Millennium/BSD forte familia 387 — Waterloo/Rubinstein 29/12/2026 17:46: Comparator 8/10 e paranoid 2/10 na arvore com 2 patches, ainda em execucao"
+  },
+  {
+   "confirmacao": "https://www.techtimes.com/articles/333131/20261229/john-baez-reframes-navier-stokes-problem-conjectures-typical-flows-stay-smooth-amid-blowup-claims.htm",
+   "em": "2026-12-29T18:32:00-03:00",
+   "estado": "conjectura nova formulada por John Baez (post/alegacao) != verificacao formal (nenhuma; e problema proposto, nao prova) != revisao por pares (nenhuma; blog Azimuth) != reconhecimento oficial (nenhum; nao e problema Clay, e candidato pos-Millennium do autor). Alegacoes anteriores Navier-Stokes seguem separadas: OpenAI set/2026 com Lean segundo Baez; Buckmaster/Alpoge nov/2026 sem forca, nao verificada segundo Baez; Clay sem aceitacao localizada, so Poincare e oficial.",
+   "fato": "John Baez publicou em 29/12/2026 o quinto de sete candidatos a problemas pos-Millennium (Azimuth, 'Post-Millennium Problem 5: The Zeroth Law of Turbulence'; Bing News registrou 29/12 13:12 GMT, TechTimes noticiou no mesmo dia). Reformula Navier-Stokes: conjectura que, para dados iniciais e forca tipicos (combinacoes gaussianas das primeiras N autofuncoes do operador de Stokes num cubo com paredes sem deslizamento), com probabilidade 1 a solucao fica suave para todo tempo (regularidade generica) e vale a lei zero da turbulencia, com taxa de dissipacao de energia limitada inferiormente por c.U^3/L independente da viscosidade. O proprio Baez diz que e o problema de que menos tem certeza e pede correcoes/sugestoes.",
+   "fonte": "https://johncarlosbaez.wordpress.com/2026/12/29/post-millennium-problem-5/",
+   "limite": "formulacao de problema/conjectura, nao solucao de Navier-Stokes nem avanco de verificacao das alegacoes de blowup; relevante para Mosaico/fronteira pos-Millennium; nada baixado/executado/contatado",
+   "tema": "Baez Post-Millennium Problem 5 (Navier-Stokes / lei zero da turbulencia) 29/12/2026"
   }
  ],
  "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
  "tipo": "radar_tempo_real",
- "ultima_verificacao": "2026-12-29T17:46:00-03:00",
- "ultimo_alerta": "2026-12-29T17:46:00-03:00 BSD familia 387: Waterloo/Rubinstein avancou na arvore com 2 patches para Comparator 8/10 e leanchecker-paranoid 2/10 (status 20:46 UTC), ainda em execucao, 0 rejeicoes; MIT/Sutherland segue 88/88. Alegacao != verificacao formal concluida (Waterloo nao concluiu) != revisao por pares (nenhuma localizada; definicoes em auditoria humana) != reconhecimento oficial Clay (BSD 'Active', sem premio; so Poincare e oficial). Langlands GL_n anonimo segue MIT 5/8, comparator rodando."
+ "ultima_verificacao": "2026-12-29T18:32:00-03:00",
+ "ultimo_alerta": "2026-12-29T18:32:00-03:00 Baez Post-Millennium Problem 5 (29/12/2026): nova conjectura Navier-Stokes/lei zero da turbulencia para fluxos tipicos (regularidade generica + dissipacao >= c.U^3/L). E formulacao de problema, nao prova: sem verificacao formal, sem revisao por pares, sem reconhecimento oficial/Clay. Blowup OpenAI set/2026 (Lean) e Buckmaster/Alpoge nov/2026 (nao verificada) seguem alegacoes separadas."
 }
