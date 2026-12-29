@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-29T14:02:00-03:00",
+ "atualizado_em": "2026-12-29T17:46:00-03:00",
  "fonte_primordial": "X",
  "fontes_confirmacao": [
   "fontes oficiais",
@@ -917,10 +917,19 @@
    "fonte": "https://math.mit.edu/~drew/gln/",
    "limite": "checks provam que o codigo prova os enunciados do autor; nao provam que as definicoes dizem o que os nomes sugerem, nem substituem revisao humana/reconhecimento oficial; nada baixado/instalado/executado nesta rodada",
    "tema": "Langlands GL_n anonimo constantterm/gln 29/12/2026 — MIT/Sutherland avanca para 5/8, comparator rodando"
+  },
+  {
+   "confirmacao": "https://math.mit.edu/~drew/full-bsd/",
+   "em": "2026-12-29T17:46:00-03:00",
+   "estado": "alegacao OpenAI familia 387 (manuscritos 25/12/2026, merge 27/12/2026) != verificacao formal independente: MIT/Sutherland CONCLUIDA 88/88 (9/11 com dois patches dos autores; pagina sem mudanca desde 29/12 06:46 UTC) e Waterloo/Rubinstein avancada mas NAO concluida (arvore com 2 patches: Comparator 8/10 e leanchecker-paranoid 2/10 em execucao, kernels combinados 3/6) != revisao por pares (nenhuma publicada localizada; fidelidade semantica das definicoes segue tarefa humana, declarada pelos dois verificadores) != reconhecimento oficial (Clay BSD 'Active', sem premio/aceitacao; so Poincare e solucao oficial Clay)",
+   "fato": "Avanco na segunda verificacao formal independente (Waterloo/Rubinstein), pagina primaria com status 29/12/2026 20:46 UTC (17:46 America/Sao_Paulo): no commit publicado 0364b3e0, 18.108/18.108 modulos compilados, 11/11 axiomas limpos, 11/11 pares desafio/solucao aprovados em con-ron/con-leche --compare (v4.37.1), kernels combinados 3/6, Comparator oficial 2/11 e replay 18.085/18.108 (0 rejeicoes). Na arvore com os 2 patches de opacidade (6 arquivos de prova, 0 arquivos-desafio): replay 18.108/18.108, con-ron/con-leche/nanoda 10/10 cada, Comparator completo avancou de 1/10 (13:32) para 8/10 e leanchecker-paranoid de 1/10 para 2/10, ambos ainda em execucao; kernels combinados 3/6. MIT/Sutherland BSD segue 88/88 sem atualizacao (pagina 29/12 06:46 UTC) e Langlands GL_n anonimo segue 5/8 (pagina 29/12 15:31 UTC, comparator rodando, nada rejeitado).",
+   "fonte": "https://www.math.uwaterloo.ca/~mrubinst/openai_bsd/",
+   "limite": "Paginas primarias dos proprios verificadores lidas na fonte nesta rodada (crawl 29/12/2026 20:47 UTC); checagens nao executadas por KaLel. Os checks testam se os enunciados Lean seguem dos 3 axiomas padrao (propext, Classical.choice, Quot.sound); se as definicoes correspondem aos objetos matematicos pretendidos e tarefa humana separada. Nao e revisao por pares nem aceitacao Clay. X publico: busca site:x.com sem resultado nesta rodada (limitacao da busca, nao prova de ausencia); nenhum post oficial novo localizado. Evento do hook (12 itens Bing News 09/09-28/12/2026, count=98) era duplicado/antigo; a novidade veio da pagina primaria de Waterloo.",
+   "tema": "Millennium/BSD forte familia 387 — Waterloo/Rubinstein 29/12/2026 17:46: Comparator 8/10 e paranoid 2/10 na arvore com 2 patches, ainda em execucao"
   }
  ],
  "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
  "tipo": "radar_tempo_real",
- "ultima_verificacao": "2026-12-29T14:02:00-03:00",
- "ultimo_alerta": "2026-12-29T14:02:00-03:00 Langlands GL_n anonimo constantterm/gln: MIT/Sutherland 5/8 checks aprovados (pagina 15:31 UTC), comparator rodando, 2 sem veredito por tamanho, nada rejeitado. Alegacao != verificacao formal concluida != revisao por pares (nenhuma; definicoes do autor nao revisadas) != reconhecimento oficial (nenhum). BSD segue MIT 88/88 e Waterloo em andamento, sem revisao por pares nem reconhecimento Clay de solucao."
+ "ultima_verificacao": "2026-12-29T17:46:00-03:00",
+ "ultimo_alerta": "2026-12-29T17:46:00-03:00 BSD familia 387: Waterloo/Rubinstein avancou na arvore com 2 patches para Comparator 8/10 e leanchecker-paranoid 2/10 (status 20:46 UTC), ainda em execucao, 0 rejeicoes; MIT/Sutherland segue 88/88. Alegacao != verificacao formal concluida (Waterloo nao concluiu) != revisao por pares (nenhuma localizada; definicoes em auditoria humana) != reconhecimento oficial Clay (BSD 'Active', sem premio; so Poincare e oficial). Langlands GL_n anonimo segue MIT 5/8, comparator rodando."
 }
