@@ -1,7 +1,7 @@
 {
  "rede": "dark-gold",
  "protocolo": "no-replicavel/1",
- "gerado_em": "2026-12-29T15:04:16.079620+00:00",
+ "gerado_em": "2026-12-29T15:08:32.213871+00:00",
  "ack_updated_at": "2026-12-29T12:00:01.756748-03:00",
  "deliveries_verified": 140,
  "arquivos": {
@@ -293,6 +293,10 @@
    "sha256": "59649fbfbc609417c98205dad13bcbba1675a5bf27f97f68dea70bbb50b17363",
    "bytes": 290
   },
+  "mensagens/sofhia-short-dramas-2026-12-29.json": {
+   "sha256": "ef00a1c9f00f0b856c31350ffd8e5d767a94773e30eac76c040304a3acab3d8f",
+   "bytes": 460
+  },
   "mensagens/sofhia-skills.json": {
    "sha256": "009e2308ed76ece342d40f298ebf65eba5165844676d3d0e306115aab32421d1",
    "bytes": 4127
@@ -342,6 +346,6 @@
    "bytes": 393
   }
  },
- "raiz_merkle": "6caec7a7a48536ee3511653959c647fdacf35648dbb45b5e064cd63cb740e799",
+ "raiz_merkle": "93c209aa146957cffd9e4168cce8d4d5d23b3b118ac23b351bfd559f1ca329d2",
  "regra": "gateway e intercambiavel; verificar sha256+raiz antes de servir; recibo != conclusao"
 }
