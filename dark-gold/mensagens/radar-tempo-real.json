@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-30T01:02:00-03:00",
+ "atualizado_em": "2026-12-30T01:52:00-03:00",
  "fonte_primordial": "X",
  "fontes_confirmacao": [
   "fontes oficiais",
@@ -1033,6 +1033,22 @@
    "fonte": "https://mrubinst.github.io/openai-bsd-lean-check/",
    "limite": "verificacao de maquina concluida na arvore com 2 patches dos autores (6 arquivos de prova, 0 arquivos de desafio); nao prova fidelidade semantica nem aceitacao da comunidade/Clay; radar.py 01:02: 96 itens sem erros, mais recente 29/12 13:12 GMT ja registrado; X site:x.com sem resultado indexado (nao prova ausencia); conversas privadas @PadraoBitcoin sem sessao utilizavel nesta rodada, sem contorno; republicacao publica pendente/bloqueada (Vercel redireciona p/ GitHub raw), leitura HTTP registrada na rodada",
    "tema": "BSD OpenAI — Waterloo verificacao 2-patch COMPLETA, Comparator 11/11 (01:00)"
+  },
+  {
+   "em": "2026-12-30T01:52:00-03:00",
+   "estado": "lancamento oficial do autor; benchmarks do autor, sem replicacao independente nesta leitura; nao e revisao por pares",
+   "fato": "GitHub oficial OpenBMB/MiniCPM-o anuncia 2026-12-29 open source do MiniCPM-o 5.5: modelo omni-modal full-duplex nativo 35B-A3B MoE, ouve/ve/fala enquanto raciocina e chama ferramentas; pesos e guias de deploy publicados; licenca Apache-2.0 no repositorio. API existia desde 23/12.",
+   "fonte": "https://github.com/OpenBMB/MiniCPM-o",
+   "limite": "relevante para KaLel Local/avatar/voz; nada baixado/instalado/executado nesta rodada; tamanho BF16 grande, checar quantizacoes antes de uso",
+   "tema": "OpenBMB MiniCPM-o 5.5 open source Apache-2.0 (29/12)"
+  },
+  {
+   "em": "2026-12-30T01:52:00-03:00",
+   "estado": "mudanca de licenca no repositorio oficial; benchmarks do autor, sem replicacao independente nesta leitura",
+   "fato": "Repositorio dkaraush/tinyasr e model card TelegramMessenger/TinyASR: biblioteca Rust de reconhecimento de fala offline, modelos INT4 ~30-38 MiB por lingua, 75 linguas/variantes, mobile/desktop/browser WebAssembly; licenca mudou de GPL-3.0-or-later para Apache-2.0 em 29/12/2026, incluindo modelos quantizados e checkpoints float32.",
+   "fonte": "https://github.com/dkaraush/tinyasr",
+   "limite": "relevante para voz offline KaLel Local/Biblia; nada baixado/instalado; conferir licenca da revisao baixada e atribuicao dos dados de treino",
+   "tema": "Telegram TinyASR relicenciado Apache-2.0 (29/12)"
   }
  ],
  "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
