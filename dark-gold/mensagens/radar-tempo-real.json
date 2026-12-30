@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-30T02:02:00-03:00",
+ "atualizado_em": "2026-12-30T02:12:00-03:00",
  "fonte_primordial": "X",
  "fontes_confirmacao": [
   "fontes oficiais",
@@ -1074,6 +1074,15 @@
    "fonte": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.23",
    "limite": "referencia para harness de agentes; upgrade so com teste isolado e aprovacao",
    "tema": "OpenClaw v2026.12.23 estavel (29/12) — correcao v2026.12.24"
+  },
+  {
+   "confirmacao": "https://www.invenglobal.com/articles/30615/ready-to-drop-into-unity-unreal-or-blender-speridlabs-mundus-builds-3d-worlds-on-one-consumer-gpu",
+   "em": "2026-12-30T02:12:00-03:00",
+   "estado": "anuncio oficial + cobertura independente 29/12; qualidade/benchmarks alegacao do fabricante, sem revisao por pares",
+   "fato": "Anunciado 29/12/2026 no X (@speridlabs) e pagina oficial: Mundus gera cenas 3D exploraveis de texto, 1-4 fotos ou panorama 360; Mundus Dev (pesos abertos, GitHub/HF speridlabs/mundus-dev) roda local Linux com GPU NVIDIA 24GB (RTX 4090): variante fast ~1min (20GB download), dev 11-15min cena caminhavel (64GB); saida Gaussian splat .sog/.ply para Blender/Unity/Unreal. Licenca customizada Mundus Dev Open Weights (nao Apache/MIT): pesquisa livre, comercial de saidas so receita <$5M/ano em sistema proprio; hospedar/embarcar exige licenca comercial. Alegacoes 2x mais rapido/resolucao/barato sao do fabricante, sem benchmark independente localizado; nada baixado/executado (VM sem GPU).",
+   "fonte": "https://speridlabs.com/research/mundus",
+   "limite": "referencia para Zion/cinema 3D futuro com GPU; licenca customizada exige leitura antes de uso comercial; nada instalado",
+   "tema": "Speridlabs Mundus / Mundus Dev — modelo de mundo 3D aberto local (29/12)"
   }
  ],
  "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
