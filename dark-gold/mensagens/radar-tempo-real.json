@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-30T06:32:00-03:00",
+ "atualizado_em": "2026-12-30T07:12:00-03:00",
  "fonte_primordial": "X",
  "fontes_confirmacao": [
   "fontes oficiais",
@@ -1134,6 +1134,14 @@
    "fonte": "https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/",
    "limite": "contexto de infra/capital de IA; nenhuma acao de investimento",
    "tema": "Oracle/Broadcom US$15,7 bi para chips Jalapeno da OpenAI — relato 29/12, Reuters 30/12"
+  },
+  {
+   "em": "2026-12-30T07:12:00-03:00",
+   "tema": "AWS Bedrock Managed Agents for OpenAI (preview 28/12) — loop Codex gerenciado, execucao no cliente",
+   "fato": "Post oficial AWS 28/12/2026 (verificado na fonte primaria 30/12): Amazon Bedrock Managed Agents for OpenAI roda o harness Codex da OpenAI como servico gerenciado no Bedrock — loop do agente, estado de sessao duravel, compactacao de contexto, orquestracao de subagentes (multi_agent), skills SKILL.md e ferramentas MCP; comandos/ferramentas locais executam em ambiente do cliente (nenhum, self-hosted ou AgentCore Runtime) via codex exec-server com conexao de saida; autenticacao IAM SigV4 em vez de chave OpenAI, API no padrao OpenAI Agents API (/openai/v1/); preview em 4 regioes (us-east-1, us-east-2, us-west-2, ap-south-1), sem taxa extra do BMA no preview, inferencia e recursos AWS cobrados",
+   "fonte": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+   "estado": "anuncio oficial AWS verificado na fonte primaria; preview, sem data de GA localizada; precos/regioes segundo AWS e guias secundarios 28-30/12",
+   "limite": "referencia de arquitetura para Zion/Dark Gold (loop gerenciado + execucao sob controle do dono + identidade/permissoes + skills); nada contratado/instalado/executado, inferencia paga, sem conta AWS usada; nao e rota gratuita nem substitui rede propria"
   }
  ],
  "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
