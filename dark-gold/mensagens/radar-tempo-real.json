@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-30T01:52:00-03:00",
+ "atualizado_em": "2026-12-30T02:02:00-03:00",
  "fonte_primordial": "X",
  "fontes_confirmacao": [
   "fontes oficiais",
@@ -1049,14 +1049,39 @@
    "fonte": "https://github.com/dkaraush/tinyasr",
    "limite": "relevante para voz offline KaLel Local/Biblia; nada baixado/instalado; conferir licenca da revisao baixada e atribuicao dos dados de treino",
    "tema": "Telegram TinyASR relicenciado Apache-2.0 (29/12)"
+  },
+  {
+   "confirmacao": "https://www.globenewswire.com/news-release/2026/12/29/3428160/0/en/hindsight-ai-launches-flywheel-an-open-source-platform-for-outcome-driven-agent-teams.html",
+   "em": "2026-12-30T02:02:00-03:00",
+   "estado": "lancamento oficial do fabricante; numeros de downloads sao do fabricante, sem replicacao independente; nada baixado/instalado",
+   "fato": "Anunciado 29/12/2026 (GlobeNewswire 12:28 ET): Flywheel, plataforma open source MIT para equipes persistentes de agentes orientadas a KPI/outcome por meses, sobre a camada de memoria Hindsight; repo github.com/hindsightai/flywheel (MIT confirmado na API GitHub, push 30/12 03:11Z=00:11 America/Sao_Paulo). Roda sessoes Claude Code/Codex na assinatura/chave do usuario, Node.js >=22.19; sem modelo proprio.",
+   "fonte": "https://github.com/hindsightai/flywheel",
+   "limite": "referencia de desenho para Zion/equipes por KPI com memoria; custo de tokens e do usuario; nao testado",
+   "tema": "Hindsight AI Flywheel open source MIT (29/12)"
+  },
+  {
+   "em": "2026-12-30T02:02:00-03:00",
+   "estado": "preprint + pesos abertos; benchmarks autorrelatados, sem replicacao independente; nada baixado/instalado",
+   "fato": "Publicado 29/12/2026: Marlin, memoria KV recorrente sem parametros extras para modelos em loop (arXiv:2612.39723); Marlin-4B sobre Qwen3.5-4B, Q4_K_M 2,6 GB, contexto 256K, Apache-2.0 no cartao Hugging Face SimeronAI/Marlin-4B; Marlin-9B Apache-2.0, variante Dory OpenMDW-1.1. Repo github.com/simeronAI/marlin push 29/12 19:10Z. Benchmarks dos autores: 66,0% media 6 exames, 114,9 tok/s M4 Max.",
+   "fonte": "https://huggingface.co/SimeronAI/Marlin-4B",
+   "limite": "candidato a teste isolado KaLel Local/Mirror em hardware compativel; ganho de inteligencia medido segue 0% ate teste proprio",
+   "tema": "Simeron Marlin-4B/9B open weights Apache-2.0 (29/12)"
+  },
+  {
+   "em": "2026-12-30T02:02:00-03:00",
+   "estado": "fato verificado na fonte primaria GitHub; alegacao secundaria corrigida; nada instalado/atualizado",
+   "fato": "API GitHub openclaw/openclaw (MIT) em 30/12 02:02 America/Sao_Paulo: release estavel mais recente v2026.12.23 publicada 29/12 06:20:53Z (03:20 America/Sao_Paulo); v2026.12.24 existe so como beta.2/beta.3 pre-release (28/12). Cobertura secundaria que afirmou v2026.12.24 estavel em 30/12 02:39Z nao confere com a fonte primaria nesta leitura.",
+   "fonte": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.23",
+   "limite": "referencia para harness de agentes; upgrade so com teste isolado e aprovacao",
+   "tema": "OpenClaw v2026.12.23 estavel (29/12) — correcao v2026.12.24"
   }
  ],
  "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
  "tipo": "radar_tempo_real",
  "ultima_verificacao": {
-  "em": "2026-12-30T01:02:00-03:00",
-  "observacao": "hook 8fad14ae: count 96, 12 itens Bing News (16/12 a 28/12/2026, mais recente 28/12 09:46:56 GMT=06:46 America/Sao_Paulo) sobre alegacao BSD/Millennium ja registrada (121 itens ate 29/12 23:40); X site:x.com sem resultado indexado (nao prova ausencia). Fonte primaria Waterloo avancou alem do registro: arvore 2-patch completa. Republicacao externa nao executada nesta rodada: rota encontrada apenas em registro local que nao passou verificacao de seguranca; bloqueio registrado sem fingir publicacao. JSON local com 122 itens (item 01:00 registrado uma unica vez; duplicata simultanea removida).",
-  "resultado": "novidade relevante real verificada na fonte primaria Waterloo (atualizada 01:00 America/Sao_Paulo); payload Bing duplicado da alegacao ja registrada"
+  "em": "2026-12-30T02:02:00-03:00",
+  "observacao": "radar.py 97 itens sem erros (Bing 49/HN 30/GitHub 10/arXiv 8), mais recente 29/12 Baez/BSD ja registrados; X site:x.com sem resultado indexado (nao prova ausencia); conversas privadas @PadraoBitcoin sem sessao utilizavel nesta rota, ausencia nao comprovada",
+  "resultado": "3 novidades verificadas de IA aberta 29/12 ainda nao registradas (Flywheel MIT, Marlin Apache-2.0, OpenClaw v2026.12.23 com correcao da alegacao v2026.12.24); Milenio sem fato novo posterior a 29/12"
  },
  "ultimo_alerta": "2026-12-30T01:00:00-03:00 Waterloo/Rubinstein BSD familia 387: verificacao formal na arvore com 2 patches CONCLUIDA (replay 18.108/18.108, Comparator 11/11, kernels 6/6, paranoid 10/10). Commit publicado segue com Comparator 2/11 e replay 18.085/18.108. Sem revisao por pares publicada localizada; Clay BSD Active, sem aceitacao/premio."
 }
