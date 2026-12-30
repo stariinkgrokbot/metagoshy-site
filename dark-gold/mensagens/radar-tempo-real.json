@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29T22:47:00-03:00",
+  "atualizado_em": "2026-12-29T23:40:00-03:00",
   "fonte_primordial": "X",
   "fontes_confirmacao": [
     "fontes oficiais",
@@ -1007,14 +1007,31 @@
       "fonte": "https://mrubinst.github.io/openai-bsd-lean-check/",
       "limite": "verificacao de maquina em andamento, nao concluida; nao prova fidelidade semantica nem aceitacao da comunidade/Clay; payload do hook 22:48 (count 84): 12 itens Bing News antigos (09/09 a 28/12/2026) ja deduplicados; erro GitHub 403 rate limit no payload, sem nova chamada ao GitHub e sem contorno, republicacao publica bloqueada nesta rodada (rota Vercel redireciona para GitHub raw); busca publica site:x.com sem resultado (limitacao de indexacao, nao prova de ausencia)",
       "tema": "BSD OpenAI — Waterloo leanchecker-paranoid 7/10 (22:47)"
+    },
+    {
+      "confirmacao": "https://mrubinst.github.io/openai-bsd-lean-check/",
+      "em": "2026-12-29T23:21:00-03:00",
+      "estado": "alegacao OpenAI familia 387 (manuscritos 25/12/2026, merge 27/12/2026) != verificacao formal independente: MIT/Sutherland CONCLUIDA 88/88 (9/11 com dois patches dos autores) e Waterloo/Rubinstein avancada mas NAO concluida (arvore com 2 patches: replay 18.108/18.108, kernels combinados 6/6, Comparator 9/10 e leanchecker-paranoid por desafio 9/10, 1 em execucao) != revisao por pares (nenhuma publicada localizada; fidelidade semantica das definicoes segue tarefa humana) != reconhecimento oficial (Clay sem premio/aceitacao; so Poincare e solucao oficial Clay)",
+      "fato": "Avanco incremental na segunda verificacao formal independente (Waterloo/Rubinstein), pagina primaria atualizada 2026-12-30 02:21 UTC (23:21 America/Sao_Paulo de 29/12): na arvore com os 2 patches de opacidade, leanchecker-paranoid por desafio avancou de 7/10 (22:47) para 9/10, ainda em execucao (1 restante); Comparator completo segue 9/10 (+ MonodromyIndependence inalterado = 10/11) e kernels combinados 6/6, 0 erros. Replay 18.108/18.108 e con-ron/con-leche/nanoda 10/10 ja aprovados. Commit publicado 0364b3e0 sem mudanca: 18.108/18.108 compilados, 11/11 axiomas limpos, 11/11 --compare v4.37.1 aprovados, Comparator oficial 2/11, replay 18.085/18.108, kernels 3/6.",
+      "fonte": "https://mrubinst.github.io/openai-bsd-lean-check/",
+      "limite": "verificacao de maquina em andamento, nao concluida; nao prova fidelidade semantica nem aceitacao da comunidade/Clay; radar.py 23:22: 86 itens, erro GitHub 403 rate limit (parada dura da rodada para GitHub, sem contorno); busca publica site:x.com sem resultado (limitacao de indexacao, nao prova de ausencia); conversas privadas @PadraoBitcoin nao acessadas nesta rota, ausencia de link novo nao comprovada; republicacao publica bloqueada nesta rodada (rota Vercel redireciona para GitHub raw)",
+      "tema": "BSD OpenAI — Waterloo leanchecker-paranoid 9/10 (23:21)"
+    },
+    {
+      "em": "2026-12-29T23:40:00-03:00",
+      "estado": "verificacao formal independente avancada, NAO concluida no commit publicado; sem revisao por pares publicada localizada; reconhecimento oficial Clay ausente (BSD Active, sem aceitacao/premio; so Poincare oficial)",
+      "fato": "Pagina primaria Waterloo/Rubinstein atualizada 2026-12-30 02:40 UTC = 29/12 23:40 America/Sao_Paulo: per-challenge leanchecker-paranoid na arvore separada com 2 patches avancou 9/10 -> 10/10 (concluido, 0 erros). Restante na arvore 2-patch: Comparator landrun-sandboxed 9/10 (+MonodromyIndependence inalterado = 10/11), replay 18.108/18.108, kernels combinados 6/6. Commit publicado 0364b3e0 inalterado: replay 18.085/18.108, --compare 11/11, Comparator 2/11, kernels 3/6.",
+      "fonte": "https://mrubinst.github.io/openai-bsd-lean-check/",
+      "limite": "alegacao OpenAI (familia 387, formula completa) != verificacao formal Lean != revisao por pares != reconhecimento oficial; post/noticia nao e prova",
+      "tema": "BSD OpenAI — Waterloo leanchecker-paranoid 10/10 concluido na arvore 2-patch (23:40)"
     }
   ],
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
   "tipo": "radar_tempo_real",
   "ultima_verificacao": {
-    "em": "2026-12-29T23:18:00-03:00",
-    "observacao": "hook 0636b6b4 count 86, erro github 403 rate limit; mesmos 12 itens Bing News 09/09-28/12/2026 sobre BSD/Navier-Stokes dos hooks 45a69d65 (23:12), e03d899a (23:14) e 99332e9f (23:16), ja deduplicados; busca X (site:x.com OpenAI Birch Swinnerton-Dyer Millennium) sem resultado e busca noticias 29/12 so confirma estado conhecido: alegacao OpenAI rank 19/12 + formula completa familia 387 (25-27/12), Sutherland/MIT 88/88 com 2 patches, Waterloo/Rubinstein sem mudanca desde 22:47 -03 (2-patch replay 18.108/18.108, Comparator 9/10, leanchecker-paranoid 7/10, kernels combinados 6/6), sem revisao por pares publicada localizada, Clay Active sem aceitacao/premio; so Poincare e solucao oficial",
-    "resultado": "duplicado/sem fato novo nem mudanca de estado; espelho local mantido (119 itens, atualizado_em 2026-12-29T22:47:00-03:00), apenas ultima_verificacao atualizada e JSON validado na leitura de volta; republicacao Vercel nao executada em rodada de duplicado, sem fingir leitura HTTP da versao nova; sem aviso a Elron"
+    "em": "2026-12-30T00:06:00-03:00",
+    "observacao": "hook 95a258e4: count 87, erro github HTTP 403 rate limit exceeded, 12 itens Bing News (09/09 a 28/12/2026, mais recente 28/12 09:46:56 GMT=06:46 America/Sao_Paulo) duplicados das rodadas 29/12 23:40-30/12 00:04; X site:x.com sem resultado indexado (nao prova ausencia); busca confirma alegacao BSD rank 19/12 + familia 387 formula completa 25-27/12, MIT/Sutherland 88/88 e Waterloo leanchecker-paranoid 10/10 ja registrados (121 itens, atualizado_em 2026-12-29T23:40:00-03:00), sem revisao por pares publicada localizada e sem reconhecimento Clay (BSD Active, sem premio). Republicacao nao executada em duplicado; versao publica conhecida atrasada, sem fingir.",
+    "resultado": "nenhuma novidade nova; rotina/duplicado, sem aviso a Elron"
   },
   "ultimo_alerta": "2026-12-29T21:32:00-03:00 Waterloo/Rubinstein BSD familia 387: leanchecker-paranoid na arvore com 2 patches avancou 2/10 -> 4/10, ainda em execucao (Comparator 9/10, kernels combinados 5/6). Verificacao formal avancada, NAO concluida; sem revisao por pares publicada localizada; Clay BSD 'Active', sem aceitacao."
 }
