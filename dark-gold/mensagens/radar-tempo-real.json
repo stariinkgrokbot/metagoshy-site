@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-30T19:38:00-03:00",
+  "atualizado_em": "2026-12-30T19:42:00-03:00",
   "fonte_primordial": "X",
   "fontes_confirmacao": [
     "fontes oficiais",
@@ -1230,8 +1230,8 @@
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
   "tipo": "radar_tempo_real",
   "ultima_verificacao": {
-    "em": "2026-12-30T19:38:00-03:00",
-    "observacao": "hook a030a4a1 19:38 America/Sao_Paulo: 12 itens Bing News 18/09-27/12, lote identico aos hooks 19:26-19:36; BSD OpenAI ja registrado (145 itens, Clay Active, Lean externo MIT/Waterloo); X site:x.com BSD 30/12 sem resultados; 0 novidade, sem alerta"
+    "em": "2026-12-30T19:42:00-03:00",
+    "observacao": "cron 19:42 America/Sao_Paulo: radar.py count=95 errors={} 0 titulos novos vs cron anteriores; busca noticias vibemathlab/newruntime retrospectivas ja registradas; X site:x.com BSD 30/12 sem resultados; X privado @PadraoBitcoin bloqueio 403 conhecido 17:36, marca 2026-12-24 02:12, sem contorno; 0 novidade, sem alerta"
   },
   "ultimo_alerta": "2026-12-30T16:42:00-03:00 Langlands anonimo constantterm/gln MIT/Sutherland 6/8 (comparator aprovado), sem revisao por pares nem reconhecimento oficial"
 }
