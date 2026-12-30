@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-29T21:32:00-03:00",
+ "atualizado_em": "2026-12-29T21:40:00-03:00",
  "fonte_primordial": "X",
  "fontes_confirmacao": [
   "fontes oficiais",
@@ -971,6 +971,15 @@
    "fonte": "https://www.math.uwaterloo.ca/~mrubinst/openai_bsd/",
    "limite": "verificacao formal em andamento, nao concluida; nao prova fidelidade semantica das definicoes nem aceitacao matematica/Clay; payload do hook: 12 itens Bing News antigos (09/09 a 28/12/2026) ja deduplicados, erro GitHub 403 rate limit sem contorno; busca publica site:x.com sem resultado nesta rodada (limitacao da busca, nao prova de ausencia)",
    "tema": "Waterloo/Rubinstein BSD familia 387 — leanchecker-paranoid 4/10 na arvore 2-patch"
+  },
+  {
+   "confirmacao": "https://www.math.uwaterloo.ca/~mrubinst/openai_bsd/",
+   "em": "2026-12-29T21:40:00-03:00",
+   "estado": "alegacao OpenAI familia 387 (manuscritos 25/12/2026, merge 27/12/2026) != verificacao formal independente: MIT/Sutherland CONCLUIDA 88/88 (9/11 com dois patches dos autores) e Waterloo/Rubinstein avancada mas NAO concluida (arvore com 2 patches: Comparator 9/10, leanchecker-paranoid 5/10 e kernels combinados 5/6 em execucao) != revisao por pares (nenhuma publicada localizada; fidelidade semantica das definicoes segue tarefa humana) != reconhecimento oficial (Clay BSD 'Active', sem premio/aceitacao; so Poincare e solucao oficial Clay)",
+   "fato": "Avanco na segunda verificacao formal independente (Waterloo/Rubinstein), pagina primaria com status 2026-12-30 00:40 UTC (21:40 America/Sao_Paulo de 29/12): na arvore com os 2 patches de opacidade (6 arquivos de prova, 0 arquivos-desafio), leanchecker-paranoid avancou de 4/10 (21:32) para 5/10, ainda em execucao; Comparator completo segue 9/10 e kernels combinados 5/6, ambos em execucao. Replay 18.108/18.108 e con-ron/con-leche/nanoda 10/10 ja aprovados. Commit publicado 0364b3e0 sem mudanca: 18.108/18.108 compilados, 11/11 axiomas limpos, 11/11 --compare v4.37.1 aprovados.",
+   "fonte": "https://www.math.uwaterloo.ca/~mrubinst/openai_bsd/",
+   "limite": "verificacao de maquina em andamento, nao concluida; nao prova fidelidade semantica nem aceitacao da comunidade/Clay",
+   "tema": "BSD OpenAI — Waterloo leanchecker-paranoid 5/10 (21:40)"
   }
  ],
  "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
