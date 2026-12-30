@@ -1002,6 +1002,6 @@
   ],
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
   "tipo": "radar_tempo_real",
-  "ultima_verificacao": "2026-12-29T22:26:00-03:00",
+  "ultima_verificacao": "2026-12-29T22:30:00-03:00",
   "ultimo_alerta": "2026-12-29T21:32:00-03:00 Waterloo/Rubinstein BSD familia 387: leanchecker-paranoid na arvore com 2 patches avancou 2/10 -> 4/10, ainda em execucao (Comparator 9/10, kernels combinados 5/6). Verificacao formal avancada, NAO concluida; sem revisao por pares publicada localizada; Clay BSD 'Active', sem aceitacao."
 }
