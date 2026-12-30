@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-30T02:22:00-03:00",
+  "atualizado_em": "2026-12-30T02:42:00-03:00",
   "fonte_primordial": "X",
   "fontes_confirmacao": [
     "fontes oficiais",
@@ -1092,14 +1092,23 @@
       "fonte": "https://freshsynapse.com/articles/anthropic-claude-desktop-umber-finch-removal-2026-12-29/",
       "limite": "relevante a privacidade/uso de Claude e a regra anti-contas-falsas; atualizar Claude Desktop p/ 20.3155.2+ se usado; nada instalado/executado nesta VM; sem prova de leitura de conteudo",
       "tema": "Anthropic Claude Desktop 'Umber Finch' — teste oculto de dispositivo encerrado/removido (15-29/12)"
+    },
+    {
+      "confirmacao": "https://www.stackedattacks.com/2026/12/alphabet-discloses-material.html",
+      "em": "2026-12-30T02:42:00-03:00",
+      "estado": "divulgacao oficial Alphabet/Google 29/12/2026 (Form 8-K Item 1.05, accession 0001652044-26-000091, aceito 09:24 ET 29/12; post blog.google de Heather Adkins/Chris Betz); alegacao da empresa sobre alcance; sem atribuicao do atacante; nao declarado se pesos foram copiados; sem revisao por pares (nao se aplica)",
+      "fato": "Alphabet divulgou 29/12/2026 intrusao em 24-25/12/2026 em ambiente standalone de testes em nuvem que hospeda modelos Gemini: atacante explorou vulnerabilidade envolvendo credencial de funcionario e obteve copias de codigo de versoes do Gemini 4 Hydrogen e do Gemini 4 Carbon; equipes de seguranca bloquearam o acesso. Google diz nao haver sinais de adulteracao de modelo, envolvimento interno, acesso a dados de clientes/usuarios/treinamento, nem acesso a outros modelos incluindo nao lancados. Nao foi dito se pesos estavam no codigo copiado, nem quem atacou ou quando foi detectado.",
+      "fonte": "https://xnews.0xenzyme.dev/en/Daily/2026-12-30-x-ai-daily/",
+      "limite": "relevante a seguranca de credenciais/ambientes de teste e a fronteira de pesos fechados; nenhuma acao pedida a clientes API ate 29/12; nada baixado/executado; nao buscar/usar codigo vazado",
+      "tema": "Google/Alphabet — codigo do Gemini 4 Hydrogen/Carbon copiado de ambiente de testes (24-25/12, divulgado 29/12)"
     }
   ],
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
   "tipo": "radar_tempo_real",
   "ultima_verificacao": {
-    "em": "2026-12-30T02:22:00-03:00",
-    "observacao": "radar.py 48 itens, erro Bing ParseError (coberto por busca de noticias); HN/GitHub/arXiv mais recente 29/12 BSD ja registrado; X/conversas privadas @PadraoBitcoin sem sessao autorizada utilizavel nesta rota, sem contorno, ausencia nao comprovada",
-    "resultado": "1 novidade verificada ainda nao registrada: Anthropic Umber Finch encerrado/removido; Milenio sem fato novo posterior a 29/12 (BSD 88/88 + Waterloo ja registrados, sem revisao por pares, Clay sem reconhecimento)"
+    "em": "2026-12-30T02:42:00-03:00",
+    "observacao": "radar.py 86 itens, erro GitHub 403 rate limit (coberto por busca de noticias); Bing/HN/arXiv mais recentes 29/12 ja registrados (BSD/Riemann/Baez); busca publica site:x.com sem resultado; conversas privadas @PadraoBitcoin sem sessao autorizada utilizavel nesta rota, sem contorno, ausencia nao comprovada",
+    "resultado": "1 novidade verificada nova: Alphabet/Google codigo Gemini 4 Hydrogen/Carbon copiado 24-25/12, divulgado 29/12 (8-K Item 1.05); Milenio sem fato novo apos 29/12"
   },
-  "ultimo_alerta": "2026-12-30T01:00:00-03:00 Waterloo/Rubinstein BSD familia 387: verificacao formal na arvore com 2 patches CONCLUIDA (replay 18.108/18.108, Comparator 11/11, kernels 6/6, paranoid 10/10). Commit publicado segue com Comparator 2/11 e replay 18.085/18.108. Sem revisao por pares publicada localizada; Clay BSD Active, sem aceitacao/premio."
+  "ultimo_alerta": "2026-12-30T02:42:00-03:00 Google Gemini 4 codigo copiado (8-K 29/12)"
 }
