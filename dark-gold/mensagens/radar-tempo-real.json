@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-30T19:30:00-03:00",
+  "atualizado_em": "2026-12-30T19:34:00-03:00",
   "fonte_primordial": "X",
   "fontes_confirmacao": [
     "fontes oficiais",
@@ -1230,8 +1230,8 @@
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
   "tipo": "radar_tempo_real",
   "ultima_verificacao": {
-    "em": "2026-12-30T19:30:00-03:00",
-    "observacao": "hook 19:30 America/Sao_Paulo: 12 itens Bing News (18/09-27/12/2026) sobre alegacao OpenAI BSD/Millennium e mercado P vs NP; lote identico aos das 19:26/19:28 e ao ja registrado (Clay 21-23/12, Sutherland/MIT 48/48 e 88/88, familia 387 25-27/12). Confirmacao 30/12: estado inalterado. Alegacao != verificacao formal Lean != revisao por pares (nenhuma localizada) != reconhecimento oficial (nenhum; Clay Active, so Poincare oficial). 0 novidade relevante; nenhum item novo; sem alerta."
+    "em": "2026-12-30T19:34:00-03:00",
+    "observacao": "hook e03bdd9f 19:34 America/Sao_Paulo: 12 itens Bing News 18/09-27/12, lote identico aos hooks 19:26-19:32; BSD OpenAI ja registrado (145 itens, Clay Active, Lean externo MIT/Waterloo); X site:x.com BSD OpenAI 30/12 sem resultados. Alegacao != verificacao formal Lean != revisao por pares (nenhuma) != reconhecimento oficial (nenhum, so Poincare). 0 novidade relevante; sem alerta."
   },
   "ultimo_alerta": "2026-12-30T16:42:00-03:00 Langlands anonimo constantterm/gln MIT/Sutherland 6/8 (comparator aprovado), sem revisao por pares nem reconhecimento oficial"
 }
