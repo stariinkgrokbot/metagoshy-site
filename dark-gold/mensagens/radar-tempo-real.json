@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-30T07:22:00-03:00",
+  "atualizado_em": "2026-12-30T07:42:00-03:00",
   "fonte_primordial": "X",
   "fontes_confirmacao": [
     "fontes oficiais",
@@ -1158,6 +1158,14 @@
       "fonte": "https://aicoder.com/news/news-20261230-qwen-code-v0-35-0-swarm-panel-mid-turn-send-skill-rollback",
       "estado": "release oficial GitHub relatado por fontes secundarias 30/12; Swarm experimental, nao GA; sem modelo/benchmark novo; nao testado localmente",
       "limite": "referencia para enxame Zion/KaLel Local (painel de enxame, interrupcao mid-turn, skill com rollback); nada instalado; Apache-2.0 segundo fontes secundarias, conferir licenca no repo antes de reusar codigo"
+    },
+    {
+      "em": "2026-12-30T07:42:00-03:00",
+      "tema": "ByteDance SeedWorld 1.0 Preview — modelo de mundo programavel (lancado 29/12/2026)",
+      "fato": "Lancado oficialmente 29/12/2026 pela equipe Seed da ByteDance: SeedWorld 1.0 Preview, modelo de mundo programavel 4D com controle preciso de layout espacial, movimento de objetos, camera e logica de eventos, audio nativo gerado; entrada por texto/imagem/video/esboco/geometria 3D; interacao por teclado/mouse/linguagem natural e arrastar objetos; uso em design/jogos/AR e treino de robos via RL sobre politicas VLA (sucesso em tarefas reais subindo com computo, segundo a empresa). Acesso so para parceiros corporativos convidados, expansao gradual; lista de espera publica na pagina oficial; sem preco, sem pesos abertos, sem API publica.",
+      "fonte": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch",
+      "estado": "anuncio oficial ByteDance 29/12/2026; benchmarks (melhor resultado anterior em 5 benchmarks publicos, dados de 15/12/2026) autorrelatados, sem replicacao independente localizada; preview convidado, nao produto publico",
+      "limite": "relevancia cinema/Zion/mundo virtual e treino robo; nada cadastrado/baixado/executado, sem gasto/contato; nao confundir com acesso disponivel"
     }
   ],
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
@@ -1167,5 +1175,5 @@
     "observacao": "evento radar 12 itens Bing News (09/09-28/12/2026) sobre BSD/Navier-Stokes/Milenio: todos anteriores e ja cobertos (Clay 21/12, BSD Active 25/12, familia forte 387 27/12, Sutherland 88/88 ate 29/12); github 403 rate limit no polling; busca X rate-limited nesta rodada, sem contorno, ausencia de post novo nao comprovada",
     "resultado": "sem novidade relevante nova; alegacao OpenAI != verificacao formal Lean (enunciados nao conferidos por especialista) != revisao por pares (nenhuma) != reconhecimento oficial Clay (nenhum, BSD Active)"
   },
-  "ultimo_alerta": "2026-12-30T07:22:00-03:00 OpenClaw v2026.12.24 + Qwen Code v0.35.0 (enxame de agentes, 30/12)"
+  "ultimo_alerta": "2026-12-30T07:42:00-03:00 ByteDance SeedWorld 1.0 Preview (29/12, convidados)"
 }
