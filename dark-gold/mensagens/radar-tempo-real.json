@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-30T19:42:00-03:00",
+  "atualizado_em": "2026-12-30T20:00:00-03:00",
   "fonte_primordial": "X",
   "fontes_confirmacao": [
     "fontes oficiais",
@@ -1225,13 +1225,21 @@
       "fonte": "https://math.mit.edu/~drew/gln/",
       "limite": "relevancia Milenio/Riemann e metodo Lean para Mosaico; pagina MIT conferida 30/12 16:42 America/Sao_Paulo, extracao MASS e fonte secundaria nao verificada independentemente aqui; nada baixado/executado, sem gasto/contato",
       "tema": "Langlands GL_n anonimo constantterm/gln — MIT/Sutherland avanca para 6/8 (comparator passou 30/12 13:01 UTC); extracao MASS de duas provas disjuntas de Riemann fora do Challenge.lean"
+    },
+    {
+      "em": "2026-12-30T20:00:00-03:00",
+      "tema": "Conjectura principal de Heegner equivariante e BSD refinada de Darmon — arXiv 2611.34704 (Castella/Sano, 25/11/2026)",
+      "fato": "Preprint math.NT submetido 25/11/2026 (Castella e Sano): para primos bons ordinarios split no corpo quadratico imaginario, os autores alegam provar a parte p da formula do coeficiente lider conjecturada por Darmon (1992) para pontos de Heegner, e seu fortalecimento de Bertolini-Darmon, via novas conjecturas principais anticiclotomicas equivariantes (extensao equivariante da conjectura principal de Heegner de Perrin-Riou)",
+      "fonte": "https://arxiv.org/abs/2611.34704",
+      "estado": "preprint antigo (25/11/2026), sem revisao por pares localizada, sem verificacao formal (Lean) indicada, sem reconhecimento oficial Clay; resultado parcial (parte p, primos ordinarios split), nao e a BSD completa nem o problema do Milenio",
+      "limite": "registro tardio no radar (item nao estava nos 145); busca publica X site:x.com pelo arXiv/titulo em 30/12 sem resultados (ausencia nao e prova); nao altera estado BSD/Milenio registrado"
     }
   ],
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
   "tipo": "radar_tempo_real",
   "ultima_verificacao": {
-    "em": "2026-12-30T19:42:00-03:00",
-    "observacao": "cron 19:42 America/Sao_Paulo: radar.py count=95 errors={} 0 titulos novos vs cron anteriores; busca noticias vibemathlab/newruntime retrospectivas ja registradas; X site:x.com BSD 30/12 sem resultados; X privado @PadraoBitcoin bloqueio 403 conhecido 17:36, marca 2026-12-24 02:12, sem contorno; 0 novidade, sem alerta"
+    "em": "2026-12-30T20:00:00-03:00",
+    "observacao": "hook 20799ced 20:00 America/Sao_Paulo: count=18, 12 itens listados (10 commits openai/math 05-27/12 + arXiv 2612.39031 23/12 + arXiv 2611.34704 25/11); erros bing ParseError e hn Timeout no poll. Commits openai/math (incl. familia 387 BSD forte 25/12, merge 27/12) e 2612.39031 ja registrados nos itens anteriores; unico nao registrado era 2611.34704 (Castella/Sano), verificado na fonte primaria arXiv e adicionado como item 146 com estado parcial/preprint. X primordial: busca publica site:x.com Heegner/BSD arXiv sem resultados. Alegacao != verificacao formal != revisao por pares != reconhecimento oficial Clay (nenhum; so Poincare oficial). Sem novidade relevante de hoje: sem alerta a Elron."
   },
   "ultimo_alerta": "2026-12-30T16:42:00-03:00 Langlands anonimo constantterm/gln MIT/Sutherland 6/8 (comparator aprovado), sem revisao por pares nem reconhecimento oficial"
 }
