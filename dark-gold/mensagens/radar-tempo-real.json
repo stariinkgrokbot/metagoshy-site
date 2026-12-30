@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-30T19:12:00-03:00",
+  "atualizado_em": "2026-12-30T19:30:00-03:00",
   "fonte_primordial": "X",
   "fontes_confirmacao": [
     "fontes oficiais",
@@ -1230,8 +1230,8 @@
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
   "tipo": "radar_tempo_real",
   "ultima_verificacao": {
-    "em": "2026-12-30T19:12:00-03:00",
-    "observacao": "cron 19:12 America/Sao_Paulo: radar.py count=96, errors={} (Bing News 48 recuperado, Hacker News 30, GitHub openai/math 10, arXiv 8); HN/GitHub/arXiv 0 titulos novos vs 19:02; Bing mais recente 30/12 11:45 GMT (08:45 America/Sao_Paulo) Riemann 17 milhoes de linhas e 10:47 GMT Decrypt anonimo GitHub/Claude, temas ja registrados, nenhum fato novo. Busca noticias 30/12: cairn-commons/vibemathlab/newruntime retrospectivas BSD (Sutherland/MIT 48/48 e 88/88, estado ate 29-30/12), sem fonte primaria/data nova, nenhuma revisao por pares nem reconhecimento oficial Clay localizados. X publico site:x.com Birch Swinnerton-Dyer OpenAI proof December 30 2026 sem resultados. X privado @PadraoBitcoin: bloqueio HTTP 403 conhecido registrado 17:36 hoje, marca d'agua 2026-12-24 02:12 America/Sao_Paulo, sem contorno; ausencia de link novo NAO comprovada. Alegacao != verificacao formal Lean (MIT/Waterloo) != revisao por pares (nenhuma localizada) != reconhecimento oficial (nenhum; so Poincare oficial). 0 novidade relevante; sem alerta."
+    "em": "2026-12-30T19:30:00-03:00",
+    "observacao": "hook 19:30 America/Sao_Paulo: 12 itens Bing News (18/09-27/12/2026) sobre alegacao OpenAI BSD/Millennium e mercado P vs NP; lote identico aos das 19:26/19:28 e ao ja registrado (Clay 21-23/12, Sutherland/MIT 48/48 e 88/88, familia 387 25-27/12). Confirmacao 30/12: estado inalterado. Alegacao != verificacao formal Lean != revisao por pares (nenhuma localizada) != reconhecimento oficial (nenhum; Clay Active, so Poincare oficial). 0 novidade relevante; nenhum item novo; sem alerta."
   },
   "ultimo_alerta": "2026-12-30T16:42:00-03:00 Langlands anonimo constantterm/gln MIT/Sutherland 6/8 (comparator aprovado), sem revisao por pares nem reconhecimento oficial"
 }
