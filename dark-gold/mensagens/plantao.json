@@ -21,8 +21,8 @@
   "aprovar a si mesma"
  ],
  "janela_utc": [
-  "2026-12-23T08:05:10.140217Z",
-  "2026-12-30T09:05:10.140217Z"
+  "2026-12-30T11:12:00Z",
+  "2027-01-06T11:12:00Z"
  ],
  "renovacao": "republicar escala antes do fim da janela; sem plantao declarado vigente = DEGRADADO visivel, nunca silencio",
  "sem_plantao": "DEGRADADO",
@@ -43,5 +43,15 @@
   "estado": "APROVADO",
   "autoridade_transferida": false,
   "at_utc": "2026-12-23T09:05:10.140274Z"
+ },
+ "renovacao_registro": {
+  "janela_anterior_utc": [
+   "2026-12-23T08:05:10.140217Z",
+   "2026-12-30T09:05:10.140217Z"
+  ],
+  "motivo": "janela anterior terminou 2026-12-30T09:05:10Z (06:05 America/Sao_Paulo); sem republicacao o estado e DEGRADADO visivel",
+  "preparado_em": "2026-12-30T08:12:00-03:00",
+  "publicado": true,
+  "aprovacao_elron": "2026-12-30 08:37 America/Sao_Paulo: Sim, republica a escala renovada do plantão e registra o recibo."
  }
 }
