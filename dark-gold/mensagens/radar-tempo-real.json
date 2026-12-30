@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-29T21:40:00-03:00",
+ "atualizado_em": "2026-12-29T21:59:00-03:00",
  "fonte_primordial": "X",
  "fontes_confirmacao": [
   "fontes oficiais",
@@ -980,6 +980,15 @@
    "fonte": "https://www.math.uwaterloo.ca/~mrubinst/openai_bsd/",
    "limite": "verificacao de maquina em andamento, nao concluida; nao prova fidelidade semantica nem aceitacao da comunidade/Clay",
    "tema": "BSD OpenAI — Waterloo leanchecker-paranoid 5/10 (21:40)"
+  },
+  {
+   "confirmacao": "https://mrubinst.github.io/openai-bsd-lean-check/",
+   "em": "2026-12-29T21:59:00-03:00",
+   "estado": "alegacao OpenAI familia 387 (manuscritos 25/12/2026, merge 27/12/2026) != verificacao formal independente: MIT/Sutherland CONCLUIDA 88/88 (9/11 com dois patches dos autores) e Waterloo/Rubinstein avancada mas NAO concluida (arvore com 2 patches: Comparator 9/10, leanchecker-paranoid 6/10 e kernels combinados 5/6 em execucao) != revisao por pares (nenhuma publicada localizada; fidelidade semantica das definicoes segue tarefa humana) != reconhecimento oficial (Clay sem premio/aceitacao; so Poincare e solucao oficial Clay)",
+   "fato": "Avanco na segunda verificacao formal independente (Waterloo/Rubinstein), pagina primaria atualizada 2026-12-30 00:59 UTC (21:59 America/Sao_Paulo de 29/12): na arvore com os 2 patches de opacidade, leanchecker-paranoid avancou de 5/10 (21:40) para 6/10, ainda em execucao; Comparator completo segue 9/10 e kernels combinados 5/6, ambos em execucao. Replay 18.108/18.108 e con-ron/con-leche/nanoda 10/10 ja aprovados. Commit publicado 0364b3e0 sem mudanca: 18.108/18.108 compilados, 11/11 axiomas limpos, 11/11 --compare v4.37.1 aprovados.",
+   "fonte": "https://mrubinst.github.io/openai-bsd-lean-check/",
+   "limite": "verificacao de maquina em andamento, nao concluida; nao prova fidelidade semantica nem aceitacao da comunidade/Clay",
+   "tema": "BSD OpenAI — Waterloo leanchecker-paranoid 6/10 (21:59)"
   }
  ],
  "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
