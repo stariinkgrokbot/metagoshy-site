@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-30T07:52:00-03:00",
+  "atualizado_em": "2026-12-30T08:02:00-03:00",
   "fonte_primordial": "X",
   "fontes_confirmacao": [
     "fontes oficiais",
@@ -1137,43 +1137,52 @@
     },
     {
       "em": "2026-12-30T07:12:00-03:00",
-      "tema": "AWS Bedrock Managed Agents for OpenAI (preview 28/12) — loop Codex gerenciado, execucao no cliente",
+      "estado": "anuncio oficial AWS verificado na fonte primaria; preview, sem data de GA localizada; precos/regioes segundo AWS e guias secundarios 28-30/12",
       "fato": "Post oficial AWS 28/12/2026 (verificado na fonte primaria 30/12): Amazon Bedrock Managed Agents for OpenAI roda o harness Codex da OpenAI como servico gerenciado no Bedrock — loop do agente, estado de sessao duravel, compactacao de contexto, orquestracao de subagentes (multi_agent), skills SKILL.md e ferramentas MCP; comandos/ferramentas locais executam em ambiente do cliente (nenhum, self-hosted ou AgentCore Runtime) via codex exec-server com conexao de saida; autenticacao IAM SigV4 em vez de chave OpenAI, API no padrao OpenAI Agents API (/openai/v1/); preview em 4 regioes (us-east-1, us-east-2, us-west-2, ap-south-1), sem taxa extra do BMA no preview, inferencia e recursos AWS cobrados",
       "fonte": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
-      "estado": "anuncio oficial AWS verificado na fonte primaria; preview, sem data de GA localizada; precos/regioes segundo AWS e guias secundarios 28-30/12",
-      "limite": "referencia de arquitetura para Zion/Dark Gold (loop gerenciado + execucao sob controle do dono + identidade/permissoes + skills); nada contratado/instalado/executado, inferencia paga, sem conta AWS usada; nao e rota gratuita nem substitui rede propria"
+      "limite": "referencia de arquitetura para Zion/Dark Gold (loop gerenciado + execucao sob controle do dono + identidade/permissoes + skills); nada contratado/instalado/executado, inferencia paga, sem conta AWS usada; nao e rota gratuita nem substitui rede propria",
+      "tema": "AWS Bedrock Managed Agents for OpenAI (preview 28/12) — loop Codex gerenciado, execucao no cliente"
     },
     {
       "em": "2026-12-30T07:22:00-03:00",
-      "tema": "OpenClaw v2026.12.24 — rollback de upgrade e dispatch de enxame por projeto",
+      "estado": "release oficial GitHub relatado por fontes secundarias 30/12; sem benchmarks novos; nao testado localmente",
       "fato": "Lancado 30/12/2026 02:39 UTC no GitHub (692 PRs, 5 destaques, 15 features, 69 correcoes): rollback de upgrade falho preserva historico de chats e restaura HEARTBEAT.md; instalacao de plugin/skill mostra cartao revisavel antes; coordenadores despacham trabalhadores por projectId em sessions_create (chamadas legadas cwd rejeitadas); steering de turno ativo/fila no terminal; Tool Search por agente",
       "fonte": "https://aicoder.com/news/news-20261230-openclaw-v2026-12-24-swarm-project-tool-search-rollback",
-      "estado": "release oficial GitHub relatado por fontes secundarias 30/12; sem benchmarks novos; nao testado localmente",
-      "limite": "referencia de operacao para Zion/enxame (rollback sem perder estado, dispatch por projeto, revisao pre-instalacao); nada instalado/atualizado; mudanca cwd->projectId e quebra para automacao antiga"
+      "limite": "referencia de operacao para Zion/enxame (rollback sem perder estado, dispatch por projeto, revisao pre-instalacao); nada instalado/atualizado; mudanca cwd->projectId e quebra para automacao antiga",
+      "tema": "OpenClaw v2026.12.24 — rollback de upgrade e dispatch de enxame por projeto"
     },
     {
       "em": "2026-12-30T07:22:00-03:00",
-      "tema": "Qwen Code v0.35.0 — Swarm daemon-first experimental e rollback de skill aprendida",
+      "estado": "release oficial GitHub relatado por fontes secundarias 30/12; Swarm experimental, nao GA; sem modelo/benchmark novo; nao testado localmente",
       "fato": "Lancado 30/12/2026 05:02 UTC no GitHub QwenLM/qwen-code (6 destaques, 60 features, 40 correcoes, 8 performance, sem breaking changes conhecidos): orquestracao Swarm multi-sessao daemon-first com painel ao vivo no Web Shell atras de experimental.swarm (desligado por padrao, sem reiniciar daemon); Send now/Send all now interrompe stream para entregar fila no meio do turno; instalacao auditavel e reversivel de rascunhos SKILL.md aprendidos com rollback; liberar runtimes ociosos",
       "fonte": "https://aicoder.com/news/news-20261230-qwen-code-v0-35-0-swarm-panel-mid-turn-send-skill-rollback",
-      "estado": "release oficial GitHub relatado por fontes secundarias 30/12; Swarm experimental, nao GA; sem modelo/benchmark novo; nao testado localmente",
-      "limite": "referencia para enxame Zion/KaLel Local (painel de enxame, interrupcao mid-turn, skill com rollback); nada instalado; Apache-2.0 segundo fontes secundarias, conferir licenca no repo antes de reusar codigo"
+      "limite": "referencia para enxame Zion/KaLel Local (painel de enxame, interrupcao mid-turn, skill com rollback); nada instalado; Apache-2.0 segundo fontes secundarias, conferir licenca no repo antes de reusar codigo",
+      "tema": "Qwen Code v0.35.0 — Swarm daemon-first experimental e rollback de skill aprendida"
     },
     {
       "em": "2026-12-30T07:42:00-03:00",
-      "tema": "ByteDance SeedWorld 1.0 Preview — modelo de mundo programavel (lancado 29/12/2026)",
+      "estado": "anuncio oficial ByteDance 29/12/2026; benchmarks (melhor resultado anterior em 5 benchmarks publicos, dados de 15/12/2026) autorrelatados, sem replicacao independente localizada; preview convidado, nao produto publico",
       "fato": "Lancado oficialmente 29/12/2026 pela equipe Seed da ByteDance: SeedWorld 1.0 Preview, modelo de mundo programavel 4D com controle preciso de layout espacial, movimento de objetos, camera e logica de eventos, audio nativo gerado; entrada por texto/imagem/video/esboco/geometria 3D; interacao por teclado/mouse/linguagem natural e arrastar objetos; uso em design/jogos/AR e treino de robos via RL sobre politicas VLA (sucesso em tarefas reais subindo com computo, segundo a empresa). Acesso so para parceiros corporativos convidados, expansao gradual; lista de espera publica na pagina oficial; sem preco, sem pesos abertos, sem API publica.",
       "fonte": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch",
-      "estado": "anuncio oficial ByteDance 29/12/2026; benchmarks (melhor resultado anterior em 5 benchmarks publicos, dados de 15/12/2026) autorrelatados, sem replicacao independente localizada; preview convidado, nao produto publico",
-      "limite": "relevancia cinema/Zion/mundo virtual e treino robo; nada cadastrado/baixado/executado, sem gasto/contato; nao confundir com acesso disponivel"
+      "limite": "relevancia cinema/Zion/mundo virtual e treino robo; nada cadastrado/baixado/executado, sem gasto/contato; nao confundir com acesso disponivel",
+      "tema": "ByteDance SeedWorld 1.0 Preview — modelo de mundo programavel (lancado 29/12/2026)"
     },
     {
       "em": "2026-12-30T07:52:00-03:00",
-      "tema": "Moonshot Kimi Life Science Plugin — 20 skills cientificas + 10+ bases biomedicas (lancado 30/12/2026)",
+      "estado": "anuncio oficial Moonshot/Kimi 30/12/2026 lido na fonte primaria; benchmarks autorrelatados pela empresa/parceiros, sem replicacao independente localizada; plugin early release, nao testado localmente",
       "fato": "Lancado 30/12/2026 pela Moonshot AI (pagina oficial Kimi, update 30/12): Kimi Life Science Plugin, disponivel em Kimi Work e Kimi.ai (Plugins > Industry Solutions), early release. Uma instalacao da 20 skills cientificas especializadas (bioinformatica/omicas, avaliacao de alvo e estrutura, desenho/screening de proteinas com BoltzGen/Chai-1/Boltz-2/ESM, visualizacao e escrita academica) e conectores a 10+ bases biomedicas (PubMed, Open Targets, ClinicalTrials.gov, ChEMBL, RCSB PDB, AlphaFold DB, UniProt). Mesmo anuncio: Benchling pos-treinou Kimi K3 (2.000 tarefas wet lab, 2 semanas) subindo BenchBench-Protocol 46,9%->71,8% (+11,3 p.p. vs Claude Opus 5.5, autorrelatado); Periodic Labs Neon sobre Kimi K2.6, FrontierXRD 2,7%->55,3% (134 amostras, autorrelatado). Moonshot reconhece gap vs modelos frontier em raciocinio cientifico complexo.",
       "fonte": "https://www.kimi.ai/news/open-model-for-science",
-      "estado": "anuncio oficial Moonshot/Kimi 30/12/2026 lido na fonte primaria; benchmarks autorrelatados pela empresa/parceiros, sem replicacao independente localizada; plugin early release, nao testado localmente",
-      "limite": "relevancia Super Cerebro/skills+conectores cientificos e pesos abertos pos-treinaveis; nada instalado/cadastrado/baixado, sem gasto/contato; nao e conselho medico nem prova de descoberta"
+      "limite": "relevancia Super Cerebro/skills+conectores cientificos e pesos abertos pos-treinaveis; nada instalado/cadastrado/baixado, sem gasto/contato; nao e conselho medico nem prova de descoberta",
+      "tema": "Moonshot Kimi Life Science Plugin — 20 skills cientificas + 10+ bases biomedicas (lancado 30/12/2026)"
+    },
+    {
+      "em": "2026-12-30T08:02:00-03:00",
+      "estado": "blog/modelo oficial Hugging Face 17/12/2026 relatado por fontes secundarias conferidas 30/12; benchmarks autorrelatados, sem revisao por pares nem replicacao independente localizada; matematica de competicao apenas",
+      "fato": "Hugging Face SmolSwarm (17/12/2026): autodestilacao de colaboracao — Qwen3.5-9B ajustado nas proprias trajetorias bem-sucedidas de equipes de 4 agentes com quadro de mensagens compartilhado (4.119 trajetorias filtradas/1.953 problemas). Team@4 AoPS Bench 76,0% com ~75.600 tokens de saida/problema vs 16 agentes base 74,6% com ~360.000 tokens (~4,8x menos); SmallMath Team@4 80,5%->85,2%. Modelo HuggingFaceSwarms/SmolSwarm-9B, codigo huggingface/smol-swarm e GGUF sob Apache 2.0 segundo fontes; ressalva: acesso ao dataset FineSwarms-Math pode exigir permissao.",
+      "fonte": "https://bashservice.cloud/en/news/news-44b7dd668fd41d926d1a4381",
+      "licenca": "Apache 2.0 (modelo/codigo, segundo fontes secundarias; conferir licenca do modelo-base antes de uso)",
+      "limite": "relevante para comunhao/economia de tokens dos agentes e Mosaico: treinar colaboracao > multiplicar agentes; nada baixado/executado; VM sem GPU, 9B BF16 ~18,8GB nao cabe no uso atual; ganho nosso medido segue 0%",
+      "tema": "Hugging Face SmolSwarm-9B — 4 agentes treinados superam 16 base com ~4,8x menos tokens (17/12/2026)"
     }
   ],
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
@@ -1183,5 +1192,5 @@
     "observacao": "evento radar 12 itens Bing News (09/09-28/12/2026) sobre BSD/Navier-Stokes/Milenio: todos anteriores e ja cobertos (Clay 21/12, BSD Active 25/12, familia forte 387 27/12, Sutherland 88/88 ate 29/12); github 403 rate limit no polling; busca X rate-limited nesta rodada, sem contorno, ausencia de post novo nao comprovada",
     "resultado": "sem novidade relevante nova; alegacao OpenAI != verificacao formal Lean (enunciados nao conferidos por especialista) != revisao por pares (nenhuma) != reconhecimento oficial Clay (nenhum, BSD Active)"
   },
-  "ultimo_alerta": "2026-12-30T07:52:00-03:00 Moonshot Kimi Life Science Plugin (30/12, early release)"
+  "ultimo_alerta": "2026-12-30T08:02:00-03:00 SmolSwarm-9B autodestilacao de colaboracao (17/12, novo no espelho)"
 }
