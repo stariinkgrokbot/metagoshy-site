@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-30T20:02:00-03:00",
+ "atualizado_em": "2026-12-30T20:04:00-03:00",
  "fonte_primordial": "X",
  "fontes_confirmacao": [
   "fontes oficiais",
@@ -1228,18 +1228,18 @@
   },
   {
    "em": "2026-12-30T20:00:00-03:00",
-   "tema": "Conjectura principal de Heegner equivariante e BSD refinada de Darmon — arXiv 2611.34704 (Castella/Sano, 25/11/2026)",
+   "estado": "preprint antigo (25/11/2026), sem revisao por pares localizada, sem verificacao formal (Lean) indicada, sem reconhecimento oficial Clay; resultado parcial (parte p, primos ordinarios split), nao e a BSD completa nem o problema do Milenio",
    "fato": "Preprint math.NT submetido 25/11/2026 (Castella e Sano): para primos bons ordinarios split no corpo quadratico imaginario, os autores alegam provar a parte p da formula do coeficiente lider conjecturada por Darmon (1992) para pontos de Heegner, e seu fortalecimento de Bertolini-Darmon, via novas conjecturas principais anticiclotomicas equivariantes (extensao equivariante da conjectura principal de Heegner de Perrin-Riou)",
    "fonte": "https://arxiv.org/abs/2611.34704",
-   "estado": "preprint antigo (25/11/2026), sem revisao por pares localizada, sem verificacao formal (Lean) indicada, sem reconhecimento oficial Clay; resultado parcial (parte p, primos ordinarios split), nao e a BSD completa nem o problema do Milenio",
-   "limite": "registro tardio no radar (item nao estava nos 145); busca publica X site:x.com pelo arXiv/titulo em 30/12 sem resultados (ausencia nao e prova); nao altera estado BSD/Milenio registrado"
+   "limite": "registro tardio no radar (item nao estava nos 145); busca publica X site:x.com pelo arXiv/titulo em 30/12 sem resultados (ausencia nao e prova); nao altera estado BSD/Milenio registrado",
+   "tema": "Conjectura principal de Heegner equivariante e BSD refinada de Darmon — arXiv 2611.34704 (Castella/Sano, 25/11/2026)"
   }
  ],
  "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
  "tipo": "radar_tempo_real",
  "ultima_verificacao": {
-  "em": "2026-12-30T20:02:00-03:00",
-  "observacao": "hook 1a3a750c 20:02 America/Sao_Paulo: count=65, 12 itens listados, todos Bing News antigos 16-27/12/2026 (10 sobre alegacao OpenAI BSD posto/forte e checagens MIT Lean 19-27/12, New Scientist 22/12 'terceiro Milenio do ano', mercado de previsao P vs NP 16/12); erro hn Timeout no poll. Dedupe: BSD ja registrado alem dessas noticias (Clay 21/23/12 Active, Sutherland MIT 48/48 e 88/88, familia 387 25-27/12, Waterloo/Rubinstein verificacao 2-patch completa 30/12). X primordial: busca publica site:x.com BSD/OpenAI dez/2026 sem resultados. Busca de confirmacao 30/12: Clay segue 'Active', sem revisao por pares nem reconhecimento oficial (so Poincare oficial). Alegacao != verificacao formal != revisao por pares != reconhecimento oficial. Sem novidade relevante: sem alerta a Elron."
+  "em": "2026-12-30T20:04:00-03:00",
+  "observacao": "hook 6435ef9c 20:04 America/Sao_Paulo: count=95, 12 itens listados, todos Bing News antigos 16-27/12/2026 (alegacao OpenAI BSD posto/forte e checagens MIT Lean 19-27/12, New Scientist 22/12 'terceiro Milenio do ano', mercado de previsao P vs NP 16/12, retrospectiva set/2026), identico ao lote das 20:02. X primordial: busca publica site:x.com BSD/OpenAI sem resultados (ausencia nao e prova definitiva). Confirmacao 30/12: Clay segue 'Active', sem revisao por pares, sem reconhecimento oficial (so Poincare oficial); verificacao formal Lean MIT/Waterloo ja registrada (48/48, 88/88, 2-patch completa 30/12). Alegacao != verificacao formal != revisao por pares != reconhecimento oficial; noticia/post nao e prova. Duplicado/rotina antiga, sem alerta a Elron."
  },
  "ultimo_alerta": "2026-12-30T16:42:00-03:00 Langlands anonimo constantterm/gln MIT/Sutherland 6/8 (comparator aprovado), sem revisao por pares nem reconhecimento oficial"
 }
