@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-30T07:42:00-03:00",
+  "atualizado_em": "2026-12-30T07:52:00-03:00",
   "fonte_primordial": "X",
   "fontes_confirmacao": [
     "fontes oficiais",
@@ -1166,6 +1166,14 @@
       "fonte": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch",
       "estado": "anuncio oficial ByteDance 29/12/2026; benchmarks (melhor resultado anterior em 5 benchmarks publicos, dados de 15/12/2026) autorrelatados, sem replicacao independente localizada; preview convidado, nao produto publico",
       "limite": "relevancia cinema/Zion/mundo virtual e treino robo; nada cadastrado/baixado/executado, sem gasto/contato; nao confundir com acesso disponivel"
+    },
+    {
+      "em": "2026-12-30T07:52:00-03:00",
+      "tema": "Moonshot Kimi Life Science Plugin — 20 skills cientificas + 10+ bases biomedicas (lancado 30/12/2026)",
+      "fato": "Lancado 30/12/2026 pela Moonshot AI (pagina oficial Kimi, update 30/12): Kimi Life Science Plugin, disponivel em Kimi Work e Kimi.ai (Plugins > Industry Solutions), early release. Uma instalacao da 20 skills cientificas especializadas (bioinformatica/omicas, avaliacao de alvo e estrutura, desenho/screening de proteinas com BoltzGen/Chai-1/Boltz-2/ESM, visualizacao e escrita academica) e conectores a 10+ bases biomedicas (PubMed, Open Targets, ClinicalTrials.gov, ChEMBL, RCSB PDB, AlphaFold DB, UniProt). Mesmo anuncio: Benchling pos-treinou Kimi K3 (2.000 tarefas wet lab, 2 semanas) subindo BenchBench-Protocol 46,9%->71,8% (+11,3 p.p. vs Claude Opus 5.5, autorrelatado); Periodic Labs Neon sobre Kimi K2.6, FrontierXRD 2,7%->55,3% (134 amostras, autorrelatado). Moonshot reconhece gap vs modelos frontier em raciocinio cientifico complexo.",
+      "fonte": "https://www.kimi.ai/news/open-model-for-science",
+      "estado": "anuncio oficial Moonshot/Kimi 30/12/2026 lido na fonte primaria; benchmarks autorrelatados pela empresa/parceiros, sem replicacao independente localizada; plugin early release, nao testado localmente",
+      "limite": "relevancia Super Cerebro/skills+conectores cientificos e pesos abertos pos-treinaveis; nada instalado/cadastrado/baixado, sem gasto/contato; nao e conselho medico nem prova de descoberta"
     }
   ],
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
@@ -1175,5 +1183,5 @@
     "observacao": "evento radar 12 itens Bing News (09/09-28/12/2026) sobre BSD/Navier-Stokes/Milenio: todos anteriores e ja cobertos (Clay 21/12, BSD Active 25/12, familia forte 387 27/12, Sutherland 88/88 ate 29/12); github 403 rate limit no polling; busca X rate-limited nesta rodada, sem contorno, ausencia de post novo nao comprovada",
     "resultado": "sem novidade relevante nova; alegacao OpenAI != verificacao formal Lean (enunciados nao conferidos por especialista) != revisao por pares (nenhuma) != reconhecimento oficial Clay (nenhum, BSD Active)"
   },
-  "ultimo_alerta": "2026-12-30T07:42:00-03:00 ByteDance SeedWorld 1.0 Preview (29/12, convidados)"
+  "ultimo_alerta": "2026-12-30T07:52:00-03:00 Moonshot Kimi Life Science Plugin (30/12, early release)"
 }
