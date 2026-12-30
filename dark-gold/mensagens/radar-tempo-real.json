@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-30T18:22:00-03:00",
+  "atualizado_em": "2026-12-30T18:42:00-03:00",
   "fonte_primordial": "X",
   "fontes_confirmacao": [
     "fontes oficiais",
@@ -1230,8 +1230,8 @@
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
   "tipo": "radar_tempo_real",
   "ultima_verificacao": {
-    "em": "2026-12-30T18:22:00-03:00",
-    "observacao": "cron 18:22 America/Sao_Paulo: radar.py count=99, errors={}; itens mais recentes 30/12 11:45 GMT Riemann 17M linhas, 10:47 GMT Langlands anonimo Claude, 04:41 GMT Langlands 5/8 MIT — cluster ja registrado em estagio mais avancado (145 itens; Langlands 6/8 comparator 30/12 13:01 UTC registrado 16:42, BSD OpenAI posto 19/12/forte 25-27/12, MIT/Sutherland 48/48 e 88/88, Waterloo/Rubinstein verificacao formal completa 30/12 01:00, Clay 23/12 sem premio); busca noticias 30/12 retrospectivas cairn-commons/vibemathlab/mirlabs/newruntime e Langlands Scientific American 29/12, mesmo cluster; X publico site:x.com sem resultados; X privado @PadraoBitcoin bloqueio conhecido 403 17:36, marca d'agua 2026-12-24 02:12, sem contorno; alegacao != verificacao formal Lean != revisao por pares (nenhuma localizada) != reconhecimento oficial (nenhum; so Poincare oficial); 0 novidade relevante, duplicado, sem alerta"
+    "em": "2026-12-30T18:42:00-03:00",
+    "observacao": "cron 18:42 America/Sao_Paulo: radar.py count=97, errors={} (Bing News 49, Hacker News 30, GitHub openai/math 10, arXiv 8); mais recentes de 30/12 11:45 GMT Riemann 17M linhas e 10:47 GMT Langlands anonimo/Claude — mesmo cluster ja registrado em estagio mais avancado (145 itens; Langlands constantterm/gln MIT/Sutherland 6/8 comparator registrado 16:42, BSD OpenAI 19/12 e forma forte 25-27/12, MIT/Sutherland 48/48 e 88/88, Waterloo/Rubinstein verificacao formal completa 30/12, Clay sem premio/reconhecimento). Busca noticias 30/12: retrospectivas cairn-commons/vibemathlab/newruntime sem fato, fonte primaria ou data nova. X publico site:x.com Birch Swinnerton-Dyer OpenAI proof sem resultados. X privado @PadraoBitcoin: bloqueio HTTP 403 conhecido registrado 17:36 hoje, marca d'agua 2026-12-24 02:12 America/Sao_Paulo, sem contorno; ausencia de link novo NAO comprovada. Alegacao != verificacao formal Lean (MIT/Waterloo) != revisao por pares (nenhuma localizada) != reconhecimento oficial (nenhum; so Poincare oficial). 0 novidade relevante; sem alerta."
   },
   "ultimo_alerta": "2026-12-30T16:42:00-03:00 Langlands anonimo constantterm/gln MIT/Sutherland 6/8 (comparator aprovado), sem revisao por pares nem reconhecimento oficial"
 }
