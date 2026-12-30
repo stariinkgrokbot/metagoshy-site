@@ -1012,9 +1012,9 @@
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
   "tipo": "radar_tempo_real",
   "ultima_verificacao": {
-    "em": "2026-12-29T22:49:00-03:00",
-    "observacao": "consulta GitHub do polling retornou HTTP 403 rate limit; nenhuma nova chamada ao GitHub; X publico sem resultados indexados; Waterloo relido com avanco incremental paranoid 6/10 -> 7/10 as 2026-12-30T01:47Z",
-    "resultado": "evento 22:48 com 12 itens Bing News (09/09-28/12/2026) deduplicado: mesmo lote BSD/Millennium ja registrado; unico fato novo e o avanco incremental Waterloo paranoid 7/10, registrado no espelho local (119 itens); republicacao Vercel bloqueada pela rota que redireciona a GitHub raw sob 403, sem fingir leitura HTTP da versao nova; sem aviso a Elron por ser rotina incremental sem conclusao"
+    "em": "2026-12-29T23:18:00-03:00",
+    "observacao": "hook 0636b6b4 count 86, erro github 403 rate limit; mesmos 12 itens Bing News 09/09-28/12/2026 sobre BSD/Navier-Stokes dos hooks 45a69d65 (23:12), e03d899a (23:14) e 99332e9f (23:16), ja deduplicados; busca X (site:x.com OpenAI Birch Swinnerton-Dyer Millennium) sem resultado e busca noticias 29/12 so confirma estado conhecido: alegacao OpenAI rank 19/12 + formula completa familia 387 (25-27/12), Sutherland/MIT 88/88 com 2 patches, Waterloo/Rubinstein sem mudanca desde 22:47 -03 (2-patch replay 18.108/18.108, Comparator 9/10, leanchecker-paranoid 7/10, kernels combinados 6/6), sem revisao por pares publicada localizada, Clay Active sem aceitacao/premio; so Poincare e solucao oficial",
+    "resultado": "duplicado/sem fato novo nem mudanca de estado; espelho local mantido (119 itens, atualizado_em 2026-12-29T22:47:00-03:00), apenas ultima_verificacao atualizada e JSON validado na leitura de volta; republicacao Vercel nao executada em rodada de duplicado, sem fingir leitura HTTP da versao nova; sem aviso a Elron"
   },
   "ultimo_alerta": "2026-12-29T21:32:00-03:00 Waterloo/Rubinstein BSD familia 387: leanchecker-paranoid na arvore com 2 patches avancou 2/10 -> 4/10, ainda em execucao (Comparator 9/10, kernels combinados 5/6). Verificacao formal avancada, NAO concluida; sem revisao por pares publicada localizada; Clay BSD 'Active', sem aceitacao."
 }
