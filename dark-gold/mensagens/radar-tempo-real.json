@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-30T04:45:45-03:00",
+ "atualizado_em": "2026-12-30T06:32:00-03:00",
  "fonte_primordial": "X",
  "fontes_confirmacao": [
   "fontes oficiais",
@@ -1110,6 +1110,30 @@
    "fonte": "https://huggingface.co/sand-ai/MAGI-2",
    "limite": "relevante a frente cinema/video como referencia de arquitetura/pesos abertos; nada baixado/executado (965GB, sem GPU); uso comercial bloqueado sem licenca escrita da Sand.ai",
    "tema": "Sand.ai MAGI-2 Base — pesos abertos 482B video+audio (28/12)"
+  },
+  {
+   "em": "2026-12-30T06:32:00-03:00",
+   "estado": "vulnerabilidade confirmada por VulnCheck/Pluto e imprensa especializada 30/12; sem listagem CISA KEV localizada",
+   "fato": "VulnCheck listou CVE-2026-81735 como explorada em 26/12/2026; servidores MCP do UI-TARS-desktop em modo HTTP escutam em todas as interfaces sem autenticacao (execucao de comando nao autenticada); correcao no GitHub (01/07/2026, default 127.0.0.1) nunca chegou ao npm (mcp-http-server 1.2.4, @agent-infra/mcp-server-commands/filesystem 1.2.29); repo arquivado 09/11/2026; Pluto Security publicou alerta 28/12; CISA KEV ainda nao lista. Mitigacao: stdio ou --host 127.0.0.1 (DNS rebinding GHSA-h392-jwjc-v348 persiste).",
+   "fonte": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+   "limite": "checagem local: nenhum package.json/package-lock.json no workspace referencia mcp-http-server/@agent-infra/UI-TARS; nada instalado/executado",
+   "tema": "ByteDance UI-TARS CVE-2026-81735 CVSS 10 explorada — MCP sem autenticacao, npm sem correcao (26-30/12)"
+  },
+  {
+   "em": "2026-12-30T06:32:00-03:00",
+   "estado": "anuncio oficial FSC relatado por imprensa coreana 30/12; piloto ainda nao iniciado",
+   "fato": "FSC apresentou 30/12/2026 plano de sandbox regulatorio em fases: recrutamento/revisao Q1/2027, limites de transacao e aprovacao explicita do cliente por transacao (sem consentimento generico); fase 1 transferencias entre contas proprias/pagamentos limitados, fase 2 terceiros e produtos de baixo risco; instituicoes financeiras executam e controlam limites, agente nao executa direto; K-Agent Payment Protocol (PoC 16 empresas) e padroes ate fev/2027.",
+   "fonte": "https://www.theinvestor.co.kr/article/10984380",
+   "limite": "referencia de desenho para Kasher/Dark Gold (julgamento separado de execucao, aprovacao explicita); nenhuma acao externa",
+   "tema": "Coreia do Sul FSC — sandbox faseado para agentes de IA financeiros (30/12/2026)"
+  },
+  {
+   "em": "2026-12-30T06:32:00-03:00",
+   "estado": "relato de imprensa com filings compativeis; empresas nao confirmaram a ligacao",
+   "fato": "The Information (29/12) relata que Oracle arranjou emprestimo de ate US$15,7 bi da Broadcom para comprar chips Jalapeno (desenhados OpenAI+Broadcom), podendo deter os chips e aluga-los de volta a OpenAI; Oracle e Broadcom divulgaram em filings facility de mesmo valor sem nomear a contraparte (5,5% fixo, saque ate 29/03/2029, nada sacado ate 30/11/2026); Reuters nao verificou independentemente.",
+   "fonte": "https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/",
+   "limite": "contexto de infra/capital de IA; nenhuma acao de investimento",
+   "tema": "Oracle/Broadcom US$15,7 bi para chips Jalapeno da OpenAI — relato 29/12, Reuters 30/12"
   }
  ],
  "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
