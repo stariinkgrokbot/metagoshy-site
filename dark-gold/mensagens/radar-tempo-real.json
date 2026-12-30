@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-30T14:12:00-03:00",
+ "atualizado_em": "2026-12-30T16:42:00-03:00",
  "fonte_primordial": "X",
  "fontes_confirmacao": [
   "fontes oficiais",
@@ -1211,19 +1211,28 @@
   },
   {
    "em": "2026-12-30T14:12:00-03:00",
-   "tema": "Agente escreve capacidades novas direto nos pesos sem backpropagation — arXiv 2611.28483v3 (26/12/2026, Quintero/Hardy/Domingue)",
+   "estado": "alegacao/preprint v3 != verificacao formal externa (prova condicional de um modulo relatada pelos autores, nao reexecutada aqui) != revisao por pares (nenhuma localizada) != reconhecimento oficial (nenhum)",
    "fato": "Preprint v3 de 26/12/2026 (v1 21/11): agente de codigo escreve habilidade ausente nos pesos como cabecas de atencao e neuronios MLP com gate nas camadas existentes, sem backpropagation. Relatado: multiplicacao praticada ate 6 digitos exata ate 20 em duas familias (LoRA no mesmo orcamento nao); modulos de subtarefas de 8 benchmarks elevam Qwen2.5-1.5B-Instruct no BIG-Bench Hard de 20 para 83 em exame selado unico, sem piora significativa nos demais; 34 avaliacoes seladas, ~62 mil problemas, 6 modelos/4 familias.",
    "fonte": "https://arxiv.org/abs/2611.28483",
-   "estado": "alegacao/preprint v3 != verificacao formal externa (prova condicional de um modulo relatada pelos autores, nao reexecutada aqui) != revisao por pares (nenhuma localizada) != reconhecimento oficial (nenhum)",
-   "limite": "relevancia direta pesos proprios/Mirror/CAPA: capacidade como programa escrito nos pesos, legivel e portavel entre modelos; numeros sao dos autores, nao reproduzidos aqui; nada baixado/executado, sem gasto/contato"
+   "limite": "relevancia direta pesos proprios/Mirror/CAPA: capacidade como programa escrito nos pesos, legivel e portavel entre modelos; numeros sao dos autores, nao reproduzidos aqui; nada baixado/executado, sem gasto/contato",
+   "tema": "Agente escreve capacidades novas direto nos pesos sem backpropagation — arXiv 2611.28483v3 (26/12/2026, Quintero/Hardy/Domingue)"
+  },
+  {
+   "confirmacao": "https://massr.net/maths/two-synthetic-rh/",
+   "em": "2026-12-30T16:42:00-03:00",
+   "estado": "alegacao anonima constantterm/gln != verificacao formal MIT em andamento (6/8, comparator aprovado 30/12, 2 sem veredito por tamanho do export, nada rejeitado; enunciados/definicoes do autor ainda sem auditoria de significado publicada) != revisao por pares (nenhuma localizada; extracao MASS nao refereada, nao reexecutada aqui) != reconhecimento oficial (nenhum localizado; Clay sem reconhecer solucao, so Poincare e oficial)",
+   "fato": "Pagina primaria MIT/Sutherland atualizada 2026-12-30 15:40 UTC (12:40 America/Sao_Paulo): verificacao independente de constantterm/gln (commit 2e2c0bfdd88e, 129.496 arquivos Lean, 18.164.373 linhas) avancou de 5/8 para 6/8 checks aprovados; comparator passou em 30/12 13:01 UTC apos 18h30 com ajuste de alocador de memoria do kernel Lean (MIMALLOC_GENERIC_COLLECT), log 'Your solution is okay!'; 2 checks sem veredito porque o export (99,7 GB) e grande demais para con-ron (limite de tamanho, nao rejeicao); nada rejeitado. Sutherland ressalva: os checks certificam os enunciados do Challenge.lean do autor (37.779 linhas de definicoes proprias); se dizem o que os nomes sugerem e pergunta separada, nao respondida pelos checks. Separadamente, item Hacker News 30/12 19:38 UTC (16:38 America/Sao_Paulo) aponta extracao MASS Research alegando duas provas sinteticas disjuntas da hipotese de Riemann dentro do repo (gln-A 548 arquivos/86.548 linhas, Dedekind RH para todo corpo de numeros; gln-B 649 arquivos/89.110 linhas, 0 arquivos compartilhados, _root_.RiemannHypothesis do Mathlib + Hecke), pousando em definicoes padrao do Mathlib e contornando a superficie de auditoria do Challenge.lean; 0 sorry/0 axiomas customizados em inspecao estatica alegada pelos autores da extracao.",
+   "fonte": "https://math.mit.edu/~drew/gln/",
+   "limite": "relevancia Milenio/Riemann e metodo Lean para Mosaico; pagina MIT conferida 30/12 16:42 America/Sao_Paulo, extracao MASS e fonte secundaria nao verificada independentemente aqui; nada baixado/executado, sem gasto/contato",
+   "tema": "Langlands GL_n anonimo constantterm/gln — MIT/Sutherland avanca para 6/8 (comparator passou 30/12 13:01 UTC); extracao MASS de duas provas disjuntas de Riemann fora do Challenge.lean"
   }
  ],
  "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
  "tipo": "radar_tempo_real",
  "ultima_verificacao": {
-  "em": "2026-12-30T14:12:00-03:00",
-  "resultado": "1 novidade relevante (arXiv 2611.28483v3); Millennium sem mudanca de estado",
-  "observacao": "radar.py 98 itens sem erros (Bing 50, HN 30, GitHub openai/math 10, arXiv 8), itens novos vs 14:02 so Bing/GitHub recuperados de erros anteriores com conteudo ate 30/12 05:00 UTC editorial; busca noticias 30/12 so recapitulacoes BSD/Riemann ja registradas, sem revisao por pares nem reconhecimento Clay; X publico site:x.com sem resultado indexado (ausencia nao comprovada); X privado @PadraoBitcoin 403 as 14:14, conversas lidas 0, marca d'agua 2026-12-24 02:12 inalterada, sem contorno"
+  "em": "2026-12-30T16:42:00-03:00",
+  "observacao": "radar parcial Bing/HN/arXiv 85 itens sem erros (GitHub omitido: 403 rate limit ciclos anteriores hoje); HN novo 16:38 extracao MASS; busca noticias 30/12 so recapitulacoes BSD/Riemann ja registradas; X privado @PadraoBitcoin bloqueio conhecido 403 hoje, marca d'agua 2026-12-24 02:12 inalterada, sem contorno",
+  "resultado": "1 novidade relevante (MIT/Sutherland 6/8 constantterm/gln + extracao MASS Riemann); Millennium sem reconhecimento oficial"
  },
- "ultimo_alerta": "2026-12-30T14:12:00-03:00 Agente escreve capacidades nos pesos sem backpropagation (arXiv 2611.28483v3, preprint nao refereado)"
+ "ultimo_alerta": "2026-12-30T16:42:00-03:00 Langlands anonimo constantterm/gln MIT/Sutherland 6/8 (comparator aprovado), sem revisao por pares nem reconhecimento oficial"
 }
