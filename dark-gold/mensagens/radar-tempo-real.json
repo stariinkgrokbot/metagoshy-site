@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29T22:15:00-03:00",
+  "atualizado_em": "2026-12-29T22:47:00-03:00",
   "fonte_primordial": "X",
   "fontes_confirmacao": [
     "fontes oficiais",
@@ -998,10 +998,23 @@
       "fonte": "https://mrubinst.github.io/openai-bsd-lean-check/",
       "limite": "verificacao de maquina em andamento, nao concluida; nao prova fidelidade semantica nem aceitacao da comunidade/Clay; payload do hook (count 89): 12 itens Bing News antigos (09/09 a 28/12/2026) ja deduplicados nas rodadas 22:00-22:14; erro GitHub 403 rate limit registrado sem contorno e sem nova chamada ao GitHub, por isso a republicacao publica ficou bloqueada nesta rodada (leitura HTTP de volta 200 mostra ainda a versao 21:59 via redirect Vercel para GitHub raw); busca publica site:x.com sem resultado nesta rodada (limitacao de indexacao, nao prova de ausencia)",
       "tema": "BSD OpenAI — Waterloo kernels combinados 6/6 na arvore 2-patch (22:15)"
+    },
+    {
+      "confirmacao": "https://mrubinst.github.io/openai-bsd-lean-check/",
+      "em": "2026-12-29T22:47:00-03:00",
+      "estado": "alegacao OpenAI familia 387 (manuscritos 25/12/2026, merge 27/12/2026) != verificacao formal independente: MIT/Sutherland CONCLUIDA 88/88 (9/11 com dois patches dos autores) e Waterloo/Rubinstein avancada mas NAO concluida (arvore com 2 patches: kernels combinados 6/6, Comparator 9/10 e leanchecker-paranoid por desafio 7/10 em execucao) != revisao por pares (nenhuma publicada localizada; fidelidade semantica das definicoes segue tarefa humana) != reconhecimento oficial (Clay sem premio/aceitacao; so Poincare e solucao oficial Clay)",
+      "fato": "Avanco incremental na segunda verificacao formal independente (Waterloo/Rubinstein), pagina primaria atualizada 2026-12-30 01:47 UTC (22:47 America/Sao_Paulo de 29/12): na arvore com os 2 patches de opacidade, leanchecker-paranoid por desafio avancou de 6/10 (22:15) para 7/10, ainda em execucao (3 restantes); Comparator completo segue 9/10 e kernels combinados 6/6, 0 erros. Replay 18.108/18.108 e con-ron/con-leche/nanoda 10/10 ja aprovados. Commit publicado 0364b3e0 sem mudanca: 18.108/18.108 compilados, 11/11 axiomas limpos, 11/11 --compare v4.37.1 aprovados, Comparator oficial 2/11, replay 18.085/18.108, kernels 3/6.",
+      "fonte": "https://mrubinst.github.io/openai-bsd-lean-check/",
+      "limite": "verificacao de maquina em andamento, nao concluida; nao prova fidelidade semantica nem aceitacao da comunidade/Clay; payload do hook 22:48 (count 84): 12 itens Bing News antigos (09/09 a 28/12/2026) ja deduplicados; erro GitHub 403 rate limit no payload, sem nova chamada ao GitHub e sem contorno, republicacao publica bloqueada nesta rodada (rota Vercel redireciona para GitHub raw); busca publica site:x.com sem resultado (limitacao de indexacao, nao prova de ausencia)",
+      "tema": "BSD OpenAI — Waterloo leanchecker-paranoid 7/10 (22:47)"
     }
   ],
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
   "tipo": "radar_tempo_real",
-  "ultima_verificacao": "2026-12-29T22:30:00-03:00",
+  "ultima_verificacao": {
+    "em": "2026-12-29T22:49:00-03:00",
+    "observacao": "consulta GitHub do polling retornou HTTP 403 rate limit; nenhuma nova chamada ao GitHub; X publico sem resultados indexados; Waterloo relido com avanco incremental paranoid 6/10 -> 7/10 as 2026-12-30T01:47Z",
+    "resultado": "evento 22:48 com 12 itens Bing News (09/09-28/12/2026) deduplicado: mesmo lote BSD/Millennium ja registrado; unico fato novo e o avanco incremental Waterloo paranoid 7/10, registrado no espelho local (119 itens); republicacao Vercel bloqueada pela rota que redireciona a GitHub raw sob 403, sem fingir leitura HTTP da versao nova; sem aviso a Elron por ser rotina incremental sem conclusao"
+  },
   "ultimo_alerta": "2026-12-29T21:32:00-03:00 Waterloo/Rubinstein BSD familia 387: leanchecker-paranoid na arvore com 2 patches avancou 2/10 -> 4/10, ainda em execucao (Comparator 9/10, kernels combinados 5/6). Verificacao formal avancada, NAO concluida; sem revisao por pares publicada localizada; Clay BSD 'Active', sem aceitacao."
 }
