@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-30T20:09:00-03:00",
+  "atualizado_em": "2026-12-30T20:11:00-03:00",
   "fonte_primordial": "X",
   "fontes_confirmacao": [
     "fontes oficiais",
@@ -1238,8 +1238,8 @@
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
   "tipo": "radar_tempo_real",
   "ultima_verificacao": {
-    "em": "2026-12-30T20:09:00-03:00",
-    "observacao": "hook abca08a8 20:08 America/Sao_Paulo: count=94, 12 itens Bing News antigos 16-27/12/2026 e set/2026 (alegacao OpenAI BSD posto/forte, checagens MIT Lean 22 e 27/12, New Scientist 22/12 'terceiro Milenio do ano', mercado P vs NP 16/12), identico aos lotes 20:02/20:04/20:06. X primordial: busca publica site:x.com OpenAI BSD sem resultados (ausencia nao e prova definitiva). Confirmacao 30/12: Clay segue 'Active', sem revisao por pares, sem reconhecimento oficial (so Poincare oficial); verificacao formal Lean MIT/Waterloo ja registrada (48/48, 88/88, 2-patch completa 30/12). Alegacao != verificacao formal != revisao por pares != reconhecimento oficial; noticia/post nao e prova. Duplicado/rotina antiga, sem alerta a Elron."
+    "em": "2026-12-30T20:11:00-03:00",
+    "observacao": "hook d2c81e07 20:10 America/Sao_Paulo: count=98, 12 itens Bing News antigos 16-27/12/2026 e set/2026 (alegacao OpenAI BSD posto/forte, checagens MIT Lean 22 e 27/12, New Scientist 22/12 'terceiro Milenio do ano', mercado P vs NP 16/12), identico aos lotes 20:02-20:08; X busca publica site:x.com sem resultados; tema ja registrado (Clay Active, MIT 88/88, Waterloo 2-patch completa 30/12); sem revisao por pares nem reconhecimento oficial; duplicado, sem alerta"
   },
   "ultimo_alerta": "2026-12-30T16:42:00-03:00 Langlands anonimo constantterm/gln MIT/Sutherland 6/8 (comparator aprovado), sem revisao por pares nem reconhecimento oficial"
 }
