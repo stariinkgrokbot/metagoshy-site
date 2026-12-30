@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-30T18:12:00-03:00",
+  "atualizado_em": "2026-12-30T18:22:00-03:00",
   "fonte_primordial": "X",
   "fontes_confirmacao": [
     "fontes oficiais",
@@ -1230,9 +1230,8 @@
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
   "tipo": "radar_tempo_real",
   "ultima_verificacao": {
-    "em": "2026-12-30T18:12:00-03:00",
-    "observacao": "hook 0acc4b4b 18:12 America/Sao_Paulo: poll count=87, github 403 rate limit (parada dura, sem nova chamada GitHub); 12 itens Bing News 18/09-30/12 cluster OpenAI BSD posto/forte, MIT Lean, Anthropic Riemann 17M linhas; X publico site:x.com sem resultados; busca noticias 30/12 so retrospectivas do mesmo cluster ja registrado em estagio mais avancado (145 itens, Clay 23/12 sem premio, MIT/Sutherland, Waterloo/Rubinstein 30/12); alegacao != verificacao formal Lean != revisao por pares (nenhuma localizada) != reconhecimento oficial (nenhum, so Poincare oficial); publico Vercel HTTP 200 ainda 16:42, sincronizacao bloqueada pelo 403",
-    "resultado": "0 novidade relevante; duplicado/rotina, sem alerta a Elron"
+    "em": "2026-12-30T18:22:00-03:00",
+    "observacao": "cron 18:22 America/Sao_Paulo: radar.py count=99, errors={}; itens mais recentes 30/12 11:45 GMT Riemann 17M linhas, 10:47 GMT Langlands anonimo Claude, 04:41 GMT Langlands 5/8 MIT — cluster ja registrado em estagio mais avancado (145 itens; Langlands 6/8 comparator 30/12 13:01 UTC registrado 16:42, BSD OpenAI posto 19/12/forte 25-27/12, MIT/Sutherland 48/48 e 88/88, Waterloo/Rubinstein verificacao formal completa 30/12 01:00, Clay 23/12 sem premio); busca noticias 30/12 retrospectivas cairn-commons/vibemathlab/mirlabs/newruntime e Langlands Scientific American 29/12, mesmo cluster; X publico site:x.com sem resultados; X privado @PadraoBitcoin bloqueio conhecido 403 17:36, marca d'agua 2026-12-24 02:12, sem contorno; alegacao != verificacao formal Lean != revisao por pares (nenhuma localizada) != reconhecimento oficial (nenhum; so Poincare oficial); 0 novidade relevante, duplicado, sem alerta"
   },
   "ultimo_alerta": "2026-12-30T16:42:00-03:00 Langlands anonimo constantterm/gln MIT/Sutherland 6/8 (comparator aprovado), sem revisao por pares nem reconhecimento oficial"
 }
