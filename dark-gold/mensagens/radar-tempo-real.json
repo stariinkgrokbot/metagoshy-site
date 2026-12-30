@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-30T03:52:00-03:00",
+ "atualizado_em": "2026-12-30T04:45:45-03:00",
  "fonte_primordial": "X",
  "fontes_confirmacao": [
   "fontes oficiais",
@@ -1115,9 +1115,9 @@
  "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
  "tipo": "radar_tempo_real",
  "ultima_verificacao": {
-  "em": "2026-12-30T03:52:00-03:00",
-  "observacao": "radar.py 99 itens sem erros; Milenio so recapitulasoes ate 29/12 (Sutherland 88/88 ja registrado); busca IA achou MAGI-2 28/12 ainda fora do espelho; X privado @PadraoBitcoin sem sessao autorizada utilizavel nesta rota, sem contorno, ausencia de links novos nao comprovada",
-  "resultado": "1 novidade verificada nova: MAGI-2 Base pesos abertos 482B (28/12); Milenio sem fato novo apos 29/12"
+  "em": "2026-12-30T04:45:45-03:00",
+  "observacao": "evento radar 12 itens Bing News (09/09-28/12/2026) sobre BSD/Navier-Stokes/Milenio: todos anteriores e ja cobertos (Clay 21/12, BSD Active 25/12, familia forte 387 27/12, Sutherland 88/88 ate 29/12); github 403 rate limit no polling; busca X rate-limited nesta rodada, sem contorno, ausencia de post novo nao comprovada",
+  "resultado": "sem novidade relevante nova; alegacao OpenAI != verificacao formal Lean (enunciados nao conferidos por especialista) != revisao por pares (nenhuma) != reconhecimento oficial Clay (nenhum, BSD Active)"
  },
  "ultimo_alerta": "2026-12-30T03:52:00-03:00 Sand.ai MAGI-2 Base pesos abertos 482B video+audio (28/12)"
 }
