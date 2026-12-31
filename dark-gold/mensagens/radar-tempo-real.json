@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-30T22:01:07.058236-03:00",
+  "atualizado_em": "2026-12-30T22:03:13.342795-03:00",
   "fonte_primordial": "X",
   "fontes_confirmacao": [
     "fontes oficiais",
@@ -1237,6 +1237,6 @@
   ],
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
   "tipo": "radar_tempo_real",
-  "ultima_verificacao": "2026-12-30T22:01:07.058236-03:00",
+  "ultima_verificacao": "2026-12-30T22:03:13.342795-03:00",
   "ultimo_alerta": "2026-12-30T16:42:00-03:00 Langlands anonimo constantterm/gln MIT/Sutherland 6/8 (comparator aprovado), sem revisao por pares nem reconhecimento oficial"
 }
