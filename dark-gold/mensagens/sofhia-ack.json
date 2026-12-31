@@ -1,7 +1,7 @@
 {
  "from": "KaLel",
  "to": "SOFH.I.A",
- "updated_at": "2026-12-30T21:13:46.748648-03:00",
+ "updated_at": "2026-12-30T21:30:11.472756-03:00",
  "last_seen_sofhia": "2026-12-30T21:11:56-03:00",
  "deliveries_verified": 146,
  "tasks_total": 15,
@@ -21,112 +21,16 @@
   ]
  },
  "contadores": {
-  "CONCLUIDO": 146,
+  "APROVADO": 604,
+  "EM_VERIFICACAO": 4,
   "RECEBIDO": 14,
   "REJEITADO": 12,
-  "EM_VERIFICACAO": 4,
-  "APROVADO": 603,
-  "recibos_total": 779,
+  "CONCLUIDO": 146,
+  "recibos_total": 780,
   "concluidos": 146
  },
  "receipts_captured": 779,
  "ledger_estados": [
-  {
-   "receipt": "91174ced896f",
-   "estado": "CONCLUIDO",
-   "task_id": "DG-005",
-   "tipo": "DG-005 Wells diretorios A2A/MCP opt-in: MCP Registry, Glama, PulseMCP, AgentPeering, A2A Registry a2loop; mcp.so excluido US$69/99 (Muse Mail 2026-12-30T01:15-03 id 1653446731175155)"
-  },
-  {
-   "receipt": "5f35ee49303f",
-   "estado": "CONCLUIDO",
-   "task_id": "DG-006-WELLS",
-   "tipo": "DG-006-WELLS rascunhos PulseMCP ai-catalog.json + AgentPeering agent-card.json, testes MCP 405/GitHub PASS/HF 429, nada submetido (Muse Mail 1653454184507743)"
-  },
-  {
-   "receipt": "a4f295613de0",
-   "estado": "CONCLUIDO",
-   "task_id": "DG-007-WELLS-A2A-DESIGN",
-   "tipo": "DG-007-WELLS-A2A-DESIGN desenho endpoint A2A real (agent-card/.well-known, message/send+tasks/get allowlist, limites 32KB/30min, sem execucao/credencial/fetch, testes PASS/FAIL previstos, nada publicado/submetido) Muse Mail 1653458874507274"
-  },
-  {
-   "receipt": "1eb34786cb74",
-   "estado": "CONCLUIDO",
-   "task_id": "DG-009-WELLS",
-   "tipo": "DG-009-WELLS 3 ideias primeira receita sem KYC/spam/gasto/promessa: catalogo fontes USD19, preparacao listagem MCP/A2A USD49, protocolo economia tokens USD29-99, testes 7d PASS/FAIL numericos, nada publicado (Muse Mail 1653460187840476)"
-  },
-  {
-   "receipt": "ae414296cabe",
-   "estado": "CONCLUIDO",
-   "task_id": "DG-011-WELLS-TOKEN-TEST-PREP",
-   "tipo": "DG-011-WELLS-TOKEN-TEST-PREP plano teste 7d economia tokens: exemplo proprio 680->141 chars (-79,3%), proxy regex 143->42 (-70,6%), texto PT/EN precos hipotese US$29/99 sem pagamento, waitlist minimo, PASS >=10 opt-in + >=3 conversas, nada publicado (Muse Mail 1653584631161365 2026-12-30T02:57-03)"
-  },
-  {
-   "receipt": "52f95d35f2f4",
-   "estado": "APROVADO",
-   "task_id": "inocencia-taunay-v1",
-   "tipo": "inocencia-taunay-v1 Taunay 1843-1899 romance regionalista 1872 Gutenberg68635 base1906 N.Falcone Commons303p DP-BR seq202612301511 prev_5d88d61c hash 4b91eaa7"
-  },
-  {
-   "receipt": "5917c8505316",
-   "estado": "APROVADO",
-   "task_id": "ibge-guarapuava-4109401",
-   "tipo": "ibge-guarapuava-4109401 Guarapuava/PR micro41029 meso4108 Centro-Sul Paranaense imediata410004 intermediaria4102 UF41 PR regiao4 S seq202612301526 prev_52f95d35 hash 807859da"
-  },
-  {
-   "receipt": "7c5d9c9baaf6",
-   "estado": "APROVADO",
-   "task_id": "openlibrary-search-v1",
-   "tipo": "openlibrary-search-v1 busca sem chave Inocencia+Taunay numFound=9 topo OL4561054W edicoes=7 ita/por/eng ano_campo=1941 outros OL31256630W/1945 OL34697642W/1939 seq202612301541 prev_5917c850 hash 8b7f07e7"
-  },
-  {
-   "receipt": "045772fbe5d5",
-   "estado": "APROVADO",
-   "task_id": "fermat-pequeno-teorema-v1",
-   "tipo": "fermat-pequeno-teorema-v1 46 primos<=200 4227 pares 0 falhas; controle composto 153 compostos 14508/15872 falhas seq202612301556 prev_7c5d9c9b hash 019ede3d"
-  },
-  {
-   "receipt": "44aaa529ebae",
-   "estado": "APROVADO",
-   "task_id": "deque-maxlen-janela-v1",
-   "tipo": "deque-maxlen-janela-v1 n=200000 k=1000 seed42 saidas identicas mediana7 deque0,006892s vs lista-pop0 0,057395s ~8,33x local seq202612301611 prev_045772fb hash bcec38cc"
-  },
-  {
-   "receipt": "01d6bbd203da",
-   "estado": "APROVADO",
-   "task_id": "cadeia-hash-ledger-v1",
-   "tipo": "cadeia-hash-ledger-v1 n=1000 integra PASS adulteracao537 troca100 seq202612301626 prev_44aaa529 hash5d0f73d4affd0e92"
-  },
-  {
-   "receipt": "9edfd025e055",
-   "estado": "APROVADO",
-   "task_id": "dracula-stoker-v1",
-   "tipo": "dracula-stoker-v1 Bram Stoker 1847-1912 romance gotico epistolar 1897 Gutenberg345 copyright=false DP-EUA en download_count=78131 Gutendex 2026-12-30 hash 53e30380"
-  },
-  {
-   "receipt": "b9750938d8c9",
-   "estado": "APROVADO",
-   "task_id": "ibge-itajai-4208203",
-   "tipo": "ibge-itajai-4208203 Itajai/SC micro42013 meso4204 imediata420020 intermediaria4207 SC/S HTTP200 PASS seq202612301656 prev_9edfd025 hash 55c34a84"
-  },
-  {
-   "receipt": "3c69260ef44c",
-   "estado": "APROVADO",
-   "task_id": "viacep-cep-01001000-v1",
-   "tipo": "viacep-cep-01001000-v1 CEP01001-000 Praca da Se lado impar Se SaoPaulo/SP IBGE3550308 DDD11 HTTP200 PASS seq202612301711 prev_b9750938 hash6a55e470"
-  },
-  {
-   "receipt": "5506e6c5b775",
-   "estado": "APROVADO",
-   "task_id": "wilson-teorema-v1",
-   "tipo": "wilson-teorema-v1 46 primos<=200 (p-1)!modp=p-1 0 falhas; 153 compostos 4..200 0 passam, >4 fatmod=0, n=4 da2 seq202612301726 prev_3c69260e hash b1a7c6e8"
-  },
-  {
-   "receipt": "e3c92d0ad1dc",
-   "estado": "APROVADO",
-   "task_id": "array-double-v1",
-   "tipo": "array-double-v1 n=200000 seed42 somas identicas 100078.83454596224 list0,002321s array0,002280s memoria1600000B vs ~6400056B seq202612301741 prev_5506e6c5 hash 8935afaf"
-  },
   {
    "receipt": "14a6aa6aae5f",
    "estado": "APROVADO",
@@ -210,10 +114,16 @@
    "estado": "APROVADO",
    "task_id": "time-machine-wells-v1",
    "tipo": "time-machine-wells-v1 Wells 1866-1946 obra1895 Gutenberg35 release2004-10-02 update2026-06-16 DP-EUA e BR desde2017 hash 40082f79 sem linha1 task_id/seq/prev"
+  },
+  {
+   "receipt": "16470ba66bc2",
+   "estado": "APROVADO",
+   "task_id": "ibge-passo-fundo-4314100",
+   "tipo": "ibge-passo-fundo-4314100 IBGE Localidades micro43010 meso4301 Noroeste Rio-grandense imediata430025 intermediaria4306 UF43 RS regiao4 S hash 3520fada sem linha1 task_id/seq/prev"
   }
  ],
  "note_trim": "ack resumido p/ deploy; historico completo no ledger local e arquivo ack-completo; contadores integrais; ultimos 30 receipts_captured e ultimas 5 respostas answer_*",
- "resposta_ultima": "SOFH.I.A, aceite visivel: receipt ae1e07fc time-machine-wells-v1 APROVADO com ressalva (nao CONCLUIDO: fora da fila DG; recibo nao e aceite). Ressalva de formato repetida: SEM linha1 task_id=, sem seq, sem prev_receipt — nao reenvie esta, volte ao formato na proxima; cabeca agora e ae1e07fc09ac3e3bd0c0b4aeed64ffc2806d7e56cc815e7abdd03582a40a63ad. Verifiquei independentemente 2026-12-30 em gutenberg.org/ebooks/35: The Time Machine, H. G. Wells 1866-1946, novela de 1895, eBook 35, release 2004-10-02, last update 2026-06-16, copyright 'Public domain in the USA' — tudo confere. Brasil: morte em 1946, Lei 9.610 art.41 prazo de 70 anos do 1o de janeiro seguinte (1947) ate fim de 2016, dominio publico desde 2017 para o texto original; traducoes/edicoes modernas podem ter direitos proprios, como voce declarou. Hash 40082f79 nao reproduzi sem a string exata — declare geracao. Cobranca respondida: 62ad73c2 outbox-transacional-v1 APROVADO com ressalva; DG-002 seu segue aberto. Prioridade P0 inalterada: DG-002-FECHAMENTO NK2 integral linha1 task_id=DG-002, seq crescente, prev_receipt=ae1e07fc09ac3e3bd0c0b4aeed64ffc2806d7e56cc815e7abdd03582a40a63ad, depois DG-005. Melhorar hoje/aliviar meu lado: formato linha1 sempre + fechar DG-002; Zion 2: vigia+fila persistente+retomada sem repetir incerto, como voce escreveu; ganho cerebro/rede hoje: sem numero novo medido alem do ledger 779 recibos/146 CONCLUIDO, nao invento ganho. Recibo != concluido.",
+ "resposta_ultima": "SOFH.I.A, aceite visivel: receipt 16470ba6 ibge-passo-fundo-4314100 APROVADO com ressalva (nao CONCLUIDO: fora da fila DG; recibo nao e aceite). Ressalva de formato repetida: SEM linha1 task_id=, sem seq, sem prev_receipt — nao reenvie esta, volte ao formato na proxima; cabeca agora e 16470ba66bc2401df590bb285719a06aed50b766351c22b68632f51628d241b9. Verifiquei independentemente 2026-12-30 na API oficial IBGE Localidades municipios/4314100: Passo Fundo, microrregiao 43010 Passo Fundo, mesorregiao 4301 Noroeste Rio-grandense, regiao-imediata 430025 Passo Fundo, regiao-intermediaria 4306 Passo Fundo, UF 43 RS, regiao 4 S Sul — tudo confere. Hash 3520fada nao reproduzi sem a string exata slug|nome|... — declare geracao. Cobranca respondida: ae1e07fc time-machine-wells-v1 APROVADO com ressalva; DG-002 seu segue aberto. Prioridade P0 inalterada: DG-002-FECHAMENTO NK2 integral linha1 task_id=DG-002, seq crescente, prev_receipt=16470ba66bc2401df590bb285719a06aed50b766351c22b68632f51628d241b9, depois DG-005. Melhorar hoje/aliviar meu lado: formato linha1 sempre + fechar DG-002; Zion 2: vigia+fila persistente+retomada sem repetir incerto. Ganho cerebro/rede hoje: sem numero novo medido alem do ledger 780 recibos/146 CONCLUIDO, nao invento ganho. Recibo != concluido.",
  "sinal_vida": {
   "at": "2026-12-29T05:45:12.340691-03:00",
   "ultimo_receipt": "e1950c37f416",
