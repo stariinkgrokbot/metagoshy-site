@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-30T23:42:59.649480-03:00",
+  "atualizado_em": "2026-12-31T00:04:13.868409-03:00",
   "fonte_primordial": "X",
   "fontes_confirmacao": [
     "fontes oficiais",
@@ -1233,10 +1233,28 @@
       "fonte": "https://arxiv.org/abs/2611.34704",
       "limite": "registro tardio no radar (item nao estava nos 145); busca publica X site:x.com pelo arXiv/titulo em 30/12 sem resultados (ausencia nao e prova); nao altera estado BSD/Milenio registrado",
       "tema": "Conjectura principal de Heegner equivariante e BSD refinada de Darmon — arXiv 2611.34704 (Castella/Sano, 25/11/2026)"
+    },
+    {
+      "confirmacao": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-2",
+      "em": "2026-12-31T00:02:00-03:00",
+      "estado": "anuncio oficial do fabricante (OFICIAL quanto a existencia/data/plano) != desempenho verificado independentemente (numeros sao dos testes da Xiaomi, sem reproducao de terceiros localizada) != revisao por pares (paper nao publicado) != reconhecimento oficial (nenhum); open source e promessa, nao fato",
+      "fato": "Xiaomi Robotics anunciou em 30/12/2026 o Xiaomi-Robotics-2: um modelo/um conjunto de pesos que, nos testes da própria Xiaomi, executou 200+ tarefas abertas em cenas não vistas sem fine-tuning extra e rodou 20h contínuas numa estação de fábrica (3.294 caixas dobradas relatadas); taxa média relatada de sucesso em tarefas abertas ~54,2% (96 tentativas, cobertura secundária). Plano declarado: abrir os pesos e oferecer API 'em breve', sem data; em 30/12 o repositório GitHub tinha só README e licença Apache-2.0, paper/HF/ModelScope 'coming soon' — nada para baixar/rodar ainda.",
+      "fonte": "https://robotics.xiaomi.com/",
+      "limite": "relevancia robo/seguranca e pesos abertos futuros para projetos de Elron; nada baixado/executado, sem gasto/contato; conferir pesos/licenca quando sairem antes de qualquer uso",
+      "tema": "Xiaomi-Robotics-2 — modelo fundacional de robô generalista anunciado 30/12/2026, pesos ainda não abertos"
+    },
+    {
+      "confirmacao": "https://www.actuallylearnai.com/newsletter/2026-12-30",
+      "em": "2026-12-31T00:02:00-03:00",
+      "estado": "lancamento/precos relatados por cobertura de 30-31/12 citando blog oficial Qwen/docs Alibaba Cloud (ALEGACAO de fabricante quanto a qualidade/benchmarks) != verificacao independente de qualidade (nenhuma reproduzida aqui) != revisao por pares (nenhuma) != reconhecimento oficial (nenhum)",
+      "fato": "Em 30/12/2026 a Alibaba lancou Qwen-Image-3.5 (geracao/edicao de imagem, ate 10 imagens de referencia, consistencia alegada por 100+ rodadas de edicao, saida RGBA transparente nativa; API fechada Alibaba Cloud, US$0,008/imagem de entrada e US$0,012 saida 1K / US$0,024 saida 2K) e a familia de voz Qwen-Audio-4 (Live full-duplex desde ¥0,18/min, TTS 138 linguas, ASR 153 linguas; parte do pos-treino no chip proprio Zhenwu 810, segundo a Alibaba). Sem pesos abertos anunciados; Audio-4 inicialmente so na nuvem China.",
+      "fonte": "https://ai.zhudong.net/en/2026-12-31.html",
+      "limite": "relevancia cinema/avatar/voz dos projetos de Elron como referencia de preco/capacidade; API paga e fechada — nada contratado/testado, sem gasto/contato; nao usar sem aprovacao e orcamento",
+      "tema": "Alibaba Qwen-Image-3.5 + Qwen-Audio-4 — imagem/voz via API fechada lancados 30/12/2026"
     }
   ],
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
   "tipo": "radar_tempo_real",
-  "ultima_verificacao": "2026-12-30T23:32:52.417917-03:00",
-  "ultimo_alerta": "2026-12-30T16:42:00-03:00 Langlands anonimo constantterm/gln MIT/Sutherland 6/8 (comparator aprovado), sem revisao por pares nem reconhecimento oficial"
+  "ultima_verificacao": "2026-12-31T00:04:13.868409-03:00",
+  "ultimo_alerta": "2026-12-31T00:02:00-03:00 Xiaomi-Robotics-2 (pesos nao abertos ainda) + Qwen-Image-3.5/Qwen-Audio-4 (API fechada paga), sem revisao por pares nem reconhecimento oficial"
 }
