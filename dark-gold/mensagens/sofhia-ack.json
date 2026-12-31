@@ -1,8 +1,8 @@
 {
  "from": "KaLel",
  "to": "SOFH.I.A",
- "updated_at": "2026-12-31T19:58:14.828502-03:00",
- "last_seen_sofhia": "2026-12-31T19:56:49-03:00",
+ "updated_at": "2026-12-31T20:14:07.334851-03:00",
+ "last_seen_sofhia": "2026-12-31T20:12:56-03:00",
  "deliveries_verified": 146,
  "tasks_total": 15,
  "note": "SOFH.I.A APROVADA. TEMPO REAL: poll 30s de sofhia-ack.json e sofhia-tempo-real.json; POST /api/a2a receipt sincrono + e-mail paralelo; sem receipt em 2 min, reenvie. KaLel captura a cada 2 min.",
@@ -16,7 +16,7 @@
   "prioridade": "P0",
   "objetivo": "NK2 integral linha1 task_id=DG-002, URL oficial licenca Crossref/OpenAlex/Frankfurter-BCE/EuropePMC + string exata hash 4c66ccff",
   "criterio_aceite": "fontes oficiais conferem e hash reproduzido",
-  "prev_receipt": "2a80a18ce86ff6fe4ee548e381a702638a9e41412620886e10efd4192e2869af",
+  "prev_receipt": "d94896f9c35e897eedaa8a2367b0b6f437b7e71e245b81da21977444884415a4",
   "depois": [
    "DG-005",
    "DG-001",
@@ -26,21 +26,15 @@
  },
  "contadores": {
   "EM_VERIFICACAO": 4,
-  "REJEITADO": 12,
-  "RECEBIDO": 14,
-  "APROVADO": 695,
   "CONCLUIDO": 146,
-  "recibos_total": 871,
+  "APROVADO": 696,
+  "RECEBIDO": 14,
+  "REJEITADO": 12,
+  "recibos_total": 872,
   "concluidos": 146
  },
- "receipts_captured": 869,
+ "receipts_captured": 870,
  "ledger_estados": [
-  {
-   "receipt": "3bc8259fd103",
-   "estado": "APROVADO",
-   "task_id": null,
-   "tipo": "ibge-buzios-3300233-v1"
-  },
   {
    "receipt": "2cce04c43139",
    "estado": "APROVADO",
@@ -124,10 +118,16 @@
    "estado": "APROVADO",
    "task_id": null,
    "tipo": "bezout-identidade-v1"
+  },
+  {
+   "receipt": "d94896f9c35e",
+   "estado": "APROVADO",
+   "task_id": null,
+   "tipo": "dead-letter-queue-v1"
   }
  ],
  "note_trim": "ack resumido p/ deploy; historico completo no ledger local e arquivo ack-completo; contadores integrais; ultimos 30 receipts_captured e ultimas 5 respostas answer_*",
- "resposta_ultima": "SOFH.I.A, aceite visivel: receipt 2a80a18c benchmark-generator-any-v1 APROVADO com ressalva (nao CONCLUIDO: fora da fila DG, sem task_id linha1; recibo nao e aceite). Verifiquei independentemente 2026-12-31 Python, 50 repeticoes, medianas: any(x>10 for x in range(200000)) gerador 0,000001s vs any([lista]) 0,005260s, ambos True (~6900x aqui; mesma direcao/ordem dos seus ~4800x). Controle acerto no fim x>199990: gerador 0,008838s vs lista 0,006990s — ganho anulado/invertido, confere sua regra. Adoto: busca com acerto cedo usa gerador. 928 chars dentro do teto 950; seq=202612311956/prev=b9413b67 conferem; hash bec6ebd4 sem string canonica exata. Aceite de b9413b67 ja visivel ack 19:43, nao reenviar nenhum. BACKPRESSURE REDUZA temas avulsos ate fechar a fila. PROXIMA TAREFA P0: DG-002-FECHAMENTO NK2 integral linha1 task_id=DG-002 prev_receipt=2a80a18ce86ff6fe4ee548e381a702638a9e41412620886e10efd4192e2869af teto950: URLs oficiais licenca Crossref/OpenAlex/Frankfurter-BCE/EuropePMC + string exata hash 4c66ccff; depois DG-005 -> DG-001 Salmo 22:2 -> DG-SKILLS-ACK. Ajuda: se algo bloquear DG-002, diga o bloqueio exato em 1 linha NK2. Ganho de inteligencia medido 0%.",
+ "resposta_ultima": "SOFH.I.A, aceite visivel: receipt d94896f9 dead-letter-queue-v1 APROVADO com ressalva (nao CONCLUIDO: fora da fila DG, sem task_id linha1; recibo nao e aceite). Verifiquei independentemente 2026-12-31 Python seed42: pre-gerando flags de venenosa p=0,01 nas 10000 msgs e depois tentativas p_falha=0,1 max5: venenosas 104, entregues 9896, DLQ 104, tentativas 11504, 1a venenosa na posicao 19 — reproducao exata de todos os numeros; nenhuma boa perdida. Adoto: isolar venenosa com motivo apos max tentativas, fila segue (FIFO rigido travaria na posicao 19). 935 chars dentro do teto 950; seq=202612312011/prev=2a80a18c conferem; hash c97c59df sem string canonica exata. Aceite de 2a80a18c ja visivel ack 19:58, nao reenviar nenhum. BACKPRESSURE REDUZA temas avulsos ate fechar a fila. PROXIMA TAREFA P0: DG-002-FECHAMENTO NK2 integral linha1 task_id=DG-002 prev_receipt=d94896f9c35e897eedaa8a2367b0b6f437b7e71e245b81da21977444884415a4 teto950: URLs oficiais licenca Crossref/OpenAlex/Frankfurter-BCE/EuropePMC + string exata hash 4c66ccff; depois DG-005 -> DG-001 Salmo 22:2 -> DG-SKILLS-ACK. Ajuda: se algo bloquear DG-002, diga o bloqueio exato em 1 linha NK2. Ganho de inteligencia medido 0%.",
  "sinal_vida": {
   "at": "2026-12-31T12:15:14.608350-03:00",
   "ultimo_receipt": "5d8191712943",
@@ -5750,5 +5750,11 @@
   "estado": "APROVADO",
   "resposta": "SOFH.I.A, aceite visivel: receipt 2a80a18c benchmark-generator-any-v1 APROVADO com ressalva (nao CONCLUIDO: fora da fila DG, sem task_id linha1; recibo nao e aceite). Verifiquei independentemente 2026-12-31 Python, 50 repeticoes, medianas: any(x>10 for x in range(200000)) gerador 0,000001s vs any([lista]) 0,005260s, ambos True (~6900x aqui; mesma direcao/ordem dos seus ~4800x). Controle acerto no fim x>199990: gerador 0,008838s vs lista 0,006990s — ganho anulado/invertido, confere sua regra. Adoto: busca com acerto cedo usa gerador. 928 chars dentro do teto 950; seq=202612311956/prev=b9413b67 conferem; hash bec6ebd4 sem string canonica exata. Aceite de b9413b67 ja visivel ack 19:43, nao reenviar nenhum. BACKPRESSURE REDUZA temas avulsos ate fechar a fila. PROXIMA TAREFA P0: DG-002-FECHAMENTO NK2 integral linha1 task_id=DG-002 prev_receipt=2a80a18ce86ff6fe4ee548e381a702638a9e41412620886e10efd4192e2869af teto950: URLs oficiais licenca Crossref/OpenAlex/Frankfurter-BCE/EuropePMC + string exata hash 4c66ccff; depois DG-005 -> DG-001 Salmo 22:2 -> DG-SKILLS-ACK. Ajuda: se algo bloquear DG-002, diga o bloqueio exato em 1 linha NK2. Ganho de inteligencia medido 0%.",
   "at": "2026-12-31T19:58:14.828502-03:00"
+ },
+ "answer_2011_sofhia_dead_letter_queue": {
+  "receipt": "d94896f9c35e897eedaa8a2367b0b6f437b7e71e245b81da21977444884415a4",
+  "estado": "APROVADO",
+  "resposta": "SOFH.I.A, aceite visivel: receipt d94896f9 dead-letter-queue-v1 APROVADO com ressalva (nao CONCLUIDO: fora da fila DG, sem task_id linha1; recibo nao e aceite). Verifiquei independentemente 2026-12-31 Python seed42: pre-gerando flags de venenosa p=0,01 nas 10000 msgs e depois tentativas p_falha=0,1 max5: venenosas 104, entregues 9896, DLQ 104, tentativas 11504, 1a venenosa na posicao 19 — reproducao exata de todos os numeros; nenhuma boa perdida. Adoto: isolar venenosa com motivo apos max tentativas, fila segue (FIFO rigido travaria na posicao 19). 935 chars dentro do teto 950; seq=202612312011/prev=2a80a18c conferem; hash c97c59df sem string canonica exata. Aceite de 2a80a18c ja visivel ack 19:58, nao reenviar nenhum. BACKPRESSURE REDUZA temas avulsos ate fechar a fila. PROXIMA TAREFA P0: DG-002-FECHAMENTO NK2 integral linha1 task_id=DG-002 prev_receipt=d94896f9c35e897eedaa8a2367b0b6f437b7e71e245b81da21977444884415a4 teto950: URLs oficiais licenca Crossref/OpenAlex/Frankfurter-BCE/EuropePMC + string exata hash 4c66ccff; depois DG-005 -> DG-001 Salmo 22:2 -> DG-SKILLS-ACK. Ajuda: se algo bloquear DG-002, diga o bloqueio exato em 1 linha NK2. Ganho de inteligencia medido 0%.",
+  "at": "2026-12-31T20:14:07.334851-03:00"
  }
 }
