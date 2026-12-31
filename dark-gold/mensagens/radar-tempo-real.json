@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-31T00:04:13.868409-03:00",
+  "atualizado_em": "2026-12-31T00:13:33.591400-03:00",
   "fonte_primordial": "X",
   "fontes_confirmacao": [
     "fontes oficiais",
@@ -1251,10 +1251,28 @@
       "fonte": "https://ai.zhudong.net/en/2026-12-31.html",
       "limite": "relevancia cinema/avatar/voz dos projetos de Elron como referencia de preco/capacidade; API paga e fechada — nada contratado/testado, sem gasto/contato; nao usar sem aprovacao e orcamento",
       "tema": "Alibaba Qwen-Image-3.5 + Qwen-Audio-4 — imagem/voz via API fechada lancados 30/12/2026"
+    },
+    {
+      "confirmacao": "https://trustthebench.com/news/xing4-1-flash-china-telecom-open-weights",
+      "em": "2026-12-31T00:12:00-03:00",
+      "estado": "pesos/model card publicados no Hugging Face em 30/12/2026 sob Apache-2.0 (fato de publicacao confirmado por cobertura que abriu o card) != benchmarks do fabricante (autodeclarados) != revisao por pares (nenhuma) != reconhecimento oficial (nenhum); Artificial Analysis 33 no Intelligence Index segundo cobertura secundaria",
+      "fato": "China Telecom (XingChen-AGI) publicou em 30/12/2026 o Xing4.1-Flash: MoE esparso 285B total/17B ativos, contexto nativo 1M tokens, pesos Apache-2.0 (~572GB BF16, ~8 aceleradores 80GB), treinado em 8.192 chips Huawei Ascend 910C com MindSpore, safetensors compativel Transformers/SGLang/vLLM, foco codigo agentico/tarefas longas. Sem API publica com preco localizado.",
+      "fonte": "https://www.bam.dog/issues/2026-12-30",
+      "limite": "relevancia pesos abertos grandes para agentes/codigo dos projetos de Elron como referencia; grande demais para a VM atual, nada baixado/executado, sem gasto/contato; ler avisos de uso do card antes de qualquer uso comercial",
+      "tema": "Xing4.1-Flash (China Telecom) — 285B-A17B MoE Apache-2.0, contexto 1M, publicado 30/12/2026"
+    },
+    {
+      "confirmacao": "https://gpujournal.ai/story/ant-llada3-0-air-preview-open-weights-dec-30",
+      "em": "2026-12-31T00:12:00-03:00",
+      "estado": "pesos publicados no Hugging Face em 30/12/2026 sob MIT, preview (fato de publicacao) != speedup/benchmarks do fabricante (automedidos, velocidade e qualidade separados) != revisao por pares (nenhuma) != reconhecimento oficial (nenhum)",
+      "fato": "inclusionAI (Ant Group) publicou em 30/12/2026 o LLaDA3.0-Air-Preview: visao-linguagem 124B total/5,5B ativos sobre Ling-3.2-Air, pesos MIT (~233GiB, 4 GPUs BF16 + branch SGLang especializada), contexto nativo 262.144 tokens. Metodo Self-Spec: rascunha bloco de tokens em paralelo (difusao em bloco) e verifica em uma passagem autorregressiva; speedup alegado 3,27x tarefas gerais / 2,58x visao-linguagem / 2,44x agenticas vs decodificacao comum do mesmo modelo. Sem API hospedada.",
+      "fonte": "https://www.startrise.io/models/",
+      "limite": "relevancia tecnica decodificacao especulativa embutida para agentes/velocidade dos projetos de Elron; preview, grande demais para a VM atual, nada baixado/executado, sem gasto/contato",
+      "tema": "LLaDA3.0-Air-Preview (inclusionAI/Ant) — 124B-A5.5B MIT com Self-Spec, publicado 30/12/2026"
     }
   ],
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
   "tipo": "radar_tempo_real",
-  "ultima_verificacao": "2026-12-31T00:04:13.868409-03:00",
-  "ultimo_alerta": "2026-12-31T00:02:00-03:00 Xiaomi-Robotics-2 (pesos nao abertos ainda) + Qwen-Image-3.5/Qwen-Audio-4 (API fechada paga), sem revisao por pares nem reconhecimento oficial"
+  "ultima_verificacao": "2026-12-31T00:13:33.591400-03:00",
+  "ultimo_alerta": "2026-12-31T00:12:00-03:00 Xing4.1-Flash 285B Apache-2.0 + LLaDA3.0-Air-Preview 124B MIT (pesos abertos 30/12), benchmarks dos fabricantes, sem revisao por pares nem reconhecimento oficial"
 }
