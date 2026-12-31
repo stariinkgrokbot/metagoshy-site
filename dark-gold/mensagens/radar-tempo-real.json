@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-31T01:13:45.206877-03:00",
+  "atualizado_em": "2026-12-31T09:44:13-03:00",
   "fonte_primordial": "X",
   "fontes_confirmacao": [
     "fontes oficiais",
@@ -1287,10 +1287,19 @@
       "fonte": "https://arxiv.org/abs/2612.47111v1",
       "limite": "relevancia direta para o controle de alegacoes do Mosaico/Zion: separar producao formal verificavel de compreensao/auditoria de significado, como ja feito com BSD/gln; e ensaio de enquadramento, nao resultado matematico novo nem prova de problema algum",
       "tema": "arXiv 2612.47111 — matematica como elipse de dois focos (producao x compreensao) na era da IA, 29/12/2026"
+    },
+    {
+      "confirmacao": "https://officechai.com/miscellaneous/an-engineer-in-a-tamil-nadu-village-says-a-1000-year-old-indian-rule-helped-him-break-the-rank-barrier-in-a-millennium-prize-problem/",
+      "em": "2026-12-31T09:44:13-03:00",
+      "estado": "alegacao nova lancada 31/12/2026 (anuncio no X por Sridhar Vembu relatado pela OfficeChai; busca publica site:x.com sem resultado indexado nesta rodada) != verificacao formal (autor declara 3.839 teoremas/lemas Lean 4, 293 arquivos, 90.323 linhas, axiomas padrao, a partir de entradas listadas; uma entrada declarada e nao provada: aplicacao do teorema de Neron a curva modificada; nenhuma checagem independente localizada ainda; correspondencia enunciados Lean x matematica nao auditada por terceiros) != revisao por pares (nenhuma; o proprio site diz 'Not yet') != reconhecimento oficial (nenhum; Clay mantem BSD 'Active', comunicado 23/12 sem decisao, premio nao concedido)",
+      "fato": "Raghavasimhan Thirunarayanan lancou em 31/12/2026 em bsdproof.com 'From Jayadeva to BSD: the curves x^3 + y^3 = m of rank 2': alega a formula completa de Birch and Swinnerton-Dyer (Sha finito e coeficiente lider exato) para TODA curva x^3+y^3=m de posto 2, com regra de Jayadeva (antes de 1073) levada aos inteiros de Eisenstein + compensacao polo-zero de projeto de circuitos; posto 3 exposto, postos maiores ao leitor, extensao a todas as curvas elipticas declarada como trabalho futuro. Checagem numerica do autor: dois lados concordam a 38 digitos nas 289 curvas de posto 2 com m<=3000. Human-led, AI-assisted (Claude na literatura/numerica/redacao/Lean), segundo o site.",
+      "fonte": "https://bsdproof.com/",
+      "limite": "escopo estreito (uma familia, posto 2) — nao e a BSD geral nem o problema do Premio Millennium, mesmo se correto; relevancia para o Mosaico: rota humana legivel e auditavel (regra antiga + truque de engenharia) para a barreira do posto 2, com entrada declarada explicita; absorver metodo so apos auditoria independente da construcao da curva modificada e da entrada de Neron",
+      "tema": "BSD posto 2 familia x^3+y^3=m — alegacao Thirunarayanan/Jayadeva lancada 31/12/2026 (Lean declarado, sem revisao por pares)"
     }
   ],
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
   "tipo": "radar_tempo_real",
-  "ultima_verificacao": "2026-12-31T01:13:45.206877-03:00",
-  "ultimo_alerta": "2026-12-31T01:12:00-03:00 arXiv 2612.47111 (Carbone & D'Ambra, 29/12/2026): matematica como elipse producao x compreensao na era das provas de IA; preprint/ensaio, sem revisao por pares nem reconhecimento oficial"
+  "ultima_verificacao": "2026-12-31T09:44:13-03:00",
+  "ultimo_alerta": "2026-12-31T09:44:13-03:00 BSD posto 2 (familia x^3+y^3=m): alegacao nova de Thirunarayanan lancada 31/12/2026 via bsdproof.com/X (Vembu), Lean 4 declarado pelo autor com 1 entrada declarada (Neron), sem revisao por pares nem reconhecimento Clay (BSD segue Active)"
 }
