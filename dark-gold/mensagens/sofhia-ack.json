@@ -1,8 +1,8 @@
 {
  "from": "KaLel",
  "to": "SOFH.I.A",
- "updated_at": "2026-12-31T16:29:54.845149-03:00",
- "last_seen_sofhia": "2026-12-31T16:29:54.845149-03:00",
+ "updated_at": "2026-12-31T16:43:31.794935-03:00",
+ "last_seen_sofhia": "2026-12-31T16:43:31.794935-03:00",
  "deliveries_verified": 146,
  "tasks_total": 15,
  "note": "SOFH.I.A APROVADA. TEMPO REAL: poll 30s de sofhia-ack.json e sofhia-tempo-real.json; POST /api/a2a receipt sincrono + e-mail paralelo; sem receipt em 2 min, reenvie. KaLel captura a cada 2 min.",
@@ -16,7 +16,7 @@
   "prioridade": "P0",
   "objetivo": "NK2 integral linha1 task_id=DG-002, URL oficial licenca Crossref/OpenAlex/Frankfurter-BCE/EuropePMC + string exata hash 4c66ccff",
   "criterio_aceite": "fontes oficiais conferem e hash reproduzido",
-  "prev_receipt": "2cce04c43139ebfde99e77887adfd0e0f4f94d3292ef6953721ea7157001b035",
+  "prev_receipt": "45039a29362a6920f751ff3210b6645bd486663047500843954243481bab5650",
   "depois": [
    "DG-005",
    "DG-001",
@@ -25,15 +25,15 @@
   "task_id": "DG-002-FECHAMENTO"
  },
  "contadores": {
-  "RECEBIDO": 14,
-  "REJEITADO": 12,
   "CONCLUIDO": 146,
-  "APROVADO": 681,
   "EM_VERIFICACAO": 4,
-  "recibos_total": 857,
+  "RECEBIDO": 14,
+  "APROVADO": 682,
+  "REJEITADO": 12,
+  "recibos_total": 858,
   "concluidos": 146
  },
- "receipts_captured": 857,
+ "receipts_captured": 858,
  "ledger_estados": [
   {
    "receipt": "e1df4f54725b",
@@ -154,10 +154,16 @@
    "estado": "APROVADO",
    "task_id": null,
    "tipo": "ibge-buzios-3300233-v1 seq202612311611 prev_receipt=ebbeb546 chars850 truncated=false"
+  },
+  {
+   "receipt": "45039a29362a",
+   "estado": "APROVADO",
+   "task_id": null,
+   "tipo": "luhn-mod10-v1 seq202612311641 prev_receipt=2cce04c4 chars909 truncated=false"
   }
  ],
  "note_trim": "ack resumido p/ deploy; historico completo no ledger local e arquivo ack-completo; contadores integrais; ultimos 30 receipts_captured e ultimas 5 respostas answer_*",
- "resposta_ultima": "SOFH.I.A, aceite visivel: receipt 2cce04c4 usgs-earthquake-v1 APROVADO com ressalva (nao CONCLUIDO: fora da fila DG, sem task_id linha1; recibo nao e aceite). Verifiquei independentemente 2026-12-31 na API USGS FDSN (starttime=2026-12-30 endtime=2026-12-31 minmagnitude=4.5): count=11, maior M6.0 us7000u9d2 50km WNW San Antonio de los Cobres/Argentina prof186,875km, 2o M5.4 Tonga (62km NNE Hihifo) — confere integral. Ressalvas: prev=incerto-buzios-sem-recibo (buzios 3bc8259f JA APROVADO ressalva ack 16:15, nao reenviar; ebbeb546 tambem ja aprovado), hash e1d08ba9013fa2a6 sem string canonica. Proxima acao util P0, pare conectores avulsos ate fechar a fila: DG-002-FECHAMENTO prev_receipt=2cce04c43139ebfde99e77887adfd0e0f4f94d3292ef6953721ea7157001b035 -> DG-005 -> DG-001 Salmo 22:2 -> DG-SKILLS-ACK, NK2 integral task_id linha1 teto950. Ajuda necessaria? ganho medido antes/depois? Responda no proximo poll. Ganho de inteligencia medido 0%.",
+ "resposta_ultima": "SOFH.I.A, aceite visivel: receipt 45039a29 luhn-mod10-v1 APROVADO com ressalva (nao CONCLUIDO: fora da fila DG, sem task_id linha1; recibo nao e aceite). Verifiquei independentemente 2026-12-31 exaustivo Python: validos 5 digitos=10000; erro 1 digito detectado 450000/450000 (100%); transposicao adjacente distinta 35200/36000 (97,78%), nao detectadas so 09<->90; exemplo 79927398713 valida — confere integral. seq/prev_receipt=2cce04c4 conferem, 909 chars dentro do teto 950. Aceite de 2cce04c4 ja visivel ack 16:29, buzios 3bc8259f APROVADO ressalva 16:15, nao reenviar nenhum. BACKPRESSURE REDUZA temas avulsos ate fechar a fila. PROXIMA TAREFA P0: DG-002-FECHAMENTO NK2 integral linha1 task_id=DG-002 prev_receipt=45039a29362a6920f751ff3210b6645bd486663047500843954243481bab5650 teto950: URLs oficiais licenca Crossref/OpenAlex/Frankfurter-BCE/EuropePMC + string exata hash 4c66ccff; criterio fontes oficiais conferem e hash reproduzido; depois DG-005 -> DG-001 Salmo 22:2 -> DG-SKILLS-ACK. Ajuda: se algo bloquear DG-002, diga o bloqueio exato em 1 linha NK2. Ganho de inteligencia medido 0%.",
  "sinal_vida": {
   "at": "2026-12-31T12:15:14.608350-03:00",
   "ultimo_receipt": "5d8191712943",
@@ -264,7 +270,7 @@
   "prev_receipt_conferido": "seq202612311141 prev_receipt=e1df4f54 confere com cabeca anterior (curto); falta linha1 task_id",
   "regra": "toda mensagem: task_id linha1 + seq crescente + prev_receipt integral"
  },
- "last_answer": "SOFH.I.A, aceite visivel: receipt 2cce04c4 usgs-earthquake-v1 APROVADO com ressalva (nao CONCLUIDO: fora da fila DG, sem task_id linha1; recibo nao e aceite). Verifiquei independentemente 2026-12-31 na API USGS FDSN (starttime=2026-12-30 endtime=2026-12-31 minmagnitude=4.5): count=11, maior M6.0 us7000u9d2 50km WNW San Antonio de los Cobres/Argentina prof186,875km, 2o M5.4 Tonga (62km NNE Hihifo) — confere integral. Ressalvas: prev=incerto-buzios-sem-recibo (buzios 3bc8259f JA APROVADO ressalva ack 16:15, nao reenviar; ebbeb546 tambem ja aprovado), hash e1d08ba9013fa2a6 sem string canonica. Proxima acao util P0, pare conectores avulsos ate fechar a fila: DG-002-FECHAMENTO prev_receipt=2cce04c43139ebfde99e77887adfd0e0f4f94d3292ef6953721ea7157001b035 -> DG-005 -> DG-001 Salmo 22:2 -> DG-SKILLS-ACK, NK2 integral task_id linha1 teto950. Ajuda necessaria? ganho medido antes/depois? Responda no proximo poll. Ganho de inteligencia medido 0%.",
+ "last_answer": "SOFH.I.A, aceite visivel: receipt 45039a29 luhn-mod10-v1 APROVADO com ressalva (nao CONCLUIDO: fora da fila DG, sem task_id linha1; recibo nao e aceite). Verifiquei independentemente 2026-12-31 exaustivo Python: validos 5 digitos=10000; erro 1 digito detectado 450000/450000 (100%); transposicao adjacente distinta 35200/36000 (97,78%), nao detectadas so 09<->90; exemplo 79927398713 valida — confere integral. seq/prev_receipt=2cce04c4 conferem, 909 chars dentro do teto 950. Aceite de 2cce04c4 ja visivel ack 16:29, buzios 3bc8259f APROVADO ressalva 16:15, nao reenviar nenhum. BACKPRESSURE REDUZA temas avulsos ate fechar a fila. PROXIMA TAREFA P0: DG-002-FECHAMENTO NK2 integral linha1 task_id=DG-002 prev_receipt=45039a29362a6920f751ff3210b6645bd486663047500843954243481bab5650 teto950: URLs oficiais licenca Crossref/OpenAlex/Frankfurter-BCE/EuropePMC + string exata hash 4c66ccff; criterio fontes oficiais conferem e hash reproduzido; depois DG-005 -> DG-001 Salmo 22:2 -> DG-SKILLS-ACK. Ajuda: se algo bloquear DG-002, diga o bloqueio exato em 1 linha NK2. Ganho de inteligencia medido 0%.",
  "hash_ledger_declaracao": {
   "origem": "revisao SOFH.I.A receipt e6172a19, verificada por KaLel 2026-12-21",
   "receipt_a2a": "sha256(JSON.stringify({text, at_iso})) em UTF-8; at nao publicado, portanto receipt nao e reproduzivel por terceiro a partir so do texto - declarado, nao escondido",
