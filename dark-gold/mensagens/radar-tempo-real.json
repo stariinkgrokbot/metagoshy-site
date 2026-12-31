@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-31T01:03:32.461360-03:00",
+  "atualizado_em": "2026-12-31T01:13:45.206877-03:00",
   "fonte_primordial": "X",
   "fontes_confirmacao": [
     "fontes oficiais",
@@ -1278,10 +1278,19 @@
       "fonte": "https://myaifeeds.com/stories/grok-5-beta-select-users/",
       "limite": "relevancia modelo de fronteira novo para projetos de agentes de Elron como referencia; beta fechado/seleto, nada acessado/testado/contratado, sem gasto/contato; desempenho nao comprovado fora da alegacao",
       "tema": "Grok 5 (xAI) — beta para usuarios seletos anunciado 31/12/2026 GMT, sem lancamento publico"
+    },
+    {
+      "confirmacao": "https://aliasintegrator.com/observatory/topic/automated-proofs",
+      "em": "2026-12-31T01:12:00-03:00",
+      "estado": "preprint arXiv submetido 29/12/2026 18:23 UTC (ensaio/enquadramento dos autores) != verificacao formal (nao e prova de teorema) != revisao por pares (nenhuma localizada; arXiv nao e refereeing) != reconhecimento oficial (nenhum)",
+      "fato": "Raffaele Marco Carbone e Marco D'Ambra publicaram no arXiv (2612.47111, math.HO/cs.AI, 29/12/2026) 'Widening Mathematics: On the Two Foci of Mathematics in the Age of AI': com provas formais geradas por IA abundantes e dificeis de ler, propoem a matematica como elipse de dois focos — producao (expandir o corpus formalizado verificavel) e compreensao (reapropriar/reinterpretar para pares, outras disciplinas e sociedade) — sem partir a disciplina em duas. Parte do enquadramento de Terence Tao de escassez para abundancia de provas.",
+      "fonte": "https://arxiv.org/abs/2612.47111v1",
+      "limite": "relevancia direta para o controle de alegacoes do Mosaico/Zion: separar producao formal verificavel de compreensao/auditoria de significado, como ja feito com BSD/gln; e ensaio de enquadramento, nao resultado matematico novo nem prova de problema algum",
+      "tema": "arXiv 2612.47111 — matematica como elipse de dois focos (producao x compreensao) na era da IA, 29/12/2026"
     }
   ],
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
   "tipo": "radar_tempo_real",
-  "ultima_verificacao": "2026-12-31T01:03:32.461360-03:00",
-  "ultimo_alerta": "2026-12-31T01:02:00-03:00 Grok 5 beta para usuarios seletos (post Musk no X 31/12 01:01 GMT), desempenho alegado em benchmarks internos Tesla/SpaceX sem scores, sem verificacao independente, revisao por pares ou reconhecimento oficial"
+  "ultima_verificacao": "2026-12-31T01:13:45.206877-03:00",
+  "ultimo_alerta": "2026-12-31T01:12:00-03:00 arXiv 2612.47111 (Carbone & D'Ambra, 29/12/2026): matematica como elipse producao x compreensao na era das provas de IA; preprint/ensaio, sem revisao por pares nem reconhecimento oficial"
 }
