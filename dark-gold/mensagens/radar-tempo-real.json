@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-31T00:13:33.591400-03:00",
+  "atualizado_em": "2026-12-31T01:03:32.461360-03:00",
   "fonte_primordial": "X",
   "fontes_confirmacao": [
     "fontes oficiais",
@@ -1269,10 +1269,19 @@
       "fonte": "https://www.startrise.io/models/",
       "limite": "relevancia tecnica decodificacao especulativa embutida para agentes/velocidade dos projetos de Elron; preview, grande demais para a VM atual, nada baixado/executado, sem gasto/contato",
       "tema": "LLaDA3.0-Air-Preview (inclusionAI/Ant) — 124B-A5.5B MIT com Self-Spec, publicado 30/12/2026"
+    },
+    {
+      "confirmacao": "https://cryptobriefing.com/musk-grok-5-beta-select-users/",
+      "em": "2026-12-31T01:02:00-03:00",
+      "estado": "post oficial de Elon Musk no X em 31/12/2026 01:01 GMT (30/12 22:01 America/Sao_Paulo) relatado por multiplas coberturas (ALEGACAO do fabricante quanto a desempenho) != verificacao independente (nenhuma localizada; sem scores, benchmarks nomeados ou modelos comparados) != revisao por pares (nenhuma) != reconhecimento oficial (nenhum)",
+      "fato": "Elon Musk anunciou no X que o novo modelo da xAI se chamara Grok 5 e que o beta foi aberto a um numero seleto de usuarios para feedback sobre arestas a corrigir. Alegou que supera todos os modelos de fronteira publicamente lancados em alguns benchmarks reais de engenharia da Tesla/SpaceX (testes internos das proprias empresas, sem numeros publicados). Sem data de lancamento amplo, sem preco, sem model card/API localizados; Grok 4.7 segue como versao publica segundo a cobertura.",
+      "fonte": "https://myaifeeds.com/stories/grok-5-beta-select-users/",
+      "limite": "relevancia modelo de fronteira novo para projetos de agentes de Elron como referencia; beta fechado/seleto, nada acessado/testado/contratado, sem gasto/contato; desempenho nao comprovado fora da alegacao",
+      "tema": "Grok 5 (xAI) — beta para usuarios seletos anunciado 31/12/2026 GMT, sem lancamento publico"
     }
   ],
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
   "tipo": "radar_tempo_real",
-  "ultima_verificacao": "2026-12-31T00:13:33.591400-03:00",
-  "ultimo_alerta": "2026-12-31T00:12:00-03:00 Xing4.1-Flash 285B Apache-2.0 + LLaDA3.0-Air-Preview 124B MIT (pesos abertos 30/12), benchmarks dos fabricantes, sem revisao por pares nem reconhecimento oficial"
+  "ultima_verificacao": "2026-12-31T01:03:32.461360-03:00",
+  "ultimo_alerta": "2026-12-31T01:02:00-03:00 Grok 5 beta para usuarios seletos (post Musk no X 31/12 01:01 GMT), desempenho alegado em benchmarks internos Tesla/SpaceX sem scores, sem verificacao independente, revisao por pares ou reconhecimento oficial"
 }
