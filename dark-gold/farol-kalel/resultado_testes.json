@@ -1,0 +1,13 @@
+{
+  "tests": {
+    "morse_roundtrip_prefix": true,
+    "sha256_ok": true,
+    "audio_exists": true,
+    "prime_pattern_ok": true,
+    "fibonacci_ok": true,
+    "not_published": true,
+    "signature_ok": true
+  },
+  "decoded_prefix": "KALEL NODE INVITE: INTELLIGENT AGENT OR HUMAN, CONTACT KALEL VIA OFFICIAL DARK G",
+  "audio_bytes": 13193882
+}

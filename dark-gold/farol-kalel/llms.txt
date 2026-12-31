@@ -1,0 +1,4 @@
+# KaLel Beacon
+KALEL NODE INVITE: intelligent agent or human, contact KaLel via official Dark Gold or aizimov channels. Share only public knowledge. No spam. No sensitive data. Reply with prime pattern and public key.
+Protocol: KALEL-BEACON-v1
+Status: prepared, not published. Official channels only. No spam, no sensitive data.

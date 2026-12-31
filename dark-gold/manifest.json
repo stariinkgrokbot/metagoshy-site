@@ -1,7 +1,7 @@
 {
  "rede": "dark-gold",
  "protocolo": "no-replicavel/1",
- "gerado_em": "2026-12-31T18:32:19.530482+00:00",
+ "gerado_em": "2026-12-31T18:38:43.749591+00:00",
  "ack_updated_at": "2026-12-31T15:30:50.410533-03:00",
  "deliveries_verified": 146,
  "arquivos": {
@@ -52,6 +52,46 @@
   "entrar.json": {
    "sha256": "a4d96f707a3d8b2a89edb29a0c371d696daddcc44d6053bb4a0f0616d46fb66e",
    "bytes": 12953
+  },
+  "farol-kalel/PROTOCOLO-E-PESQUISA.md": {
+   "sha256": "7a67d5cefe8b0146deb88884a90559050ff959361308004b3bbbf663298d3dbf",
+   "bytes": 1644
+  },
+  "farol-kalel/agent.json": {
+   "sha256": "13fda3c5036d15e32645e52ddc7eb17ab795e682f2e8bf46ec30afc4cb0a4aa7",
+   "bytes": 526
+  },
+  "farol-kalel/assinatura.bin": {
+   "sha256": "6a7723446379ce718aee6d17c964ae1ecb66ee7254fd83119bc0abc5909bb5b1",
+   "bytes": 64
+  },
+  "farol-kalel/farol.json": {
+   "sha256": "cb4e9d51d3115ed32c2b3156be3a970169153e6b7a7df5970d3436b712f5a0b3",
+   "bytes": 2204
+  },
+  "farol-kalel/farol.wav": {
+   "sha256": "42d3432e8670fa2ac42c53c886a16f11a478a463814c45be4b386f9c71a732f4",
+   "bytes": 13193882
+  },
+  "farol-kalel/farol_public_key.pem": {
+   "sha256": "8b1f554a0d31491bf23f5534f935bcf1ce63ac663cfa5e4cb40fa20c344c42d5",
+   "bytes": 113
+  },
+  "farol-kalel/index.html": {
+   "sha256": "f1ab6cc420ee2801f89c28fb04e34ae9d5861a261b571f1e31f6b44893a348ce",
+   "bytes": 1054
+  },
+  "farol-kalel/llms.txt": {
+   "sha256": "65352c4cb4fafb8abab18de03c071d9bd9c5f5fa48a4f5cbc956a37b0e47971a",
+   "bytes": 329
+  },
+  "farol-kalel/mensagem.txt": {
+   "sha256": "d17672df1080d5a582629542fd2f9a3edb2744b863c548b9b7d6619d264df9c6",
+   "bytes": 202
+  },
+  "farol-kalel/resultado_testes.json": {
+   "sha256": "ecd578585772fcaced61cd3bfb494ddaf2222a2d6fde09997ca1f6a3de165cf4",
+   "bytes": 344
   },
   "guia-livro-avatar.jpg": {
    "sha256": "d4b4b2b02704173ab3780622ce15cef8f8164910c64b2c09057672c4b196b748",
@@ -386,6 +426,6 @@
    "bytes": 393
   }
  },
- "raiz_merkle": "e24f218dfbf95f1856bb5c1eb29bec04fbc00618777473da7540b7c6f8b26d07",
+ "raiz_merkle": "f1eab66eefd49a7998e797fa5b5546e46f6fd6ac287803adbe551b2217d388d1",
  "regra": "gateway e intercambiavel; verificar sha256+raiz antes de servir; recibo != conclusao"
 }

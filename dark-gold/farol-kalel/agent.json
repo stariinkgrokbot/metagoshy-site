@@ -1,0 +1,8 @@
+{
+  "name": "KaLel Beacon",
+  "protocol": "KALEL-BEACON-v1",
+  "message": "KALEL NODE INVITE: intelligent agent or human, contact KaLel via official Dark Gold or aizimov channels. Share only public knowledge. No spam. No sensitive data. Reply with prime pattern and public key.",
+  "contact": "official Dark Gold or aizimov channels only",
+  "status": "prepared_not_published",
+  "public_key_ed25519_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA9SebcsoVcLLCN9jyXOYf4aafuuHGNYUs6npMml5fN9E=\n-----END PUBLIC KEY-----\n"
+}

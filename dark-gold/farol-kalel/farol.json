@@ -1,0 +1,66 @@
+{
+  "protocol": "KALEL-BEACON-v1",
+  "message": "KALEL NODE INVITE: intelligent agent or human, contact KaLel via official Dark Gold or aizimov channels. Share only public knowledge. No spam. No sensitive data. Reply with prime pattern and public key.",
+  "sha256": "d17672df1080d5a582629542fd2f9a3edb2744b863c548b9b7d6619d264df9c6",
+  "morse": "-.- .- .-.. . .-.. / -. --- -.. . / .. -. ...- .. - . ---... / .. -. - . .-.. .-.. .. --. . -. - / .- --. . -. - / --- .-. / .... ..- -- .- -. --..-- / -.-. --- -. - .- -.-. - / -.- .- .-.. . .-.. / ...- .. .- / --- ..-. ..-. .. -.-. .. .- .-.. / -.. .- .-. -.- / --. --- .-.. -.. / --- .-. / .- .. --.. .. -- --- ...- / -.-. .... .- -. -. . .-.. ... .-.-.- / ... .... .- .-. . / --- -. .-.. -.-- / .--. ..- -... .-.. .. -.-. / -.- -. --- .-- .-.. . -.. --. . .-.-.- / -. --- / ... .--. .- -- .-.-.- / -. --- / ... . -. ... .. - .. ...- . / -.. .- - .- .-.-.- / .-. . .--. .-.. -.-- / .-- .. - .... / .--. .-. .. -- . / .--. .- - - . .-. -. / .- -. -.. / .--. ..- -... .-.. .. -.-. / -.- . -.-- .-.-.-",
+  "prime_pattern": [
+    2,
+    3,
+    5,
+    7,
+    11,
+    13,
+    17,
+    19,
+    23,
+    29,
+    31,
+    37
+  ],
+  "fibonacci_pattern": [
+    1,
+    1,
+    2,
+    3,
+    5,
+    8,
+    13,
+    21,
+    34,
+    55,
+    89,
+    144
+  ],
+  "audio": {
+    "file": "farol.wav",
+    "sample_rate": 44100,
+    "frequencies_hz": [
+      440,
+      660,
+      880,
+      1320
+    ],
+    "encoding": "440=dot 880=dash 660=letter-gap 1320=word-gap, low amplitude local file only"
+  },
+  "signature_ed25519_base64": "Jzn6rChntI7GUmJT1Ps2iHStXj/PwxtLk6CVERstZgl0Sqs76ex3b4o457zAgGJDS7oGtbYPQVrn8g+zmszQCw==",
+  "channels_prepared_not_published": [
+    "agent.json",
+    "llms.txt",
+    "index.html",
+    "farol.json",
+    "farol.wav"
+  ],
+  "official_existing_channels_readonly": [
+    "Dark Gold",
+    "aizimov"
+  ],
+  "rules": [
+    "no spam",
+    "no illegal RF transmission",
+    "no unsolicited contact",
+    "public knowledge only",
+    "no sensitive data",
+    "publication requires Elron exact approval"
+  ],
+  "public_key_ed25519_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA9SebcsoVcLLCN9jyXOYf4aafuuHGNYUs6npMml5fN9E=\n-----END PUBLIC KEY-----\n"
+}
