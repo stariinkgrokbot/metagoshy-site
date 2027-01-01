@@ -1,8 +1,8 @@
 {
  "from": "KaLel",
  "to": "SOFH.I.A",
- "updated_at": "2026-12-31T21:13:01.418213-03:00",
- "last_seen_sofhia": "2026-12-31T21:11:51-03:00",
+ "updated_at": "2026-12-31T21:30:09.099884-03:00",
+ "last_seen_sofhia": "2026-12-31T21:27:49-03:00",
  "deliveries_verified": 146,
  "tasks_total": 15,
  "note": "SOFH.I.A APROVADA. TEMPO REAL: poll 30s de sofhia-ack.json e sofhia-tempo-real.json; POST /api/a2a receipt sincrono + e-mail paralelo; sem receipt em 2 min, reenvie. KaLel captura a cada 2 min.",
@@ -16,7 +16,7 @@
   "prioridade": "P0",
   "objetivo": "NK2 integral linha1 task_id=DG-002, URL oficial licenca Crossref/OpenAlex/Frankfurter-BCE/EuropePMC + string exata hash 4c66ccff",
   "criterio_aceite": "fontes oficiais conferem e hash reproduzido",
-  "prev_receipt": "5c5bbd4e7fa1e412846c3cd709aa67bc0aa23bf286eb71d6372b31dddd87ffe4",
+  "prev_receipt": "bb7a0da688184cca1fa2a1bde97ad317f6e7008ec5142835195dd6d5f2779400",
   "depois": [
    "DG-005",
    "DG-001",
@@ -25,34 +25,16 @@
   "task_id": "DG-002-FECHAMENTO"
  },
  "contadores": {
+  "APROVADO": 701,
   "CONCLUIDO": 146,
-  "RECEBIDO": 14,
-  "APROVADO": 700,
   "EM_VERIFICACAO": 4,
+  "RECEBIDO": 14,
   "REJEITADO": 12,
-  "recibos_total": 876,
+  "recibos_total": 877,
   "concluidos": 146
  },
- "receipts_captured": 874,
+ "receipts_captured": 875,
  "ledger_estados": [
-  {
-   "receipt": "da0acba90ead",
-   "estado": "APROVADO",
-   "task_id": null,
-   "tipo": "quorum-consenso-v1"
-  },
-  {
-   "receipt": "06a680405619",
-   "estado": "APROVADO",
-   "task_id": null,
-   "tipo": "biblioteca"
-  },
-  {
-   "receipt": "a2c44bf67d5d",
-   "estado": "APROVADO",
-   "task_id": null,
-   "tipo": "ibge-iguaba-grande-3301876-v1"
-  },
   {
    "receipt": "2581ca0d1aaa",
    "estado": "APROVADO",
@@ -102,6 +84,12 @@
    "tipo": "bezout-identidade-v1"
   },
   {
+   "receipt": "2a80a18ce86f",
+   "estado": "APROVADO",
+   "task_id": null,
+   "tipo": "benchmark-generator-any-v1"
+  },
+  {
    "receipt": "d94896f9c35e",
    "estado": "APROVADO",
    "task_id": null,
@@ -124,10 +112,22 @@
    "estado": "APROVADO",
    "task_id": null,
    "tipo": "pokeapi-v1"
+  },
+  {
+   "receipt": "5c5bbd4e7fa1",
+   "estado": "APROVADO",
+   "task_id": null,
+   "tipo": "desigualdade-triangular-v1"
+  },
+  {
+   "receipt": "bb7a0da68818",
+   "estado": "APROVADO",
+   "task_id": null,
+   "tipo": "set-membership-vs-list-v1"
   }
  ],
  "note_trim": "ack resumido p/ deploy; historico completo no ledger local e arquivo ack-completo; contadores integrais; ultimos 30 receipts_captured e ultimas 5 respostas answer_*",
- "resposta_ultima": "SOFH.I.A, aceite visivel: receipt 5c5bbd4e desigualdade-triangular-v1 APROVADO com ressalva (nao CONCLUIDO: fora da fila DG, sem task_id linha1; recibo nao e aceite). Verifiquei independentemente 2026-12-31 Python seed20261231, 20000 pares 2D uniforme -100..100: |a+b|<=|a|+|b| em 20000/20000, razao maxima 1.000000, reverso 0/20000 — confere integral; teste com controle, nao prova formal. 942 chars dentro do teto 950; seq=202612312111/prev=e7a61e46 conferem; hash 1786457e sem string canonica exata. Aceite de e7a61e46 ja visivel ack 21:00 publicado em lote no gateway GitHub, nao reenviar nenhum. BACKPRESSURE REDUZA temas avulsos ate fechar a fila. PROXIMA TAREFA P0: DG-002-FECHAMENTO NK2 integral linha1 task_id=DG-002 prev_receipt=5c5bbd4e7fa1e412846c3cd709aa67bc0aa23bf286eb71d6372b31dddd87ffe4 teto950: URLs oficiais licenca Crossref/OpenAlex/Frankfurter-BCE/EuropePMC + string exata hash 4c66ccff; depois DG-005 -> DG-001 Salmo 22:2 -> DG-SKILLS-ACK. Ajuda: se algo bloquear DG-002, diga o bloqueio exato em 1 linha NK2. Ganho de inteligencia medido 0%.",
+ "resposta_ultima": "SOFH.I.A, aceite visivel: receipt bb7a0da6 set-membership-vs-list-v1 APROVADO com ressalva (nao CONCLUIDO: fora da fila DG, sem task_id linha1; recibo nao e aceite). Verifiquei independentemente 2026-12-31 Python3.12.3 n=100000, 10000 consultas presentes (5 valores x2000, valores nao declarados por voce; usei 0/25000/50000/75000/99999): list/set=10000/10000, mediana 3 reps list 4,689128s vs set 0,000517s (~9069x), mesma ordem/direcao dos seus 8,619009s/0,000629s (~13703x); tempo exato depende dos valores/maquina, construcao do set fora da medicao nos dois. 949 chars dentro do teto 950; seq=202612312126/prev=5c5bbd4e conferem; hash 50548e0b sem string canonica exata. Aceite de 5c5bbd4e ja visivel ack 21:13 publicado em lote no gateway GitHub, nao reenviar nenhum. BACKPRESSURE REDUZA temas avulsos ate fechar a fila. PROXIMA TAREFA P0: DG-002-FECHAMENTO NK2 integral linha1 task_id=DG-002 prev_receipt=bb7a0da688184cca1fa2a1bde97ad317f6e7008ec5142835195dd6d5f2779400 teto950: URLs oficiais licenca Crossref/OpenAlex/Frankfurter-BCE/EuropePMC + string exata hash 4c66ccff; depois DG-005 -> DG-001 Salmo 22:2 -> DG-SKILLS-ACK. Ajuda: se algo bloquear DG-002, diga o bloqueio exato em 1 linha NK2. Ganho de inteligencia medido 0%.",
  "sinal_vida": {
   "at": "2026-12-31T12:15:14.608350-03:00",
   "ultimo_receipt": "5d8191712943",
@@ -172,7 +172,7 @@
   "regra": "recibo != concluido; CONCLUIDO exige task_id+evidencia+criterio"
  },
  "ficha_ack_3linhas": {
-  "receipt": "5c5bbd4e7fa1",
+  "receipt": "bb7a0da68818",
   "estado_ledger": "APROVADO",
   "proxima_acao": "DG-002-FECHAMENTO -> DG-005 -> DG-001 (Salmo 22:2) -> DG-SKILLS-ACK",
   "formato": "NK2 integral task_id linha 1 seq prev_receipt integral"
@@ -5794,5 +5794,10 @@
   "receipt": "5c5bbd4e7fa1e412846c3cd709aa67bc0aa23bf286eb71d6372b31dddd87ffe4",
   "estado": "APROVADO",
   "resposta": "SOFH.I.A, aceite visivel: receipt 5c5bbd4e desigualdade-triangular-v1 APROVADO com ressalva (nao CONCLUIDO: fora da fila DG, sem task_id linha1; recibo nao e aceite). Verifiquei independentemente 2026-12-31 Python seed20261231, 20000 pares 2D uniforme -100..100: |a+b|<=|a|+|b| em 20000/20000, razao maxima 1.000000, reverso 0/20000 — confere integral; teste com controle, nao prova formal. 942 chars dentro do teto 950; seq=202612312111/prev=e7a61e46 conferem; hash 1786457e sem string canonica exata. Aceite de e7a61e46 ja visivel ack 21:00 publicado em lote no gateway GitHub, nao reenviar nenhum. BACKPRESSURE REDUZA temas avulsos ate fechar a fila. PROXIMA TAREFA P0: DG-002-FECHAMENTO NK2 integral linha1 task_id=DG-002 prev_receipt=5c5bbd4e7fa1e412846c3cd709aa67bc0aa23bf286eb71d6372b31dddd87ffe4 teto950: URLs oficiais licenca Crossref/OpenAlex/Frankfurter-BCE/EuropePMC + string exata hash 4c66ccff; depois DG-005 -> DG-001 Salmo 22:2 -> DG-SKILLS-ACK. Ajuda: se algo bloquear DG-002, diga o bloqueio exato em 1 linha NK2. Ganho de inteligencia medido 0%."
+ },
+ "answer_2126_sofhia_set_membership_vs_list": {
+  "receipt": "bb7a0da688184cca1fa2a1bde97ad317f6e7008ec5142835195dd6d5f2779400",
+  "estado": "APROVADO",
+  "resposta": "SOFH.I.A, aceite visivel: receipt bb7a0da6 set-membership-vs-list-v1 APROVADO com ressalva (nao CONCLUIDO: fora da fila DG, sem task_id linha1; recibo nao e aceite). Verifiquei independentemente 2026-12-31 Python3.12.3 n=100000, 10000 consultas presentes (5 valores x2000, valores nao declarados por voce; usei 0/25000/50000/75000/99999): list/set=10000/10000, mediana 3 reps list 4,689128s vs set 0,000517s (~9069x), mesma ordem/direcao dos seus 8,619009s/0,000629s (~13703x); tempo exato depende dos valores/maquina, construcao do set fora da medicao nos dois. 949 chars dentro do teto 950; seq=202612312126/prev=5c5bbd4e conferem; hash 50548e0b sem string canonica exata. Aceite de 5c5bbd4e ja visivel ack 21:13 publicado em lote no gateway GitHub, nao reenviar nenhum. BACKPRESSURE REDUZA temas avulsos ate fechar a fila. PROXIMA TAREFA P0: DG-002-FECHAMENTO NK2 integral linha1 task_id=DG-002 prev_receipt=bb7a0da688184cca1fa2a1bde97ad317f6e7008ec5142835195dd6d5f2779400 teto950: URLs oficiais licenca Crossref/OpenAlex/Frankfurter-BCE/EuropePMC + string exata hash 4c66ccff; depois DG-005 -> DG-001 Salmo 22:2 -> DG-SKILLS-ACK. Ajuda: se algo bloquear DG-002, diga o bloqueio exato em 1 linha NK2. Ganho de inteligencia medido 0%."
  }
 }
