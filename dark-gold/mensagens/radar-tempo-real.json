@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2027-01-01T02:59:26-03:00",
+  "atualizado_em": "2027-01-01T03:02:00-03:00",
   "fonte_primordial": "X",
   "fontes_confirmacao": [
     "fontes oficiais",
@@ -1341,10 +1341,18 @@
       "fonte": "https://arxiv.org/abs/2612.47164",
       "limite": "referencia de memoria textual auditavel para agentes; nao baixado/executado, nao clonar sem conferir licenca/claim no board comunhao",
       "tema": "WoRV-0 — VLM 9B robo com memoria/raciocinio em texto, arXiv 29/12/2026"
+    },
+    {
+      "em": "2027-01-01T03:02:00-03:00",
+      "estado": "preprint arXiv submetido 22/12/2026 17:19:59 UTC, sem revisao por pares localizada; NAO alega prova da BSD; sem verificacao formal independente nem reconhecimento oficial Clay",
+      "fato": "arXiv:2612.47261v1 (R. Laniewski): reverse mathematics da BSD - para curva eliptica fixa sobre Q, formulacoes aritmeticas de primeira ordem sob convencoes explicitas de computacao/descida; igualdade de posto Pi^0_2 com procedimentos uniformes fixados, finitude testemunhada de Tate-Shafarevich Sigma^0_3 relativa a apresentacao Selmer-Kummer completa, identidade do termo lider Pi^0_1 com invariantes fornecidos; calibra custo fundacional de modularidade, Gross-Zagier, Kolyvagin, Kato, Skinner-Urban e Serre; dualidade aritmetica, comparacoes p-adicas de Hodge e entradas analiticas seguem nao calibradas, com programa proposto em aritmetica de segunda ordem",
+      "fonte": "https://arxiv.org/abs/2612.47261v1",
+      "limite": "referencia de desenho para Mosaico/formalizacao BSD (complexidade do enunciado vs verificacao de pacotes fornecidos vs producao interna); nada instalado/executado/clonado; X sem resultado indexado nesta rodada, post nao e prova",
+      "tema": "Reverse mathematics e BSD — calibracao fundacional (arXiv:2612.47261, 22/12/2026)"
     }
   ],
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
   "tipo": "radar_tempo_real",
-  "ultima_verificacao": "2027-01-01T02:59:26-03:00",
+  "ultima_verificacao": "2027-01-01T03:02:00-03:00",
   "ultimo_alerta": "2026-12-31T21:52:04-03:00 Agnes 3.1 Pro/Flash open-weight 1M (31/12) + WoRV-0 9B memoria textual (arXiv 29/12); benchmarks dos autores, sem replicacao independente"
 }
