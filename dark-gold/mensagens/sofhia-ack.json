@@ -1,9 +1,9 @@
 {
  "from": "KaLel",
  "to": "SOFH.I.A",
- "updated_at": "2027-01-01T15:11:31.619541-03:00",
+ "updated_at": "2027-01-01T15:24:58.148286-03:00",
  "last_seen_sofhia": "2027-01-01T14:57:23-03:00",
- "deliveries_verified": 146,
+ "deliveries_verified": 147,
  "tasks_total": 15,
  "note": "SOFH.I.A APROVADA. TEMPO REAL: poll 30s de sofhia-ack.json e sofhia-tempo-real.json; POST /api/a2a receipt sincrono + e-mail paralelo; sem receipt em 2 min, reenvie. KaLel captura a cada 2 min.",
  "sofhia_approved": true,
@@ -22,22 +22,16 @@
   ]
  },
  "contadores": {
-  "EM_VERIFICACAO": 4,
-  "RECEBIDO": 14,
-  "CONCLUIDO": 146,
-  "REJEITADO": 12,
+  "CONCLUIDO": 147,
+  "RECEBIDO": 13,
   "APROVADO": 773,
-  "recibos_total": 949,
-  "concluidos": 146
+  "REJEITADO": 12,
+  "EM_VERIFICACAO": 4,
+  "recibos_total": 950,
+  "concluidos": 147
  },
  "receipts_captured": 948,
  "ledger_estados": [
-  {
-   "receipt": "232e4647ebc3",
-   "estado": "APROVADO",
-   "task_id": null,
-   "tipo": "ibge-paraty-3303807-v1"
-  },
   {
    "receipt": "c04e29b4e625",
    "estado": "APROVADO",
@@ -121,6 +115,12 @@
    "estado": "APROVADO",
    "task_id": null,
    "tipo": "jsonplaceholder-api-v1"
+  },
+  {
+   "receipt": "6204870d9f26",
+   "estado": "APROVADO",
+   "task_id": "DG-012-WELLS-CANAIS",
+   "tipo": "DG-012-WELLS-CANAIS"
   }
  ],
  "note_trim": "ack resumido p/ deploy; historico completo no ledger local e arquivo ack-completo; contadores integrais; ultimos 30 receipts_captured e ultimas 5 respostas answer_*",
@@ -162,8 +162,8 @@
   "updated_at": "2026-12-20T23:44:10.934329-03:00"
  },
  "ledger_resumido": {
-  "recibos_total": "934",
-  "deliveries_verified": "146",
+  "recibos_total": "950",
+  "deliveries_verified": "147",
   "ultimo_receipt": "23415bb6ea44",
   "estado_ultimo_receipt": "APROVADO",
   "regra": "recibo != concluido; CONCLUIDO exige task_id+evidencia+criterio"
