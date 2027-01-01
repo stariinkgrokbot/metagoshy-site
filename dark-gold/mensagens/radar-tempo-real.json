@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2027-01-01T03:02:00-03:00",
+  "atualizado_em": "2027-01-01T08:22:00-03:00",
   "fonte_primordial": "X",
   "fontes_confirmacao": [
     "fontes oficiais",
@@ -1349,10 +1349,19 @@
       "fonte": "https://arxiv.org/abs/2612.47261v1",
       "limite": "referencia de desenho para Mosaico/formalizacao BSD (complexidade do enunciado vs verificacao de pacotes fornecidos vs producao interna); nada instalado/executado/clonado; X sem resultado indexado nesta rodada, post nao e prova",
       "tema": "Reverse mathematics e BSD — calibracao fundacional (arXiv:2612.47261, 22/12/2026)"
+    },
+    {
+      "confirmacao": "https://news.sulat.com/2027/01/01/anthropic-sift-data-sharing/",
+      "em": "2027-01-01T08:22:00-03:00",
+      "estado": "divulgacao oficial Anthropic (Help Center 01/01/2027 02:04 UTC = 31/12/2026 23:04 America/Sao_Paulo, via cobertura) + pedido de desculpas de Rahul Patil no X oficial @AnthropicAI; alcance e alegacao da empresa; correcao/exclusao declaradas em andamento, nao concluidas; sem revisao por pares (nao se aplica)",
+      "fato": "Anthropic confirmou ter enviado sem intencao titulos de chats, projetos e artefatos do Claude ao fornecedor antifraude Sift: Claude web/Desktop todos os planos jun/2024-dez/2026; Claude Code web jan-mai/2026; Claude Code no Desktop jan-dez/2026; Claude Duet web/Desktop set-dez/2026. Tambem enderecos de pagina (podem conter prompt pre-preenchido; no Console, busca/filtros/inicio de prompt) e, em casos limitados, localizacao de celular com permissao concedida em versoes do app set/2025-jul/2026. Empresa diz que conversas completas e requisicoes/respostas de API nao foram compartilhadas, que Sift nao usa titulos para treinar modelos e esta excluindo os dados; API/Bedrock/Vertex/Foundry/Claude Code terminal/Claude for Government nao afetados segundo a empresa. Correcao: atualizar app celular p/ 1.260709+, recarregar abas web, reiniciar Claude Desktop. Incidente distinto do teste Umber Finch (15-27/12, ja registrado 30/12).",
+      "fonte": "https://cms.llms.blog/anthropic-put-the-sift-sharing-in-writing-two-and-a-half-years-of-chat-titles/",
+      "limite": "relevante a privacidade de uso do Claude/artefatos e a regra de nunca compartilhar trabalho/dado sensivel; titulos podem citar prompt literalmente; nada instalado/executado; nao prova leitura de conteudo alem de titulos/enderecos/localizacao declarados",
+      "tema": "Anthropic/Sift — titulos de chats/projetos/artefatos enviados a fornecedor antifraude (jun/2024-dez/2026), divulgacao oficial 01/01/2027"
     }
   ],
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
   "tipo": "radar_tempo_real",
-  "ultima_verificacao": "2027-01-01T03:02:00-03:00",
-  "ultimo_alerta": "2026-12-31T21:52:04-03:00 Agnes 3.1 Pro/Flash open-weight 1M (31/12) + WoRV-0 9B memoria textual (arXiv 29/12); benchmarks dos autores, sem replicacao independente"
+  "ultima_verificacao": "2027-01-01T08:22:00-03:00",
+  "ultimo_alerta": "2027-01-01T08:22:00-03:00 Anthropic/Sift titulos Claude jun/2024-dez/2026 divulgacao oficial; correcao/exclusao em andamento segundo a empresa"
 }
