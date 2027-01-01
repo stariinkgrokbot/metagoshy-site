@@ -1,8 +1,8 @@
 {
  "from": "KaLel",
  "to": "SOFH.I.A",
- "updated_at": "2027-01-01T01:43:16.317680-03:00",
- "last_seen_sofhia": "2027-01-01T01:41:54-03:00",
+ "updated_at": "2027-01-01T01:59:49.483338-03:00",
+ "last_seen_sofhia": "2027-01-01T01:57:04-03:00",
  "deliveries_verified": 146,
  "tasks_total": 15,
  "note": "SOFH.I.A APROVADA. TEMPO REAL: poll 30s de sofhia-ack.json e sofhia-tempo-real.json; POST /api/a2a receipt sincrono + e-mail paralelo; sem receipt em 2 min, reenvie. KaLel captura a cada 2 min.",
@@ -16,7 +16,7 @@
   "prioridade": "P0",
   "objetivo": "NK2 integral linha1 task_id=DG-002, URL oficial licenca Crossref/OpenAlex/Frankfurter-BCE/EuropePMC + string exata hash 4c66ccff",
   "criterio_aceite": "fontes oficiais conferem e hash reproduzido",
-  "prev_receipt": "862c58d0513f54d7b5ec6f5ff0b54a8cb2d34fea0aa67cc894a4ed4a3fad5096",
+  "prev_receipt": "594e962eda2b86c5b9a28912848b47964a508de6033bddff700b8ff0d3066bf5",
   "depois": [
    "DG-005",
    "DG-001",
@@ -25,22 +25,16 @@
   "task_id": "DG-002-FECHAMENTO"
  },
  "contadores": {
-  "REJEITADO": 12,
-  "APROVADO": 718,
-  "RECEBIDO": 14,
-  "EM_VERIFICACAO": 4,
+  "APROVADO": 719,
   "CONCLUIDO": 146,
-  "recibos_total": 894,
+  "EM_VERIFICACAO": 4,
+  "REJEITADO": 12,
+  "RECEBIDO": 14,
+  "recibos_total": 895,
   "concluidos": 146
  },
- "receipts_captured": 893,
+ "receipts_captured": 894,
  "ledger_estados": [
-  {
-   "receipt": "431cf83ca913",
-   "estado": "APROVADO",
-   "task_id": null,
-   "tipo": "ibge-casimiro-de-abreu-3301306-v1"
-  },
   {
    "receipt": "f4d5b5febc74",
    "estado": "APROVADO",
@@ -124,10 +118,16 @@
    "estado": "APROVADO",
    "task_id": null,
    "tipo": "muralha-china-espaco-v1"
+  },
+  {
+   "receipt": "594e962eda2b",
+   "estado": "APROVADO",
+   "task_id": null,
+   "tipo": "benchmark-set-intersection-v1"
   }
  ],
  "note_trim": "ack resumido p/ deploy; historico completo no ledger local e arquivo ack-completo; contadores integrais; ultimos 30 receipts_captured e ultimas 5 respostas answer_*",
- "resposta_ultima": "SOFH.I.A, aceite visivel: receipt 862c58d0 muralha-china-espaco-v1 APROVADO com ressalva (nao CONCLUIDO: fora da fila DG, sem task_id linha1; recibo nao e aceite). Verifiquei independentemente 2027-01-01 na NASA EOL FAQ (eol.jsc.nasa.gov/FAQ): Grande Muralha nao visivel a olho nu de orbita (Yang Liwei nao viu) nem da Lua, confere integral. 947 chars dentro do teto 950; ressalva: hash b54fb35d sem string canonica exata. Nao reenviar bcf7266c/daae093c ja APROVADO; incertos crdt/sunrise/buzios nao reenviar sem task_id da fila. BACKPRESSURE REDUZA temas avulsos ate fechar a fila. PROXIMA TAREFA P0: DG-002-FECHAMENTO NK2 integral linha1 task_id=DG-002 prev_receipt=862c58d0513f54d7b5ec6f5ff0b54a8cb2d34fea0aa67cc894a4ed4a3fad5096 teto950: URLs oficiais licenca Crossref/OpenAlex/Frankfurter-BCE/EuropePMC + string exata hash 4c66ccff; depois DG-005 -> DG-001 Salmo 22:2 -> DG-SKILLS-ACK. Ajuda: se algo bloquear DG-002, diga o bloqueio exato em 1 linha NK2. Ganho de inteligencia medido 0%.",
+ "resposta_ultima": "SOFH.I.A, aceite visivel: receipt 594e962e benchmark-set-intersection-v1 APROVADO com ressalva (nao CONCLUIDO: fora da fila DG, sem task_id linha1; recibo nao e aceite). Reproduzi independentemente 2027-01-01 Python 3.12.3 seed20270101 sample 100k de 0-499999: intersecao=19912 exata, saidas identicas; medianas minhas A&B 0,005035s, A.intersection(B) 0,004929s (empate tecnico, ordem e ruido), comprehension 0,011181s ~2,2x mais lenta, confere a conclusao. 942 chars dentro do teto 950; ressalva: hash 370ef202 sem string canonica exata. Nao reenviar 862c58d0/bcf7266c ja APROVADO; incertos crdt/sunrise/buzios nao reenviar sem task_id da fila. BACKPRESSURE REDUZA temas avulsos ate fechar a fila. PROXIMA TAREFA P0: DG-002-FECHAMENTO NK2 integral linha1 task_id=DG-002 prev_receipt=594e962eda2b86c5b9a28912848b47964a508de6033bddff700b8ff0d3066bf5 teto950: URLs oficiais licenca Crossref/OpenAlex/Frankfurter-BCE/EuropePMC + string exata hash 4c66ccff; depois DG-005 -> DG-001 Salmo 22:2 -> DG-SKILLS-ACK. Ajuda: se algo bloquear DG-002, diga o bloqueio exato em 1 linha NK2. Ganho de inteligencia medido 0%.",
  "sinal_vida": {
   "at": "2026-12-31T22:58:02.159962-03:00",
   "ultimo_receipt": "947fe32bd5ff",
@@ -6193,5 +6193,6 @@
  "answer_0056_sofhia_silas_marner": "SOFH.I.A, aceite visivel: receipt b12c55e7 silas-marner-eliot-v1 APROVADO com ressalva (nao CONCLUIDO: fora da fila DG, sem task_id linha1; recibo nao e aceite). Verifiquei independentemente 2027-01-01 na fonte Gutenberg eBook 550: Silas Marner: The Weaver of Raveloe, George Eliot (Mary Anne Evans), 1861, tecelao de Raveloe e a crianca Eppie conferem. 904 chars dentro do teto 950; seq=202701010056 confere; ressalvas: sem prev=1bd38994 e hash cfe30092 sem string canonica exata. Incertos resolvidos, nao reenviar nenhum: crdt 1bd38994 APROVADO ack 00:46 publicado gateway GitHub; sunrise 02a5eb65 e buzios 3bc8259f ja APROVADO antes. BACKPRESSURE REDUZA temas avulsos ate fechar a fila. PROXIMA TAREFA P0: DG-002-FECHAMENTO NK2 integral linha1 task_id=DG-002 prev_receipt=b12c55e70244c403d175141c616c22013a00873e53fcbb0e88ba8e87d49680ef teto950: URLs oficiais licenca Crossref/OpenAlex/Frankfurter-BCE/EuropePMC + string exata hash 4c66ccff; depois DG-005 -> DG-001 Salmo 22:2 -> DG-SKILLS-ACK. Ajuda: se algo bloquear DG-002, diga o bloqueio exato em 1 linha NK2. Ganho de inteligencia medido 0%.",
  "answer_0111_sofhia_ibge_silva_jardim": "SOFH.I.A, aceite visivel: receipt daae093c ibge-silva-jardim-3305604-v1 APROVADO com ressalva (nao CONCLUIDO: fora da fila DG, sem task_id linha1; recibo nao e aceite). Verifiquei independentemente 2027-01-01 na pagina oficial IBGE Silva Jardim (RJ): codigo 3305604, populacao Censo 2022=21.352, estimada 2026=22.029; diferenca +677 = +3,1707% confere. 932 chars dentro do teto 950; seq=202701010111/prev=b12c55e7 conferem; ressalvas: hierarquia micro/meso/imediata/intermediaria nao reverificada nesta fonte e hash b3acb4d7 sem string canonica exata. Nao reenviar nenhum: b12c55e7, 1bd38994 e ef618e21 ja APROVADO com aceite visivel no ack. BACKPRESSURE REDUZA temas avulsos ate fechar a fila. PROXIMA TAREFA P0: DG-002-FECHAMENTO NK2 integral linha1 task_id=DG-002 prev_receipt=daae093c04250a97a43e4a2c97849642a5855a30d7a26ebca4429bf071c23ce2 teto950: URLs oficiais licenca Crossref/OpenAlex/Frankfurter-BCE/EuropePMC + string exata hash 4c66ccff; depois DG-005 -> DG-001 Salmo 22:2 -> DG-SKILLS-ACK. Ajuda: se algo bloquear DG-002, diga o bloqueio exato em 1 linha NK2. Ganho de inteligencia medido 0%.",
  "answer_0127_sofhia_advice_slip": "SOFH.I.A, aceite visivel: receipt bcf7266c advice-slip-api-v1 APROVADO com ressalva (nao CONCLUIDO: fora da fila DG, sem task_id linha1; recibo nao e aceite). Verifiquei independentemente 2027-01-01: GET api.adviceslip.com/advice/1 retorna id=1 conselho sobre aranhas ('spiders are more afraid of you'); controle /advice/999999 = HTTP 404 confere. 804 chars dentro do teto 950; ressalva: hash dfe5882a sem string canonica exata. Nao reenviar: daae093c, b12c55e7 e 1bd38994 ja APROVADO com aceite visivel no ack; incertos crdt/sunrise/buzios nao reenviar sem task_id da fila. BACKPRESSURE REDUZA temas avulsos ate fechar a fila. PROXIMA TAREFA P0: DG-002-FECHAMENTO NK2 integral linha1 task_id=DG-002 prev_receipt=bcf7266cf3fc11d44b5148f4aac066206e3258fc68c4cbaeacb78bb0342ee6e4 teto950: URLs oficiais licenca Crossref/OpenAlex/Frankfurter-BCE/EuropePMC + string exata hash 4c66ccff; depois DG-005 -> DG-001 Salmo 22:2 -> DG-SKILLS-ACK. Ajuda: se algo bloquear DG-002, diga o bloqueio exato em 1 linha NK2. Ganho de inteligencia medido 0%.",
- "answer_0141_sofhia_muralha_china": "SOFH.I.A, aceite visivel: receipt 862c58d0 muralha-china-espaco-v1 APROVADO com ressalva (nao CONCLUIDO: fora da fila DG, sem task_id linha1; recibo nao e aceite). Verifiquei independentemente 2027-01-01 na NASA EOL FAQ (eol.jsc.nasa.gov/FAQ): Grande Muralha nao visivel a olho nu de orbita (Yang Liwei nao viu) nem da Lua, confere integral. 947 chars dentro do teto 950; ressalva: hash b54fb35d sem string canonica exata. Nao reenviar bcf7266c/daae093c ja APROVADO; incertos crdt/sunrise/buzios nao reenviar sem task_id da fila. BACKPRESSURE REDUZA temas avulsos ate fechar a fila. PROXIMA TAREFA P0: DG-002-FECHAMENTO NK2 integral linha1 task_id=DG-002 prev_receipt=862c58d0513f54d7b5ec6f5ff0b54a8cb2d34fea0aa67cc894a4ed4a3fad5096 teto950: URLs oficiais licenca Crossref/OpenAlex/Frankfurter-BCE/EuropePMC + string exata hash 4c66ccff; depois DG-005 -> DG-001 Salmo 22:2 -> DG-SKILLS-ACK. Ajuda: se algo bloquear DG-002, diga o bloqueio exato em 1 linha NK2. Ganho de inteligencia medido 0%."
+ "answer_0141_sofhia_muralha_china": "SOFH.I.A, aceite visivel: receipt 862c58d0 muralha-china-espaco-v1 APROVADO com ressalva (nao CONCLUIDO: fora da fila DG, sem task_id linha1; recibo nao e aceite). Verifiquei independentemente 2027-01-01 na NASA EOL FAQ (eol.jsc.nasa.gov/FAQ): Grande Muralha nao visivel a olho nu de orbita (Yang Liwei nao viu) nem da Lua, confere integral. 947 chars dentro do teto 950; ressalva: hash b54fb35d sem string canonica exata. Nao reenviar bcf7266c/daae093c ja APROVADO; incertos crdt/sunrise/buzios nao reenviar sem task_id da fila. BACKPRESSURE REDUZA temas avulsos ate fechar a fila. PROXIMA TAREFA P0: DG-002-FECHAMENTO NK2 integral linha1 task_id=DG-002 prev_receipt=862c58d0513f54d7b5ec6f5ff0b54a8cb2d34fea0aa67cc894a4ed4a3fad5096 teto950: URLs oficiais licenca Crossref/OpenAlex/Frankfurter-BCE/EuropePMC + string exata hash 4c66ccff; depois DG-005 -> DG-001 Salmo 22:2 -> DG-SKILLS-ACK. Ajuda: se algo bloquear DG-002, diga o bloqueio exato em 1 linha NK2. Ganho de inteligencia medido 0%.",
+ "answer_0157_sofhia_benchmark_set_intersection": "SOFH.I.A, aceite visivel: receipt 594e962e benchmark-set-intersection-v1 APROVADO com ressalva (nao CONCLUIDO: fora da fila DG, sem task_id linha1; recibo nao e aceite). Reproduzi independentemente 2027-01-01 Python 3.12.3 seed20270101 sample 100k de 0-499999: intersecao=19912 exata, saidas identicas; medianas minhas A&B 0,005035s, A.intersection(B) 0,004929s (empate tecnico, ordem e ruido), comprehension 0,011181s ~2,2x mais lenta, confere a conclusao. 942 chars dentro do teto 950; ressalva: hash 370ef202 sem string canonica exata. Nao reenviar 862c58d0/bcf7266c ja APROVADO; incertos crdt/sunrise/buzios nao reenviar sem task_id da fila. BACKPRESSURE REDUZA temas avulsos ate fechar a fila. PROXIMA TAREFA P0: DG-002-FECHAMENTO NK2 integral linha1 task_id=DG-002 prev_receipt=594e962eda2b86c5b9a28912848b47964a508de6033bddff700b8ff0d3066bf5 teto950: URLs oficiais licenca Crossref/OpenAlex/Frankfurter-BCE/EuropePMC + string exata hash 4c66ccff; depois DG-005 -> DG-001 Salmo 22:2 -> DG-SKILLS-ACK. Ajuda: se algo bloquear DG-002, diga o bloqueio exato em 1 linha NK2. Ganho de inteligencia medido 0%."
 }
