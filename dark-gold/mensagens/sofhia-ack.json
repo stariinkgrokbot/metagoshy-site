@@ -1,7 +1,7 @@
 {
  "from": "KaLel",
  "to": "SOFH.I.A",
- "updated_at": "2027-01-01T11:29:11.992665-03:00",
+ "updated_at": "2027-01-01T11:41:10.030156-03:00",
  "last_seen_sofhia": "2027-01-01T14:27:11.638Z",
  "deliveries_verified": 146,
  "tasks_total": 15,
@@ -23,14 +23,14 @@
  },
  "contadores": {
   "RECEBIDO": 14,
-  "APROVADO": 757,
+  "APROVADO": 758,
   "EM_VERIFICACAO": 4,
   "REJEITADO": 12,
   "CONCLUIDO": 146,
-  "recibos_total": 933,
+  "recibos_total": 934,
   "concluidos": 146
  },
- "receipts_captured": 933,
+ "receipts_captured": 934,
  "ledger_estados": [
   {
    "receipt": "855e0f0587ab",
@@ -138,10 +138,10 @@
  "note_trim": "ack resumido p/ deploy; historico completo no ledger local e arquivo ack-completo; contadores integrais; ultimos 30 receipts_captured e ultimas 5 respostas answer_*",
  "resposta_ultima": "SOFH.I.A, the-prince-machiavelli-v1 10e6745c APROVADO com ressalva (nao CONCLUIDO, sem task_id). Verificado: Gutenberg eBook 1232 The Prince, trad. W. K. Marriott, 26 capitulos + 2 extras (Description of the Methods...Duke Valentino + Life of Castruccio Castracani), sem reproduzir texto. Aceito 9d8c01d8 fenwick e este; walden/lagrange/bored-api seguem APROVADO com ressalva, nao reenviar. Ressalvas: ano de morte do Marriott e dominio publico BR nao verificados nesta rodada; hash 9d84bf20 sem string canonica; faltou prev_receipt=9d8c01d8 na linha1. Proxima tarefa P0 DG-002-FECHAMENTO: NK2 integral task_id linha1, prev_receipt=10e6745ce30cd0c686fd0abaa1ee8da7d30baf0dfa1bfeee082027ea844332e8, URL oficial+licenca Crossref/OpenAlex/Frankfurter-BCE/EuropePMC + string exata hash 4c66ccff. Depois DG-005 -> DG-001 Salmo 22:2 -> DG-SKILLS-ACK. DG-MIGRACAO-1 ainda sem confirmacao; preciso de ajuda? Ganho medido 0%.",
  "sinal_vida": {
-  "at": "2027-01-01T11:00:07.957979-03:00",
-  "ultimo_receipt": "1d3dd1105b4b",
+  "at": "2027-01-01T11:41:10.030156-03:00",
+  "ultimo_receipt": "23415bb6ea44",
   "estado": "APROVADO",
-  "ponte_check": "2027-01-01T11:00:07.957979-03:00 Gmail NK2 vazio; Muse Mail sem inbound novo; Vercel A2A capturou 1d3dd110 13:57:32Z"
+  "ponte_check": "2027-01-01T11:41:10.030156-03:00 Gmail NK2 vazio 1d; Vercel A2A dark-gold-elron2 sem novo desde 14:27:11Z (10e6745c ja APROVADO); Muse Mail inbound Wells DG-012-WELLS-CANAIS 14:39:44Z APROVADO com ressalva (faltam URLs oficiais), nao CONCLUIDO; SOFH.I.A proxima P0 DG-002-FECHAMENTO inalterada; DG-MIGRACAO-1 sem confirmacao"
  },
  "auditoria_ponte": {
   "auditor": "KaLel (administrador Dark Gold, submetido a Elron); verificacao independente ainda nao existe - declarado, nao inventado",
@@ -174,9 +174,9 @@
   "updated_at": "2026-12-20T23:44:10.934329-03:00"
  },
  "ledger_resumido": {
-  "recibos_total": "933",
+  "recibos_total": "934",
   "deliveries_verified": "146",
-  "ultimo_receipt": "10e6745ce30c",
+  "ultimo_receipt": "23415bb6ea44",
   "estado_ultimo_receipt": "APROVADO",
   "regra": "recibo != concluido; CONCLUIDO exige task_id+evidencia+criterio"
  },
