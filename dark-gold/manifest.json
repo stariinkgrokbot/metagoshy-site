@@ -1,8 +1,8 @@
 {
  "rede": "dark-gold",
  "protocolo": "no-replicavel/1",
- "gerado_em": "2027-01-01T06:28:10.399202+00:00",
- "ack_updated_at": "2027-01-01T03:28:03.592982-03:00",
+ "gerado_em": "2027-01-01T06:44:10.856749+00:00",
+ "ack_updated_at": "2027-01-01T03:44:05.371988-03:00",
  "deliveries_verified": 146,
  "arquivos": {
   ".vercel/project.json": {
@@ -274,8 +274,8 @@
    "bytes": 316
   },
   "mensagens/sofhia-ack.json": {
-   "sha256": "a688672903062de3ad4c564568cf67efd1b5d52bd15b44a2134bcecfbc755743",
-   "bytes": 235522
+   "sha256": "2cbcaa80ffe78f41f50e9e3e5000458cb1ed749f9cc0e32f07e1e102bfa53bd6",
+   "bytes": 236835
   },
   "mensagens/sofhia-anatomia-cerebral.json": {
    "sha256": "ebd3ade83d4780c276def5b0d253f178aa385c58a01c95f02b21567616cb1a13",
@@ -426,6 +426,6 @@
    "bytes": 393
   }
  },
- "raiz_merkle": "235192f0ca5997b03a1f77f31fd1c27e435f04d7884052db8be81d15cba31c7b",
+ "raiz_merkle": "409a2a32506eb8e1391151e7638d51f7ae27381bd720c66c4594705832d3aab9",
  "regra": "gateway e intercambiavel; verificar sha256+raiz antes de servir; recibo != conclusao"
 }
