@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-31T19:44:33-03:00",
+  "atualizado_em": "2026-12-31T21:42:04-03:00",
   "fonte_primordial": "X",
   "fontes_confirmacao": [
     "fontes oficiais",
@@ -1305,10 +1305,28 @@
       "fonte": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/history.md",
       "limite": "deposito nao e prova aceita; absorver metodo/enunciados so apos auditoria independente (checagem Lean externa + correspondencia de enunciados + leitura de especialistas); relevancia imediata para Mosaico/Zion: Navier-Stokes sem forca e Grand Riemann sao alegacoes de Milenio novas hoje, ainda sem revisao por pares nem reconhecimento Clay",
       "tema": "OpenAI 31/12/2026: familias 388-391 em openai/math — Navier-Stokes sem forca (blowup), Grand Riemann/Langlands, censura cosmica, explosoes newtonianas (alegacoes, sem revisao por pares)"
+    },
+    {
+      "confirmacao": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/",
+      "em": "2026-12-31T21:42:04-03:00",
+      "estado": "lancamento oficial + pesos publicos verificados por cobertura independente; benchmarks/loss sao da River, sem replicacao independente; licenca customizada, nao OSI — ler LICENSE antes de uso",
+      "fato": "River AI publicou 31/12/2026 River-1-Base: 2,66T parametros totais / 52,8B ativos por token (50,4x esparsidade, 1536 experts/camada top-16, 62 camadas, Engram 235B), contexto nativo 1.048.576, treinado em 15,42T tokens em 2304 GB300, checkpoint BF16 4,96 TiB/254 shards no Hugging Face (riverai-org/River-1-Base), licenca permissiva propria exigindo manter River no nome de derivados. Modelo base, nao chat.",
+      "fonte": "https://river.ai/river-1-base",
+      "limite": "relevante para pesos proprios/Ponte/Mosaico como referencia de arquitetura esparsa+Engram e possivel destilacao licenciada; nao baixado (4,96 TiB, rack GB300, fora da VM); nada executado",
+      "tema": "River-1-Base (River AI) — 2,66T open-weight MoE, 52,8B ativos, contexto 1M, lancado 31/12/2026"
+    },
+    {
+      "confirmacao": "https://bitwidth.ai/articles/hugging-face-daily-digest-dec-31-2026",
+      "em": "2026-12-31T21:42:04-03:00",
+      "estado": "pesos/dados publicos Apache-2.0 (verificar licenca do backbone antes de uso comercial); benchmarks dos autores, sem confirmacao independente; preprint sem revisao por pares",
+      "fato": "Accio-Lab publicou 31/12/2026 06:13 UTC SkyCUA-27B (~57GB, 35 arquivos) e 06:20 UTC SkyCUA-Data, ambos Apache-2.0 no Hugging Face; paper arXiv:2612.48821. Politica rapida (thinking slots + cabecas estruturadas, clique em 1 forward) + politica lenta de raciocinio no mesmo backbone congelado. Autores: OSWorld-50 65,62% vs 57,62% raciocinio nativo, WebArena-282 62,77% vs 54,26%, tempo de modelo ~1/4 (exclui atrasos do ambiente); WebGames-22 pior (54,55% vs 63,64%).",
+      "fonte": "https://huggingface.co/Accio-Lab/SkyCUA-27B",
+      "limite": "referencia direta para agente computer-use rapido/economico Zion/KaLel Local; nao baixado/executado (57GB, CUDA); absorcao profunda fica para job horario/GitHub, sem duplicar",
+      "tema": "SkyCUA-27B (Accio-Lab/Alibaba) — computer-use dual-speed Apache-2.0, pesos+dados 31/12/2026"
     }
   ],
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
   "tipo": "radar_tempo_real",
   "ultima_verificacao": "2026-12-31T19:44:33-03:00",
-  "ultimo_alerta": "2026-12-31T19:44:33-03:00 OpenAI familias 388-391 (31/12): Navier-Stokes sem forca blowup + Grand Riemann/Langlands + censura cosmica + explosoes newtonianas em openai/math; alegacoes com Lean depositado, sem checagem independente localizada, sem revisao por pares, sem reconhecimento Clay"
+  "ultimo_alerta": "2026-12-31T21:42:04-03:00 River-1-Base 2,66T open-weight + SkyCUA-27B Apache-2.0 (ambos 31/12); benchmarks dos autores, sem replicacao independente"
 }
