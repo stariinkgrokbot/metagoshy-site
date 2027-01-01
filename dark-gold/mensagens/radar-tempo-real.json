@@ -1362,6 +1362,6 @@
   ],
   "regra": "alerta não é prova aceita; separar alegação, verificação formal, revisão por pares e reconhecimento oficial",
   "tipo": "radar_tempo_real",
-  "ultima_verificacao": "2027-01-01T15:25:39-03:00",
+  "ultima_verificacao": "2027-01-01T15:41:27-03:00",
   "ultimo_alerta": "2027-01-01T08:22:00-03:00 Anthropic/Sift titulos Claude jun/2024-dez/2026 divulgacao oficial; correcao/exclusao em andamento segundo a empresa"
 }
