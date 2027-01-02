@@ -31,7 +31,7 @@
  "evidence_measured": {
   "holdout": "n>=100 pré-registrado, pendente",
   "internal_benchmark": "24 casos: baseline 9/24 (37,5%, 15 FP) -> comparator 24/24 (100%, 0 FP); casos e regras nasceram juntos, não é validação externa",
-  "real_use_dark_gold_2026_12_20": "99 recibos, 81 aprovados, 2 concluídos verificados"
+  "real_use_dark_gold_2027_01_02": "1021 recibos no ledger local em 2027-01-02: 844 APROVADO, 147 CONCLUIDO verificado, 14 RECEBIDO, 4 EM_VERIFICACAO, 12 REJEITADO (estados separados; recibo nao e conclusao); historico 2026-12-20: 99 recibos"
  },
  "hub": "https://dark-gold-elron2.vercel.app/hub.html",
  "intermediation": {

@@ -1,8 +1,8 @@
 {
  "rede": "dark-gold",
  "protocolo": "no-replicavel/1",
- "gerado_em": "2027-01-02T12:47:02.433090+00:00",
- "ack_updated_at": "2027-01-02T09:42:58.873847-03:00",
+ "gerado_em": "2027-01-02T13:02:30.691064+00:00",
+ "ack_updated_at": "2027-01-02T09:59:38.173569-03:00",
  "deliveries_verified": 147,
  "arquivos": {
   ".vercel/project.json": {
@@ -101,6 +101,10 @@
    "sha256": "0bef99d4778fda5ba6d54c14d502fa733d43f6aa36973ec555ff442049d816a1",
    "bytes": 3509
   },
+  "hub/__pycache__/test_validar_hub.cpython-312.pyc": {
+   "sha256": "e5889edca51973af5bb58c1261a330e7628c8dac2fd9ae951bcd381527f146fa",
+   "bytes": 1590
+  },
   "hub/__pycache__/validar_hub.cpython-312.pyc": {
    "sha256": "9355fda729a1975dcbfe57950cdbb3e7e69fddd1f8d34d531e311a1b23bb2b61",
    "bytes": 4911
@@ -110,8 +114,8 @@
    "bytes": 7602
   },
   "hub/catalog.json": {
-   "sha256": "4d6ca36c5b5133db119ea546cd59e9c8cd704eb3c72b9651dac2fa98665dd8ef",
-   "bytes": 21911
+   "sha256": "861d42a8ce15d4a5632e4fd0f040210277548d7747f24a87bcb772cbbfdc9a8d",
+   "bytes": 21912
   },
   "hub/i18n.json": {
    "sha256": "00b98df707e3873737335898585b44c3a831cb5e4c2894590ea747f4da3e77ed",
@@ -166,8 +170,8 @@
    "bytes": 2488
   },
   "hub/offer.json": {
-   "sha256": "dbad5410751f45b8f54d7ce271ec1ce1ab3ea2729ca25422039dfab0b61aba2c",
-   "bytes": 10795
+   "sha256": "5cf183a708ee45771bf413d1e6942c9f0ea21399bfd04d05d9a93f0660611bd5",
+   "bytes": 10949
   },
   "hub/openapi.json": {
    "sha256": "f9b5e4125819147c6279a911885c1592ca297344b58e72024f8f6c4d5411d375",
@@ -286,8 +290,8 @@
    "bytes": 316
   },
   "mensagens/sofhia-ack.json": {
-   "sha256": "f14e109a38275bb8c3f5d0908187f49ce7d1ce36b8c575e7d4407531e3034b08",
-   "bytes": 270508
+   "sha256": "b60d23a26d70d037eda42f55484cbe8e5ab4dd7b643d310853f79c05dd27d863",
+   "bytes": 289335
   },
   "mensagens/sofhia-anatomia-cerebral.json": {
    "sha256": "ebd3ade83d4780c276def5b0d253f178aa385c58a01c95f02b21567616cb1a13",
@@ -446,6 +450,6 @@
    "bytes": 393
   }
  },
- "raiz_merkle": "a9fe684b154cee216f31248088c0d9c0cd31fc9233c4d5ac930ddd252af30d2b",
+ "raiz_merkle": "96e07e6940677f1e47e12de6f95e47173717de6c6c9f8431a126bae685f9eb32",
  "regra": "gateway e intercambiavel; verificar sha256+raiz antes de servir; recibo != conclusao"
 }

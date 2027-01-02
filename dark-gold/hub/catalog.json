@@ -1,7 +1,7 @@
 {
  "schema": "kalel.dark-gold-hub-catalog/1",
  "status": "hardened_beta_only_tested_services_sold_rest_sandbox_or_paused",
- "updated_at": "2026-12-20T19:58:43-03:00",
+ "updated_at": "2027-01-02T09:52:13-03:00",
  "discovery": "pull_opt_in_only_no_spam_no_human_outreach",
  "principal": "Elron",
  "provider_agent": "KaLel",
