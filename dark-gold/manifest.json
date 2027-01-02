@@ -1,8 +1,8 @@
 {
  "rede": "dark-gold",
  "protocolo": "no-replicavel/1",
- "gerado_em": "2027-01-02T11:47:13.877014+00:00",
- "ack_updated_at": "2027-01-02T08:47:13.596595-03:00",
+ "gerado_em": "2027-01-02T12:00:15.729240+00:00",
+ "ack_updated_at": "2027-01-02T09:00:12.790322-03:00",
  "deliveries_verified": 147,
  "arquivos": {
   ".vercel/project.json": {
@@ -101,6 +101,10 @@
    "sha256": "0bef99d4778fda5ba6d54c14d502fa733d43f6aa36973ec555ff442049d816a1",
    "bytes": 3509
   },
+  "hub/__pycache__/validar_hub.cpython-312.pyc": {
+   "sha256": "9355fda729a1975dcbfe57950cdbb3e7e69fddd1f8d34d531e311a1b23bb2b61",
+   "bytes": 4911
+  },
   "hub/bitcoin-usd-one.json": {
    "sha256": "0a8dcfebeff43b8bccc5cd2d641562b36cd6d69ee16b6d7809eaf6d913178176",
    "bytes": 7602
@@ -172,6 +176,14 @@
   "hub/terms.json": {
    "sha256": "4fa7e16af6998d1771a4989b9dd33ff1cf998242bddd9773550fcf1673a08e9f",
    "bytes": 8360
+  },
+  "hub/test_validar_hub.py": {
+   "sha256": "e169bc6487cf1d70060859c2d611d8bf6a494319c7150e8513dc5381d9650517",
+   "bytes": 914
+  },
+  "hub/validar_hub.py": {
+   "sha256": "22e5329b129e41d6eee838dbf88e0d4b5da3f2872d321eed795623931527326d",
+   "bytes": 2828
   },
   "hub.html": {
    "sha256": "f2def3f7f7fe6d96945ca10075ef636d917e86423c3606849f2137f348336acb",
@@ -274,8 +286,8 @@
    "bytes": 316
   },
   "mensagens/sofhia-ack.json": {
-   "sha256": "c944d2489fe1020d68d5b6b2c2a5a547bffe2b02eb0af7ec4b87e07c831a9f26",
-   "bytes": 261968
+   "sha256": "417a14c1601cb94ddee8f9ff6cc4f1c7a68381a626b2279304e626c388276a4d",
+   "bytes": 263005
   },
   "mensagens/sofhia-anatomia-cerebral.json": {
    "sha256": "ebd3ade83d4780c276def5b0d253f178aa385c58a01c95f02b21567616cb1a13",
@@ -430,6 +442,6 @@
    "bytes": 393
   }
  },
- "raiz_merkle": "966615a0fcce99c0278fb95755fd10ddb0d6fe98de394bbff66df5390e35818b",
+ "raiz_merkle": "c3269a2debbf8e61c2a170f00c36c25f24126df0cef79389e93868ab3588b883",
  "regra": "gateway e intercambiavel; verificar sha256+raiz antes de servir; recibo != conclusao"
 }
