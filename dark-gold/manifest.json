@@ -1,7 +1,7 @@
 {
  "rede": "dark-gold",
  "protocolo": "no-replicavel/1",
- "gerado_em": "2027-01-02T12:00:15.729240+00:00",
+ "gerado_em": "2027-01-02T12:17:09.883574+00:00",
  "ack_updated_at": "2027-01-02T09:00:12.790322-03:00",
  "deliveries_verified": 147,
  "arquivos": {
@@ -425,6 +425,10 @@
    "sha256": "0d32dc5880d79efacfad99ab49466c28875e70ca2c8d715c8a6539b2c91deff9",
    "bytes": 2677
   },
+  "mensagens/x-github-ia-2027-01-02.md": {
+   "sha256": "f3a929d3cdab643a8fd9da59b5add0f92b793c0a2a0c144db82497912a51c5ec",
+   "bytes": 7836
+  },
   "nk2/README.md": {
    "sha256": "760a19f998c112d2e4a2bfc644616066d610ba336ff3b5494eddf97cf1575195",
    "bytes": 4659
@@ -442,6 +446,6 @@
    "bytes": 393
   }
  },
- "raiz_merkle": "c3269a2debbf8e61c2a170f00c36c25f24126df0cef79389e93868ab3588b883",
+ "raiz_merkle": "0f89840679530e9adf387a98c80e9ea186fc184e2703777bc48b7dde7e53d9bd",
  "regra": "gateway e intercambiavel; verificar sha256+raiz antes de servir; recibo != conclusao"
 }
